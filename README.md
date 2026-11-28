@@ -204,7 +204,8 @@ figures are simplified schematic redrawings of figures in Gerlinger et al.,
 *N Engl J Med* 366:883 (2012), Jamal-Hanjani et al., *N Engl J Med* 376:2109
 (2017), Gawad, Koh and Quake, *PNAS* 111:17947 (2014) and Navin et al.,
 *Nature* 472:90 (2011); the papers' own figures are not published here.
-Figure 8 of the lab (`fig_tumor_tree`, the answer to Part A) is not here.
+Figure 8 (`fig_tumor_tree`) is the answer to Part A, drawn with the
+reference code; the lab's text prints the same tree.
 
 | figure | lab | # | what it shows |
 |---|---|---|---|
@@ -215,6 +216,7 @@ Figure 8 of the lab (`fig_tumor_tree`, the answer to Part A) is not here.
 | `fig_three_gamete` | Lab 5 | 5 | two characters as sets of taxa: nested, disjoint and overlapping |
 | `fig_sort_build` | Lab 5 | 6 | sorting three characters and building the tree one taxon at a time |
 | `fig_gerlinger_fig2c_tree` | Lab 5 | 7 | schematic of the authors' tree of the tumor regions, branch lengths in mutations (measured off the paper's figure), with the branches where *VHL*, *SETD2*, *KDM5C* and *MTOR* were hit; after Gerlinger Fig. 2C |
+| `fig_tumor_tree` | Lab 5 | 8 | patient 1's tree from the lab's data, drawn to scale: the trunk (36 mutations, *VHL*), the primary-tumor and metastasis branches with their driver mutations, and the private tips, branch lengths in mutations; the answer to Part A |
 | `fig_trunk_branch` | Lab 5 | 9 | why the trunk matters for treatment: a drug against a trunk mutation reaches every tip, one against a branch mutation only that branch |
 | `fig_mixture` | Lab 5 | 10 | a region holding two clones reports the union of their mutations, and that row makes the table inconsistent |
 | `fig_tracerx_fig1b_sampling` | Lab 5 | 11 | schematic of multiregion sequencing in three steps: four sampled regions of one tumor, the mutations found in each, and the tree with a trunk (clonal) and branches (subclonal); after Jamal-Hanjani Fig. 1B |
