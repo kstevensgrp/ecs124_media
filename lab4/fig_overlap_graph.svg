@@ -281,7 +281,7 @@ z
     <text style="font-size: 8.5px; font-family: 'DejaVu Sans Mono'; text-anchor: middle; fill: #1c1c1c" x="436.225625" y="182.540847" transform="rotate(-0 436.225625 182.540847)">ATGTTAC</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="277.195625" y="212.6052" transform="rotate(-0 277.195625 212.6052)">Reads of TAATGCCATGGGATGTTAC.  Grey: every overlap of 3 or more.  Red: the ones greedy_layout accepts, labelled with their length.</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #6b6b6b" x="277.195625" y="212.6052" transform="rotate(-0 277.195625 212.6052)">Reads of TAATGCCATGGGATGTTAC.  Gray: every overlap of 3 or more.  Red: the ones greedy_layout accepts, labeled with their length.</text>
    </g>
   </g>
  </g>
