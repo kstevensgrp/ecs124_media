@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="700" height="482" viewBox="0 0 700 482">
 <title>Edge-label compression in the suffix tree of abcdefabcuvw$</title>
-<desc>A fragment of the suffix tree of T = abcdefabcuvw$, after Gusfield Figure 6.8, drawn twice. Left, labels written out: from the root, abc to a node with defabcuvw$ to leaf 0 and uvw$ to leaf 6; and bc to a node with defabcuvw$ to leaf 1 and uvw$ to leaf 7. Right, the same edges labeled with pairs of 0-based indices into T: 0,2 then 3,12 and 9,12; and 1,2 then 3,12 and 9,12. The other edges out of the root are not drawn.</desc>
+<desc>A fragment of the suffix tree of T = abcdefabcuvw$, after Gusfield Figure 6.8, drawn twice. Left, labels written out: from the root, abc to a node with defabcuvw$ to leaf 0 and uvw$ to leaf 6; and bc to a node with defabcuvw$ to leaf 1 and uvw$ to leaf 7. Right, the same edges labeled with start,length (0-based start index in T, then the number of characters): 0,3 then 3,10 and 9,4; and 1,2 then 3,10 and 9,4. The other edges out of the root are not drawn.</desc>
 <rect width="700" height="482" fill="#ffffff"/>
 <line x1="165.00" y1="92.00" x2="87.00" y2="170.00" stroke="#000000" stroke-width="1.6"/>
 <line x1="87.00" y1="170.00" x2="48.00" y2="430.00" stroke="#000000" stroke-width="1.6"/>
@@ -87,12 +87,12 @@
 <text x="282.00" y="273.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">7</text>
 <circle cx="165.00" cy="92.00" r="5.5" fill="#000000"/>
 <text x="165.00" y="78.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">root</text>
-<text x="487.51" y="128.01" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="end" font-weight="bold">0,2</text>
-<text x="425.63" y="303.72" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="end" font-weight="bold">3,12</text>
-<text x="487.74" y="223.29" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="start" font-weight="bold">9,12</text>
+<text x="487.51" y="128.01" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="end" font-weight="bold">0,3</text>
+<text x="425.63" y="303.72" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="end" font-weight="bold">3,10</text>
+<text x="487.74" y="223.29" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="start" font-weight="bold">9,4</text>
 <text x="580.66" y="113.52" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="start" font-weight="bold">1,2</text>
-<text x="581.63" y="277.72" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="end" font-weight="bold">3,12</text>
-<text x="643.74" y="197.29" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="start" font-weight="bold">9,12</text>
+<text x="581.63" y="277.72" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="end" font-weight="bold">3,10</text>
+<text x="643.74" y="197.29" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#000000" text-anchor="start" font-weight="bold">9,4</text>
 <circle cx="457.00" cy="170.00" r="5.5" fill="#000000"/>
 <circle cx="418.00" cy="430.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="2"/>
 <text x="418.00" y="455.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">0</text>
