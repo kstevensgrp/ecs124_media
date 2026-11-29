@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300">
+<title>Keyword tree of she, his and hers</title>
+<desc>The keyword tree of the patterns she, his and hers: ten nodes on five levels, depth 0 to 4, every edge labeled with one character. From the root: h to a node with two children (e, then r, then s to the leaf that spells hers; and i, then s to the leaf that spells his); and s, then h, then e to the leaf that spells she. Grey callouts name the root, an edge, a parent and its child (the nodes that spell s and sh), an internal node, a leaf, and the shaded subtree of the node h, which holds the two patterns that begin with h.</desc>
+<rect width="760" height="300" fill="#ffffff"/>
+<line x1="92" y1="46" x2="590" y2="46" stroke="#dddddd" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="92" y1="96" x2="590" y2="96" stroke="#dddddd" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="92" y1="146" x2="590" y2="146" stroke="#dddddd" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="92" y1="196" x2="590" y2="196" stroke="#dddddd" stroke-width="1" stroke-dasharray="2 5"/>
+<line x1="92" y1="246" x2="590" y2="246" stroke="#dddddd" stroke-width="1" stroke-dasharray="2 5"/>
+<rect x="222" y="72" width="266" height="218" rx="14" fill="#eeeeee"/>
+<line x1="480.00" y1="46.00" x2="370.00" y2="96.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="480.00" y1="46.00" x2="590.00" y2="96.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="590.00" y1="96.00" x2="590.00" y2="146.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="590.00" y1="146.00" x2="590.00" y2="196.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="370.00" y1="96.00" x2="300.00" y2="146.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="370.00" y1="96.00" x2="440.00" y2="146.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="440.00" y1="146.00" x2="440.00" y2="196.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="300.00" y1="146.00" x2="300.00" y2="196.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="300.00" y1="196.00" x2="300.00" y2="246.00" stroke="#000000" stroke-width="1.6"/>
+<text x="64.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle" font-weight="normal">depth</text>
+<text x="64.00" y="51.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#555555" text-anchor="middle" font-weight="normal">0</text>
+<text x="64.00" y="101.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#555555" text-anchor="middle" font-weight="normal">1</text>
+<text x="64.00" y="151.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#555555" text-anchor="middle" font-weight="normal">2</text>
+<text x="64.00" y="201.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#555555" text-anchor="middle" font-weight="normal">3</text>
+<text x="64.00" y="251.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#555555" text-anchor="middle" font-weight="normal">4</text>
+<text x="476.00" y="278.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="end" font-weight="normal">subtree of node h</text>
+<text x="419.62" y="64.67" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="17" fill="#000000" text-anchor="middle" font-weight="normal">h</text>
+<text x="540.38" y="64.67" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="17" fill="#000000" text-anchor="middle" font-weight="normal">s</text>
+<text x="603.00" y="126.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="17" fill="#000000" text-anchor="middle" font-weight="normal">h</text>
+<text x="603.00" y="176.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="17" fill="#000000" text-anchor="middle" font-weight="normal">e</text>
+<text x="327.44" y="115.92" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="17" fill="#000000" text-anchor="middle" font-weight="normal">e</text>
+<text x="412.56" y="115.92" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="17" fill="#000000" text-anchor="middle" font-weight="normal">i</text>
+<text x="453.00" y="176.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="17" fill="#000000" text-anchor="middle" font-weight="normal">s</text>
+<text x="287.00" y="176.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="17" fill="#000000" text-anchor="middle" font-weight="normal">r</text>
+<text x="287.00" y="226.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="17" fill="#000000" text-anchor="middle" font-weight="normal">s</text>
+<circle cx="480.00" cy="46.00" r="6" fill="#000000"/>
+<circle cx="590.00" cy="96.00" r="6" fill="#000000"/>
+<circle cx="590.00" cy="146.00" r="6" fill="#000000"/>
+<circle cx="590.00" cy="196.00" r="6" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="590.00" y="224.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="16" fill="#000000" text-anchor="middle" font-weight="bold">she</text>
+<circle cx="370.00" cy="96.00" r="6" fill="#000000"/>
+<circle cx="440.00" cy="146.00" r="6" fill="#000000"/>
+<circle cx="440.00" cy="196.00" r="6" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="440.00" y="224.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="16" fill="#000000" text-anchor="middle" font-weight="bold">his</text>
+<circle cx="300.00" cy="146.00" r="6" fill="#000000"/>
+<circle cx="300.00" cy="196.00" r="6" fill="#000000"/>
+<circle cx="300.00" cy="246.00" r="6" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="300.00" y="274.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="16" fill="#000000" text-anchor="middle" font-weight="bold">hers</text>
+<text x="480.00" y="30.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="middle" font-weight="normal">root</text>
+<line x1="569.00" y1="59.00" x2="597.00" y2="59.00" stroke="#999999" stroke-width="1"/>
+<text x="603.00" y="63.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">edge</text>
+<line x1="602.00" y1="96.00" x2="624.00" y2="96.00" stroke="#999999" stroke-width="1"/>
+<text x="630.00" y="100.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">a parent</text>
+<line x1="602.00" y1="146.00" x2="624.00" y2="146.00" stroke="#999999" stroke-width="1"/>
+<text x="630.00" y="150.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">its child</text>
+<line x1="602.00" y1="196.00" x2="624.00" y2="196.00" stroke="#999999" stroke-width="1"/>
+<text x="630.00" y="200.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">leaf</text>
+<line x1="358.00" y1="96.00" x2="336.00" y2="96.00" stroke="#999999" stroke-width="1"/>
+<text x="330.00" y="100.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="end" font-weight="normal">internal node</text>
+</svg>
