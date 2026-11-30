@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 398" width="430" height="398">
+<defs><marker id="a000000" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/></marker><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555555"/></marker><marker id="a999999" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker><marker id="a0072B2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0072B2"/></marker></defs>
+<rect width="430" height="398" fill="#ffffff"/>
+<text x="18.00" y="22.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">SATISFIABILITY</text>
+<path d="M 23.0 27.0 V 36.0 H 40.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="44.00" y="40.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">0-1 INTEGER PROGRAMMING</text>
+<path d="M 23.0 27.0 V 54.0 H 40.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="44.00" y="58.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">CLIQUE</text>
+<path d="M 49.0 63.0 V 72.0 H 66.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="70.00" y="76.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">SET PACKING</text>
+<path d="M 49.0 63.0 V 90.0 H 66.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="70.00" y="94.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">NODE COVER</text>
+<path d="M 75.0 99.0 V 108.0 H 92.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="96.00" y="112.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">SET COVERING</text>
+<path d="M 75.0 99.0 V 126.0 H 92.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="96.00" y="130.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">FEEDBACK NODE SET</text>
+<path d="M 75.0 99.0 V 144.0 H 92.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="96.00" y="148.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">FEEDBACK ARC SET</text>
+<path d="M 75.0 99.0 V 162.0 H 92.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="96.00" y="166.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#0072B2" text-anchor="start" font-weight="bold">DIRECTED HAMILTON CIRCUIT</text>
+<path d="M 101.0 171.0 V 180.0 H 118.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="122.00" y="184.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#0072B2" text-anchor="start" font-weight="bold">UNDIRECTED HAMILTON CIRCUIT</text>
+<path d="M 23.0 27.0 V 198.0 H 40.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="44.00" y="202.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">SATISFIABILITY WITH AT MOST 3 LITERALS PER CLAUSE</text>
+<path d="M 49.0 207.0 V 216.0 H 66.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="70.00" y="220.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">CHROMATIC NUMBER</text>
+<path d="M 75.0 225.0 V 234.0 H 92.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="96.00" y="238.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">CLIQUE COVER</text>
+<path d="M 75.0 225.0 V 252.0 H 92.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="96.00" y="256.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">EXACT COVER</text>
+<path d="M 101.0 261.0 V 270.0 H 118.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="122.00" y="274.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">HITTING SET</text>
+<path d="M 101.0 261.0 V 288.0 H 118.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="122.00" y="292.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#0072B2" text-anchor="start" font-weight="bold">STEINER TREE</text>
+<path d="M 101.0 261.0 V 306.0 H 118.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="122.00" y="310.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">3-DIMENSIONAL MATCHING</text>
+<path d="M 101.0 261.0 V 324.0 H 118.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="122.00" y="328.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">KNAPSACK</text>
+<path d="M 127.0 333.0 V 342.0 H 144.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="148.00" y="346.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">JOB SEQUENCING</text>
+<path d="M 127.0 333.0 V 360.0 H 144.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="148.00" y="364.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">PARTITION</text>
+<path d="M 153.0 369.0 V 378.0 H 170.0" fill="none" stroke="#999999" stroke-width="1"/>
+<text x="174.00" y="382.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#000000" text-anchor="start" font-weight="normal">MAX CUT</text>
+</svg>

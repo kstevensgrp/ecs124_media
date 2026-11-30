@@ -21,7 +21,7 @@ Media is organized by subject, one folder per subject:
 | `lab6/` | page figures for the Lab 6 writeup (clustering) |
 | `unit2_notes/` | figures for the Unit 2 Handout (approximate matching and sequence alignment) |
 | `unit3_notes/` | figures for the Unit 3 Handout and the Unit 3 Notes (indexing and database search) |
-| `unit4_notes/` | figures for the Unit 4 Notes (genome assembly) |
+| `unit4_notes/` | figures for the Unit 4 Notes and the Unit 4 Handout (genome assembly) |
 
 ## unit1_notes/
 
@@ -118,6 +118,13 @@ source) and a PNG (1760 px wide, 128 colors, for Google Docs).
 |---|---|
 | `fig_flowcell_clusters` | Unit 4 Notes Figure 1 (PNG only, supplied by the instructor): an illustration of clusters on a flow cell in one cycle of sequencing by synthesis, each spot one cluster colored by its base (A yellow, C red, G blue, T green), with 100 and 20 micron scale bars and the label 1.6 billion |
 | `fig_illumina_steps` | Unit 4 Notes Figure 2: the four steps of Illumina sequencing in one row. (1) Library preparation: a genome in three colored regions is cut into fragments, and adapters (black) are added to both ends. (2) Cluster generation: one fragment binds to the flow cell's surface oligos, bridges to a neighbor, and grows into a cluster of copies. (3) Sequencing by synthesis: three clusters each light up with the dye of the base added (A, T, G, colors as in Figure 1), and one camera image per cycle. (4) Assembly: reads colored by the region they come from, one overlap shaded, and the assembled sequence, which is the genome of (1). A wide redrawing of a four-panel educational figure of the Illumina workflow; text in the Unit 3 Handout's figure style |
+| `scraps-three-copies` | Unit 4 Handout Figure 1 (1.1): the opening words of War and Peace three times, each copy cut into scraps at different places, one scrap lost; a blue column marks a letter that lies in a scrap of every copy (3-fold coverage) |
+| `graph-terms` | Unit 4 Handout Figure 2 (1.3): a directed graph on nodes u, v, w, x, y with six edges, the in-degree and out-degree of every node, and the path u → v → w → x → y drawn heavy |
+| `two-graphs-acgttcac` | Unit 4 Handout Figure 3 (1.4): the reads ACGTT, GTTCA, TTCAC of ACGTTCAC as an overlap graph (reads are nodes, overlaps of 2 or more are weighted edges) and as a de Bruijn graph (4-mers are edges between 3-mers) |
+| `overlap-merge` | Unit 4 Handout Figure 4 (2.2): ATTAGACCTG and CCTGCCGGAA aligned on their overlap of 4, and MERGE(a, b, 4) = ATTAGACCTGCCGGAA |
+| `overlap-graph-prefix-index` | Unit 4 Handout Figure 5 (2.3): the dictionary of 2-letter read prefixes, the three lookups for a = ACGTT, and the overlap graph of ACGTT, GTTCA, TTCAC for min_overlap = 2 |
+| `karp-tree` | Unit 4 Handout Figure 6 (2.5): Karp's 21 NP-complete problems as an indented tree of reductions from SATISFIABILITY, with the two Hamilton circuit problems and Steiner tree in blue (1000 px wide) |
+| `greedy-layout` | Unit 4 Handout Figure 7 (2.6, 2.7): the four edges in greedy order with accepted or rejected and why, the layout drawn on the graph (rejected edges dashed), and the chain spelled as ACGTTCAC |
 
 ## lab1/
 
