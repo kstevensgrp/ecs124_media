@@ -125,6 +125,10 @@ source) and a PNG (1760 px wide, 128 colors, for Google Docs).
 | `overlap-graph-prefix-index` | Unit 4 Handout Figure 5 (2.3): the dictionary of 2-letter read prefixes, the three lookups for a = ACGTT, and the overlap graph of ACGTT, GTTCA, TTCAC for min_overlap = 2 |
 | `karp-tree` | Unit 4 Handout Figure 6 (2.5): Karp's 21 NP-complete problems as an indented tree of reductions from SATISFIABILITY, with the two Hamilton circuit problems and Steiner tree in blue (1000 px wide) |
 | `greedy-layout` | Unit 4 Handout Figure 7 (2.6, 2.7): the four edges in greedy order with accepted or rejected and why, the layout drawn on the graph (rejected edges dashed), and the chain spelled as ACGTTCAC |
+| `debruijn-agatggttatgtcatgc` | Unit 4 Handout Figure 8 (3.2): the 14 4-mers of AGATGGTTATGTCATGC as edges between 3-mers, with ATG (in 3, out 3) at the center of two loops |
+| `konigsberg-dna` | Unit 4 Handout Figure 9 (3.3): Euler's seven bridges of Königsberg (schematic map) beside the de Bruijn graph of the distinct 3-mers of TAATAACTAATTAC, laid out alike, TA on the island |
+| `stack-walk` | Unit 4 Handout Figure 10 (3.4): the graph of the eulerian_path docstring, with the first walk 6 7 8 9 6 3 4 heavy and the detour 3 0 2 1 3 gray, and the stack and path after each step |
+| `nonbranching-paths` | Unit 4 Handout Figure 11 (3.5): the same 4-mers as Figure 8, as a set, with the four maximal non-branching paths AGATG, ATGGTTATG, ATGTCATG and ATGC |
 
 ## lab1/
 
