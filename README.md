@@ -129,6 +129,10 @@ source) and a PNG (1760 px wide, 128 colors, for Google Docs).
 | `konigsberg-dna` | Unit 4 Handout Figure 9 (3.3): Euler's seven bridges of Königsberg (schematic map) beside the de Bruijn graph of the distinct 3-mers of TAATAACTAATTAC, laid out alike, TA on the island |
 | `stack-walk` | Unit 4 Handout Figure 10 (3.4): the graph of the eulerian_path docstring, with the first walk 6 7 8 9 6 3 4 heavy and the detour 3 0 2 1 3 gray, and the stack and path after each step |
 | `nonbranching-paths` | Unit 4 Handout Figure 11 (3.5): the same 4-mers as Figure 8, as a set, with the four maximal non-branching paths AGATG, ATGGTTATG, ATGTCATG and ATGC |
+| `repeat-tangle` | Unit 4 Handout Figure 12 (4.1): a genome a, R, b, R, c with two copies of a repeat R, and its de Bruijn graph when a node fits inside R: one path for both copies, with two edges in and two edges out |
+| `k-thresholds` | Unit 4 Handout Figure 13 (4.2): the de Bruijn graph of the distinct k-mers of AGATGGTTATGTCATGC at k = 3 (ATG is an edge; 7 contigs, no Eulerian path), k = 4 (ATG is a node; 4 contigs, two Eulerian paths) and k = 5 (a path of 14 nodes; 1 contig) |
+| `lost-counts` | Unit 4 Handout Figure 14 (4.3): TGAAAAAGGC (SARS-CoV-2 positions 433 to 442) at k = 4, with the loop AAAA at the node AAA, and what the assembler returns at k = 3, 4, 5 and 6 |
+| `kmer-window` | Unit 4 Handout Figure 15 (4.4): nine reads over a genome, and which of them contain a short k-mer (4) and a long one (1); a read contains a k-mer only if it starts at one of L − k + 1 places |
 
 ## lab1/
 
