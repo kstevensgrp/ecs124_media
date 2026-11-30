@@ -133,6 +133,8 @@ source) and a PNG (1760 px wide, 128 colors, for Google Docs).
 | `k-thresholds` | Unit 4 Handout Figure 13 (4.2): the de Bruijn graph of the distinct k-mers of AGATGGTTATGTCATGC at k = 3 (ATG is an edge; 7 contigs, no Eulerian path), k = 4 (ATG is a node; 4 contigs, two Eulerian paths) and k = 5 (a path of 14 nodes; 1 contig) |
 | `lost-counts` | Unit 4 Handout Figure 14 (4.3): TGAAAAAGGC (SARS-CoV-2 positions 433 to 442) at k = 4, with the loop AAAA at the node AAA, and what the assembler returns at k = 3, 4, 5 and 6 |
 | `kmer-window` | Unit 4 Handout Figure 15 (4.4): nine reads over a genome, and which of them contain a short k-mer (4) and a long one (1); a read contains a k-mer only if it starts at one of L − k + 1 places |
+| `graph-edges-out-in` | Unit 4 Handout Figure A.1 (Appendix A.1): what a Lab 4 `Graph` holds. (a) the overlap graph of ACGTT, GTTCA and TTCAC (threshold 2) with its `edges_out` and `edges_in` dictionaries; (b) the de Bruijn graph of the 3-mers of CAGCAG, where CAG occurs twice and is two edges from CA to AG |
+| `depth-first-stack` | Unit 4 Handout Figure A.2 (Appendix A.2): the graph of the `depth_first_order` docstring (A→B, B→C, C→A, B→D) with its `unused` lists, and the stack and the order after each step of `depth_first_order("A")`, which returns D, C, B, A |
 
 ## lab1/
 
