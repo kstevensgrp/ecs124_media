@@ -21,6 +21,7 @@ Media is organized by subject, one folder per subject:
 | `lab6/` | page figures for the Lab 6 writeup (clustering) |
 | `unit2_notes/` | figures for the Unit 2 Handout (approximate matching and sequence alignment) |
 | `unit3_notes/` | figures for the Unit 3 Handout and the Unit 3 Notes (indexing and database search) |
+| `unit4_notes/` | figures for the Unit 4 Notes (genome assembly) |
 
 ## unit1_notes/
 
@@ -107,6 +108,16 @@ source) and a PNG (1760 px wide, greyscale, for Google Docs).
 | `node-naive-ataaatg` | Unit 3 Notes Figure 2: the first steps of the naive construction for T = ATAAATG$, each node drawn as the lab's Node object in the style of Miller & Ranum's nodes-and-references figures (top row start, length, leaf; bottom row the children dictionary as Python prints it, with a dot and an arrow for each child, the arrow labeled with the child's edge), under the text with its indices: (a) the root alone, 0, 0, None and {}; (b) suffix 0 inserted, the edge ATAAATG$ to leaf 0 (0, 8, 0); (c) suffix 1 inserted, a second edge TAAATG$ to leaf 1 (1, 7, 1) |
 | `node-tree-ataaatg` | Unit 3 Notes Figure 3: the finished suffix tree of T = ATAAATG$ (the tree of `lab3/fig_suffix_tree`) drawn the same way, all 13 nodes with the values the lab's reference `build_suffix_tree` gives them and "leaf i" under each leaf |
 | `node-tree-order-ataaatg` | Unit 3 Handout Figure A.3: the suffix tree of T = ATAAATG$ as the lab's Node objects, drawn like `node-tree-ataaatg` but with every children dictionary in the order Python holds it (the order in which the naive construction added the children: root A, T, G, $; the node A has T then A) and the children laid out left to right in that order, so the lab's preorder is the figure read top down, left to right. Built from the lab's own build_suffix_tree. (`node-tree-ataaatg` writes the dictionaries in alphabetical order, which is not how Python prints them.) |
+
+## unit4_notes/
+
+Figures for the Unit 4 Notes. Drawings are provided as an SVG (the vector
+source) and a PNG (1760 px wide, 128 colors, for Google Docs).
+
+| figure | what it shows |
+|---|---|
+| `fig_flowcell_clusters` | Unit 4 Notes Figure 1 (PNG only, supplied by the instructor): an illustration of clusters on a flow cell in one cycle of sequencing by synthesis, each spot one cluster colored by its base (A yellow, C red, G blue, T green), with 100 and 20 micron scale bars and the label 1.6 billion |
+| `fig_illumina_steps` | Unit 4 Notes Figure 2: the four steps of Illumina sequencing in one row. (1) Library preparation: a genome in three colored regions is cut into fragments, and adapters (black) are added to both ends. (2) Cluster generation: one fragment binds to the flow cell's surface oligos, bridges to a neighbor, and grows into a cluster of copies. (3) Sequencing by synthesis: three clusters each light up with the dye of the base added (A, T, G, colors as in Figure 1), and one camera image per cycle. (4) Assembly: reads colored by the region they come from, one overlap shaded, and the assembled sequence, which is the genome of (1). A wide redrawing of a four-panel educational figure of the Illumina workflow; text in the Unit 3 Handout's figure style |
 
 ## lab1/
 
