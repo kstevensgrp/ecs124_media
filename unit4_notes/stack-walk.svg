@@ -30,14 +30,14 @@
 <text x="300.00" y="205.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
 <circle cx="230.00" cy="260.00" r="15" fill="#eeeeee" stroke="#000000" stroke-width="1.2"/>
 <text x="230.00" y="265.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
-<text x="170.00" y="316.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle" font-weight="normal">heavy: the first walk 6 7 8 9 6 3 4, stuck at 4</text>
-<text x="170.00" y="332.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle" font-weight="normal">gray: the detour 3 0 2 1 3, found when the walk backs up to 3</text>
+<text x="170.00" y="316.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle" font-weight="normal">heavy: the first traversal 6 7 8 9 6 3 4, stuck at 4</text>
+<text x="170.00" y="332.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#555555" text-anchor="middle" font-weight="normal">gray: the detour 3 0 2 1 3, found on backing up to 3</text>
 <line x1="345.00" y1="14.00" x2="345.00" y2="335.00" stroke="#cccccc" stroke-width="1"/>
 <text x="365.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The stack and the path</text>
 <text x="365.00" y="54.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#555555" text-anchor="start" font-weight="normal">step</text>
 <text x="365.00" y="124.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="1" fill="#555555" text-anchor="start" font-weight="normal"></text>
 <line x1="365.00" y1="60.00" x2="745.00" y2="60.00" stroke="#cccccc" stroke-width="1"/>
-<text x="365.00" y="84.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">follow 6→7, …, 3→4</text>
+<text x="365.00" y="84.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">traverse 6→7, …, 3→4</text>
 <text x="372.00" y="100.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#555555" text-anchor="start" font-weight="normal">stack  </text>
 <text x="419.15" y="100.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="10.5" fill="#000000" text-anchor="middle" font-weight="normal">6</text>
 <text x="431.75" y="100.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="10.5" fill="#000000" text-anchor="middle" font-weight="normal">7</text>
@@ -58,7 +58,7 @@
 <text x="482.15" y="136.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="10.5" fill="#000000" text-anchor="middle" font-weight="normal">3</text>
 <text x="560.00" y="136.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#555555" text-anchor="start" font-weight="normal">path  </text>
 <text x="603.15" y="136.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="10.5" fill="#000000" text-anchor="middle" font-weight="normal">4</text>
-<text x="365.00" y="156.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">3 has one: follow 3→0, …, 1→3</text>
+<text x="365.00" y="156.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">3 has one: traverse 3→0, …, 1→3</text>
 <text x="372.00" y="172.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#555555" text-anchor="start" font-weight="normal">stack  </text>
 <text x="419.15" y="172.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="10.5" fill="#000000" text-anchor="middle" font-weight="normal">6</text>
 <text x="431.75" y="172.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="10.5" fill="#000000" text-anchor="middle" font-weight="normal">7</text>

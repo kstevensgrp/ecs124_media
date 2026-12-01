@@ -59,11 +59,11 @@
 <text x="365.00" y="80.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">start</text>
 <text x="593.30" y="80.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">A</text>
 <text x="675.30" y="80.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">–</text>
-<text x="365.00" y="105.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">follow A→B: push B</text>
+<text x="365.00" y="105.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">traverse A→B: push B</text>
 <text x="593.30" y="105.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">A</text>
 <text x="606.50" y="105.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">B</text>
 <text x="675.30" y="105.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">–</text>
-<text x="365.00" y="130.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">follow B→D: push D</text>
+<text x="365.00" y="130.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">traverse B→D: push D</text>
 <text x="593.30" y="130.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">A</text>
 <text x="606.50" y="130.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">B</text>
 <text x="619.70" y="130.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">D</text>
@@ -72,12 +72,12 @@
 <text x="593.30" y="155.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">A</text>
 <text x="606.50" y="155.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">B</text>
 <text x="675.30" y="155.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">D</text>
-<text x="365.00" y="180.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">follow B→C: push C</text>
+<text x="365.00" y="180.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">traverse B→C: push C</text>
 <text x="593.30" y="180.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">A</text>
 <text x="606.50" y="180.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">B</text>
 <text x="619.70" y="180.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">C</text>
 <text x="675.30" y="180.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">D</text>
-<text x="365.00" y="205.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">follow C→A: A is visited already</text>
+<text x="365.00" y="205.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">traverse C→A: A is visited already</text>
 <text x="593.30" y="205.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">A</text>
 <text x="606.50" y="205.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">B</text>
 <text x="619.70" y="205.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">C</text>
