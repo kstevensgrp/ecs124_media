@@ -124,8 +124,8 @@ source) and a PNG (1760 px wide, 128 colors, for Google Docs).
 | `two-graphs-acgttcac` | Unit 4 Handout Figure 3 (1.4): the reads ACGTT, GTTCA, TTCAC of ACGTTCAC as an overlap graph (reads are nodes, overlaps of 2 or more are weighted edges) and as a de Bruijn graph (4-mers are edges between 3-mers) |
 | `overlap-merge` | Unit 4 Handout Figure 4 (2.2): ATTAGACCTG and CCTGCCGGAA aligned on their overlap of 4, and MERGE(a, b, 4) = ATTAGACCTGCCGGAA |
 | `overlap-graph-prefix-index` | Unit 4 Handout Figure 5 (2.3): the dictionary of 2-letter read prefixes, the three lookups for a = ACGTT, and the overlap graph of ACGTT, GTTCA, TTCAC for min_overlap = 2 |
-| `karp-tree` | Unit 4 Handout Figure 6 (2.5): Karp's 21 NP-complete problems as an indented tree of reductions from SATISFIABILITY, with the two Hamilton circuit problems and Steiner tree in blue (1000 px wide) |
-| `greedy-layout` | Unit 4 Handout Figure 7 (2.6, 2.7): the four edges in greedy order with accepted or rejected and why, the layout drawn on the graph (rejected edges dashed), and the chain spelled as ACGTTCAC |
+| `greedy-layout` | Unit 4 Handout Figure 6 (2.5, 2.6): the four edges in greedy order with accepted or rejected and why, the layout drawn on the graph (rejected edges dashed), and the chain spelled as ACGTTCAC |
+| `read-path-agatggt` | Unit 4 Handout Figure 7 (3): the read AGATGGT cut into its four 4-mers, each an edge from its first three letters to its last three; the five 3-mers as nodes and the read as the path that visits them; the path spelled back into the read, the last letter of each later node (which SPELL-PATH adds) in blue |
 | `debruijn-agatggttatgtcatgc` | Unit 4 Handout Figure 8 (3.2): the 14 4-mers of AGATGGTTATGTCATGC as edges between 3-mers, with ATG (in 3, out 3) at the center of two loops |
 | `konigsberg-dna` | Unit 4 Handout Figure 9 (3.3): Euler's seven bridges of Königsberg (schematic map) beside the de Bruijn graph of the distinct 3-mers of TAATAACTAATTAC, laid out alike, TA on the island |
 | `stack-walk` | Unit 4 Handout Figure 10 (3.4): the graph of the eulerian_path docstring, with the first walk 6 7 8 9 6 3 4 heavy and the detour 3 0 2 1 3 gray, and the stack and path after each step |
@@ -134,6 +134,7 @@ source) and a PNG (1760 px wide, 128 colors, for Google Docs).
 | `k-thresholds` | Unit 4 Handout Figure 13 (4.2): the de Bruijn graph of the distinct k-mers of AGATGGTTATGTCATGC at k = 3 (ATG is an edge; 7 contigs, no Eulerian path), k = 4 (ATG is a node; 4 contigs, two Eulerian paths) and k = 5 (a path of 14 nodes; 1 contig) |
 | `lost-counts` | Unit 4 Handout Figure 14 (4.3): TGAAAAAGGC (SARS-CoV-2 positions 433 to 442) at k = 4, with the loop AAAA at the node AAA, and what the assembler returns at k = 3, 4, 5 and 6 |
 | `kmer-window` | Unit 4 Handout Figure 15 (4.4): nine reads over a genome, and which of them contain a short k-mer (4) and a long one (1); a read contains a k-mer only if it starts at one of L − k + 1 places |
+| `karp-tree` | Unit 4 Handout Figure 16 (6): Karp's 21 NP-complete problems as an indented tree of reductions from SATISFIABILITY, with the two Hamilton circuit problems and Steiner tree in blue (1000 px wide) |
 | `graph-edges-out-in` | Unit 4 Handout Figure A.1 (Appendix A.1): what a Lab 4 `Graph` holds. (a) the overlap graph of ACGTT, GTTCA and TTCAC (threshold 2) with its `edges_out` and `edges_in` dictionaries; (b) the de Bruijn graph of the 3-mers of CAGCAG, where CAG occurs twice and is two edges from CA to AG |
 | `depth-first-stack` | Unit 4 Handout Figure A.2 (Appendix A.2): the graph of the `depth_first_order` docstring (A→B, B→C, C→A, B→D) with its `unused` lists, and the stack and the order after each step of `depth_first_order("A")`, which returns D, C, B, A |
 
