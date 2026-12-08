@@ -344,10 +344,13 @@ of the lab (the chapter's opening illustration) is not here.
 
 Figures for the Unit 5 Handout. Each figure is provided as an SVG (the vector
 source) and a PNG (1760 px wide, greyscale, for Google Docs). The examples are
-the ones in the docstrings of Lab 5's `perfect_phylogeny.py`.
+the ones in the docstrings of Lab 5's `perfect_phylogeny.py` and `tree.py`.
 
 | figure | what it shows |
 |---|---|
 | `table-and-tree` | a character table of three characters for the taxa cat, dog, elephant, mouse, rabbit and rat (a row is a character, a column a taxon), a perfect phylogeny for it with each character on one edge, and a table of two characters for the taxa A to D that has no perfect phylogeny |
 | `sort-characters` | sorting the characters: a table of five characters with the number of 1s in each, the two that are dropped (one with a single 1, one a copy of another), and the three that are kept, most 1s first, with their new names 1, 2 and 3 |
 | `sort-and-build` | sort and build on the sorted table: for each taxon, the characters it has and what its path adds to the tree; and the tree, with node 0 the root, node i for character i, and a leaf for each taxon |
+| `nested-or-disjoint` | Unit 5 Handout Figure 2 (2.2): two characters i and j on the same six taxa as rows of a table and as sets of taxa, in three panels: nested (`001101`, `001100`; pairs 00, 10, 11), disjoint (`111000`, `000110`; pairs 00, 01, 10) and neither (`111000`, `100001`; all four pairs, incompatible) |
+| `tree-dictionary` | Unit 5 Handout Figure A.1 (Appendix A.1): what a Lab 5 `Tree` holds. The tree of the `get_distances_from` docstring (leaves A, B, C, D, internal nodes 1 and 2, edge weights 11, 2, 4, 6, 7) beside its `neighbors` dictionary, in which every edge appears twice |
+| `matrix-dictionary` | Unit 5 Handout Figure A.2 (Appendix A.3): what a Lab 5 `DistanceMatrix` holds. The path lengths between the leaves A, B and C of the tree of `tree-dictionary` as a matrix, beside the list `names` and the dictionary of dictionaries `distance` |

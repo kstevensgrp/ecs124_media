@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="322" viewBox="0 0 760 322">
+<title>Two characters as sets of taxa</title>
+<desc>Three panels, each with two characters i and j for the taxa cat, dog, elephant, mouse, rabbit and rat, drawn as two sets of taxa. Left, nested: i is 001101 and j is 001100; the set of j (elephant, mouse) lies inside the set of i (elephant, mouse, rat); the pairs of states that occur are 00, 10 and 11. Middle, disjoint: i is 111000 and j is 000110; the sets (cat, dog, elephant) and (mouse, rabbit) share no taxon; the pairs are 00, 01 and 10. Right, neither: i is 111000 and j is 100001; the sets (cat, dog, elephant) and (cat, rat) overlap in cat and neither contains the other; all four pairs 00, 01, 10 and 11 occur, and the characters are incompatible.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
+<rect width="760" height="322" fill="#ffffff"/>
+<text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">Nested: compatible</text>
+<text x="59.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 59.00 88.00)">cat</text>
+<text x="89.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 89.00 88.00)">dog</text>
+<text x="119.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 119.00 88.00)">elephant</text>
+<text x="149.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 149.00 88.00)">mouse</text>
+<text x="179.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 179.00 88.00)">rabbit</text>
+<text x="209.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 209.00 88.00)">rat</text>
+<text x="26.00" y="115.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">i</text>
+<text x="55.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="85.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<rect x="102.00" y="98.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="115.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<rect x="132.00" y="98.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="145.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<text x="175.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<rect x="192.00" y="98.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="205.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<text x="26.00" y="143.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">j</text>
+<text x="55.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="85.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<rect x="102.00" y="126.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="115.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<rect x="132.00" y="126.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="145.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<text x="175.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="205.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<line x1="40.00" y1="96.00" x2="220.00" y2="96.00" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="40.00" y1="152.00" x2="220.00" y2="152.00" stroke="#bbbbbb" stroke-width="1"/>
+<ellipse cx="126.00" cy="216.00" rx="104" ry="48" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-width="1.5"/>
+<ellipse cx="96.00" cy="220.00" rx="58" ry="32" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-width="1.5"/>
+<text x="34.00" y="176.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">O</text>
+<text x="35.00" y="180.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#000000" text-anchor="start" font-weight="bold">i</text>
+<text x="96.00" y="204.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">O</text>
+<text x="97.00" y="208.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#000000" text-anchor="start" font-weight="bold">j</text>
+<text x="96.00" y="223.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">elephant</text>
+<text x="96.00" y="239.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">mouse</text>
+<text x="190.00" y="220.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">rat</text>
+<text x="20.00" y="286.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">in neither set:</text>
+<text x="106.00" y="286.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">cat  dog  rabbit</text>
+<text x="20.00" y="306.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">pairs that occur:</text>
+<text x="118.00" y="306.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">00 10 11</text>
+<line x1="253.00" y1="14.00" x2="253.00" y2="308.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="273.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">Disjoint: compatible</text>
+<text x="312.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 312.00 88.00)">cat</text>
+<text x="342.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 342.00 88.00)">dog</text>
+<text x="372.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 372.00 88.00)">elephant</text>
+<text x="402.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 402.00 88.00)">mouse</text>
+<text x="432.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 432.00 88.00)">rabbit</text>
+<text x="462.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 462.00 88.00)">rat</text>
+<text x="279.00" y="115.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">i</text>
+<rect x="295.00" y="98.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="308.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<rect x="325.00" y="98.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="338.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<rect x="355.00" y="98.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="368.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<text x="398.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="428.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="458.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="279.00" y="143.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">j</text>
+<text x="308.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="338.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="368.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<rect x="385.00" y="126.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="398.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<rect x="415.00" y="126.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="428.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<text x="458.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<line x1="293.00" y1="96.00" x2="473.00" y2="96.00" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="293.00" y1="152.00" x2="473.00" y2="152.00" stroke="#bbbbbb" stroke-width="1"/>
+<ellipse cx="329.00" cy="216.00" rx="60" ry="48" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-width="1.5"/>
+<ellipse cx="445.00" cy="216.00" rx="50" ry="36" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-width="1.5"/>
+<text x="277.00" y="176.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">O</text>
+<text x="278.00" y="180.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#000000" text-anchor="start" font-weight="bold">i</text>
+<text x="493.00" y="182.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">O</text>
+<text x="494.00" y="186.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#000000" text-anchor="start" font-weight="bold">j</text>
+<text x="329.00" y="204.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">cat</text>
+<text x="329.00" y="220.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">dog</text>
+<text x="329.00" y="236.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">elephant</text>
+<text x="445.00" y="212.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">mouse</text>
+<text x="445.00" y="228.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">rabbit</text>
+<text x="273.00" y="286.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">in neither set:</text>
+<text x="359.00" y="286.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">rat</text>
+<text x="273.00" y="306.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">pairs that occur:</text>
+<text x="371.00" y="306.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">00 01 10</text>
+<line x1="506.00" y1="14.00" x2="506.00" y2="308.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="526.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">Neither: incompatible</text>
+<text x="565.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 565.00 88.00)">cat</text>
+<text x="595.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 595.00 88.00)">dog</text>
+<text x="625.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 625.00 88.00)">elephant</text>
+<text x="655.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 655.00 88.00)">mouse</text>
+<text x="685.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 685.00 88.00)">rabbit</text>
+<text x="715.00" y="88.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal" transform="rotate(-45 715.00 88.00)">rat</text>
+<text x="532.00" y="115.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">i</text>
+<rect x="548.00" y="98.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="561.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<rect x="578.00" y="98.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="591.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<rect x="608.00" y="98.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="621.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<text x="651.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="681.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="711.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="532.00" y="143.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">j</text>
+<rect x="548.00" y="126.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="561.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<text x="591.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="621.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="651.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<text x="681.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
+<rect x="698.00" y="126.00" width="26.00" height="24.00" fill="#e4e4e4" rx="3"/>
+<text x="711.00" y="143.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">1</text>
+<line x1="546.00" y1="96.00" x2="726.00" y2="96.00" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="546.00" y1="152.00" x2="726.00" y2="152.00" stroke="#bbbbbb" stroke-width="1"/>
+<ellipse cx="604.00" cy="216.00" rx="80" ry="48" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-width="1.5"/>
+<ellipse cx="680.00" cy="216.00" rx="62" ry="40" fill="#000000" fill-opacity="0.07" stroke="#000000" stroke-width="1.5"/>
+<text x="532.00" y="176.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">O</text>
+<text x="533.00" y="180.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#000000" text-anchor="start" font-weight="bold">i</text>
+<text x="742.00" y="180.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">O</text>
+<text x="743.00" y="184.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#000000" text-anchor="start" font-weight="bold">j</text>
+<text x="570.00" y="212.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">dog</text>
+<text x="570.00" y="228.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">elephant</text>
+<text x="651.00" y="220.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">cat</text>
+<text x="712.00" y="220.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">rat</text>
+<text x="526.00" y="286.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">in neither set:</text>
+<text x="612.00" y="286.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">mouse  rabbit</text>
+<text x="526.00" y="306.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">pairs that occur:</text>
+<text x="624.00" y="306.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="bold">00 01 10 11</text>
+</svg>
