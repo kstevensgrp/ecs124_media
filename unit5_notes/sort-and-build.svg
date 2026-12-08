@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
+<title>Sort and build</title>
+<desc>Left: a table with one row for each taxon, giving the sorted characters the taxon has and what its path adds to the tree. cat has none and becomes a leaf below node 0; dog has character 1, which adds node 1; elephant has 1, 2 and 3, which adds nodes 2 and 3; mouse has 1, 2 and 3 and adds no node; rabbit has none; rat has 1 and 2 and adds no node. Right: the tree. Node 0, the root, is joined to the leaves cat and rabbit and to node 1; node 1 to the leaf dog and to node 2; node 2 to the leaf rat and to node 3; node 3 to the leaves elephant and mouse.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">One taxon at a time</text>
+<text x="20.00" y="52.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">taxon</text>
+<text x="108.00" y="52.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">its characters</text>
+<text x="218.00" y="52.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">what its path adds</text>
+<line x1="20.00" y1="60.00" x2="420.00" y2="60.00" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="20.00" y="86.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">cat</text>
+<text x="108.00" y="86.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">none</text>
+<text x="218.00" y="86.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">a leaf below node 0</text>
+<text x="20.00" y="124.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">dog</text>
+<text x="108.00" y="124.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">1</text>
+<text x="218.00" y="124.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">node 1; a leaf below node 1</text>
+<text x="20.00" y="162.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">elephant</text>
+<text x="108.00" y="162.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">1  2  3</text>
+<text x="218.00" y="162.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">nodes 2 and 3; a leaf below node 3</text>
+<text x="20.00" y="200.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">mouse</text>
+<text x="108.00" y="200.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">1  2  3</text>
+<text x="218.00" y="200.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">a leaf below node 3</text>
+<text x="20.00" y="238.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">rabbit</text>
+<text x="108.00" y="238.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">none</text>
+<text x="218.00" y="238.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">a leaf below node 0</text>
+<text x="20.00" y="276.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">rat</text>
+<text x="108.00" y="276.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">1  2</text>
+<text x="218.00" y="276.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">a leaf below node 2</text>
+<line x1="442.00" y1="14.00" x2="442.00" y2="316.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="460.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The tree</text>
+<line x1="600.00" y1="64.00" x2="505.00" y2="128.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="600.00" y1="64.00" x2="600.00" y2="128.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="600.00" y1="128.00" x2="545.00" y2="192.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="600.00" y1="128.00" x2="650.00" y2="192.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="650.00" y1="192.00" x2="610.00" y2="252.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="610.00" y1="252.00" x2="566.00" y2="292.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="610.00" y1="252.00" x2="654.00" y2="292.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="600.00" y1="64.00" x2="695.00" y2="128.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="650.00" y1="192.00" x2="706.00" y2="252.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="600.00" cy="64.00" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="600.00" y="69.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">0</text>
+<circle cx="600.00" cy="128.00" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="600.00" y="133.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="650.00" cy="192.00" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="650.00" y="197.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="610.00" cy="252.00" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="610.00" y="257.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="505.00" cy="128.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="505.00" y="151.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">cat</text>
+<circle cx="545.00" cy="192.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="545.00" y="215.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">dog</text>
+<circle cx="566.00" cy="292.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="566.00" y="315.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">elephant</text>
+<circle cx="654.00" cy="292.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="654.00" y="315.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">mouse</text>
+<circle cx="695.00" cy="128.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="695.00" y="151.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">rabbit</text>
+<circle cx="706.00" cy="252.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="706.00" y="275.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">rat</text>
+<text x="622.00" y="60.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">the root</text>
+</svg>

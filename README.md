@@ -22,6 +22,7 @@ Media is organized by subject, one folder per subject:
 | `unit2_notes/` | figures for the Unit 2 Handout (approximate matching and sequence alignment) |
 | `unit3_notes/` | figures for the Unit 3 Handout and the Unit 3 Notes (indexing and database search) |
 | `unit4_notes/` | figures for the Unit 4 Notes and the Unit 4 Handout (genome assembly) |
+| `unit5_notes/` | figures for the Unit 5 Handout (evolutionary trees) |
 
 ## unit1_notes/
 
@@ -324,3 +325,15 @@ of the lab (the chapter's opening illustration) is not here.
 | `fig_compeau_fig8_16_limits` | Lab 6 | 22 | three point sets where the Lloyd algorithm does not find the clusters the eye sees: long thin clusters, clusters that are not round, and sparse beside dense clusters; computed; after Compeau & Pevzner Fig. 8.16 |
 | `fig_sorlie_fig1a_dendrogram` | Lab 6 | 23 | schematic of the tree of 85 breast samples with its six subtypes (basal-like, ERBB2+, normal breast-like, luminal C, B and A) as colours and bars; branching traced from the paper's figure, sample names left out; after Sørlie Fig. 1A |
 | `fig_sorlie_fig3_survival` | Lab 6 | 24 | schematic of the survival curves by tumor subtype, (A) overall and (B) relapse-free, for 49 patients; steps read off the paper's figure by hand; after Sørlie Fig. 3 |
+
+## unit5_notes/
+
+Figures for the Unit 5 Handout. Each figure is provided as an SVG (the vector
+source) and a PNG (1760 px wide, greyscale, for Google Docs). The examples are
+the ones in the docstrings of Lab 5's `perfect_phylogeny.py`.
+
+| figure | what it shows |
+|---|---|
+| `table-and-tree` | a character table of three characters for the taxa cat, dog, elephant, mouse, rabbit and rat (a row is a character, a column a taxon), a perfect phylogeny for it with each character on one edge, and a table of two characters for the taxa A to D that has no perfect phylogeny |
+| `sort-characters` | sorting the characters: a table of five characters with the number of 1s in each, the two that are dropped (one with a single 1, one a copy of another), and the three that are kept, most 1s first, with their new names 1, 2 and 3 |
+| `sort-and-build` | sort and build on the sorted table: for each taxon, the characters it has and what its path adds to the tree; and the tree, with node 0 the root, node i for character i, and a leaf for each taxon |
