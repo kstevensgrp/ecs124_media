@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 262" width="760" height="262">
+<defs><marker id="a000000" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/></marker><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555555"/></marker><marker id="a999999" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker><marker id="a0072B2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0072B2"/></marker><marker id="aE69F00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#E69F00"/></marker><marker id="aCC79A7" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#CC79A7"/></marker><marker id="a56B4E9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#56B4E9"/></marker><marker id="a333333" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#333333"/></marker><marker id="ab8b8b8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b8b8b8"/></marker></defs>
+<rect width="760" height="262" fill="#ffffff"/>
+<text x="20.00" y="26.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The string and its reads</text>
+<rect x="41.00" y="54.00" width="34.00" height="100.00" rx="2" fill="#fbe3b0" stroke="none" stroke-width="0"/>
+<text x="58.00" y="49.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#000000" text-anchor="middle" font-weight="bold">AGGC</text>
+<rect x="77.00" y="54.00" width="34.00" height="100.00" rx="2" fill="#fbe3b0" stroke="none" stroke-width="0"/>
+<text x="94.00" y="49.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#000000" text-anchor="middle" font-weight="bold">AGGC</text>
+<text x="44.50" y="70.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="53.50" y="70.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="62.50" y="70.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="71.50" y="70.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<text x="80.50" y="70.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="89.50" y="70.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="98.50" y="70.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="107.50" y="70.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<text x="116.50" y="70.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">T</text>
+<text x="125.50" y="70.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">T</text>
+<text x="134.50" y="70.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<rect x="38.00" y="81.00" width="49.00" height="21.00" rx="3" fill="none" stroke="#999999" stroke-width="0.9"/>
+<text x="44.50" y="96.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">A</text>
+<text x="53.50" y="96.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">G</text>
+<text x="62.50" y="96.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">G</text>
+<text x="71.50" y="96.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">C</text>
+<text x="80.50" y="96.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">A</text>
+<rect x="65.00" y="105.00" width="49.00" height="21.00" rx="3" fill="none" stroke="#999999" stroke-width="0.9"/>
+<text x="71.50" y="120.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">C</text>
+<text x="80.50" y="120.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">A</text>
+<text x="89.50" y="120.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">G</text>
+<text x="98.50" y="120.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">G</text>
+<text x="107.50" y="120.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">C</text>
+<rect x="92.00" y="129.00" width="49.00" height="21.00" rx="3" fill="none" stroke="#999999" stroke-width="0.9"/>
+<text x="98.50" y="144.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">G</text>
+<text x="107.50" y="144.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">C</text>
+<text x="116.50" y="144.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">T</text>
+<text x="125.50" y="144.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">T</text>
+<text x="134.50" y="144.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15" fill="#000000" text-anchor="middle" font-weight="normal">A</text>
+<text x="20.00" y="186.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#555555" text-anchor="start" font-weight="normal">The repeat AGGC makes CAGGC</text>
+<text x="20.00" y="202.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#555555" text-anchor="start" font-weight="normal">seem to lead back to AGGCA.</text>
+<text x="188.00" y="26.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The overlap graph</text>
+<line x1="247.0" y1="120.0" x2="283.0" y2="120.0" stroke="#000000" stroke-width="1.4" marker-end="url(#a000000)"/>
+<text x="265.00" y="112.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">2</text>
+<path d="M 303.2 106.0 Q 265.5 52.0 228.4 105.1" fill="none" stroke="#E69F00" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#aE69F00)"/>
+<text x="265.64" y="71.27" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#E69F00" text-anchor="middle" font-weight="normal">4</text>
+<line x1="342.0" y1="120.0" x2="378.0" y2="120.0" stroke="#000000" stroke-width="1.4" marker-end="url(#a000000)"/>
+<text x="360.00" y="112.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">2</text>
+<rect x="191.50" y="108.00" width="53.00" height="24.00" rx="5" fill="#eeeeee" stroke="#000000" stroke-width="1.2"/>
+<text x="202.40" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="210.20" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="218.00" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="225.80" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<text x="233.60" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<rect x="286.50" y="108.00" width="53.00" height="24.00" rx="5" fill="#eeeeee" stroke="#000000" stroke-width="1.2"/>
+<text x="297.40" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<text x="305.20" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="313.00" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="320.80" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="328.60" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<rect x="381.50" y="108.00" width="53.00" height="24.00" rx="5" fill="#eeeeee" stroke="#000000" stroke-width="1.2"/>
+<text x="392.40" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="400.20" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<text x="408.00" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">T</text>
+<text x="415.80" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">T</text>
+<text x="423.60" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="478.00" y="26.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The greedy layout</text>
+<line x1="537.0" y1="120.0" x2="573.0" y2="120.0" stroke="#999999" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a999999)"/>
+<text x="555.00" y="112.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">2</text>
+<path d="M 593.2 106.0 Q 555.5 52.0 518.4 105.1" fill="none" stroke="#E69F00" stroke-width="2.8" marker-end="url(#aE69F00)"/>
+<text x="555.64" y="71.27" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#E69F00" text-anchor="middle" font-weight="normal">4</text>
+<line x1="632.0" y1="120.0" x2="668.0" y2="120.0" stroke="#999999" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#a999999)"/>
+<text x="650.00" y="112.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="normal">2</text>
+<rect x="481.50" y="108.00" width="53.00" height="24.00" rx="5" fill="#eeeeee" stroke="#000000" stroke-width="1.2"/>
+<text x="492.40" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="500.20" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="508.00" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="515.80" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<text x="523.60" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<rect x="576.50" y="108.00" width="53.00" height="24.00" rx="5" fill="#eeeeee" stroke="#000000" stroke-width="1.2"/>
+<text x="587.40" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<text x="595.20" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="603.00" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="610.80" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="618.60" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<rect x="671.50" y="108.00" width="53.00" height="24.00" rx="5" fill="#eeeeee" stroke="#000000" stroke-width="1.2"/>
+<text x="682.40" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="690.20" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<text x="698.00" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">T</text>
+<text x="705.80" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">T</text>
+<text x="713.60" y="124.68" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="262.00" y="186.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#E69F00" text-anchor="start" font-weight="bold">1. CAGGC → AGGCA, overlap 4: accepted</text>
+<text x="262.00" y="203.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#555555" text-anchor="start" font-weight="normal">2. AGGCA → CAGGC, overlap 2: rejected, it would close a cycle</text>
+<text x="262.00" y="220.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#555555" text-anchor="start" font-weight="normal">3. CAGGC → GCTTA, overlap 2: rejected, CAGGC already has a successor</text>
+<text x="20.00" y="250.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#000000" text-anchor="start" font-weight="normal">Two chains, CAGGC → AGGCA (CAGGCA) and GCTTA, where the string is one: AGGCA → CAGGC → GCTTA spells AGGCAGGCTTA.</text>
+</svg>
