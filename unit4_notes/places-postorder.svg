@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 600" width="1400" height="600">
+<defs><marker id="a000000" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/></marker><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555555"/></marker><marker id="a999999" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker><marker id="a0072B2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0072B2"/></marker></defs>
+<rect width="1400" height="600" fill="#ffffff"/>
+<text x="20.00" y="30.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#000000" text-anchor="start" font-weight="bold">The graph, from Davis</text>
+<line x1="127.98" y1="157.50" x2="350.45" y2="169.26" stroke="#000000" stroke-width="2.6" marker-end="url(#a000000)"/>
+<line x1="372.02" y1="182.41" x2="445.67" y2="320.70" stroke="#000000" stroke-width="2.6" marker-end="url(#a000000)"/>
+<line x1="454.55" y1="320.05" x2="472.99" y2="180.02" stroke="#000000" stroke-width="2.6" marker-end="url(#a000000)"/>
+<line x1="460.96" y1="165.77" x2="380.42" y2="169.38" stroke="#0072B2" stroke-width="2" marker-end="url(#a0072B2)" stroke-dasharray="6 4"/>
+<line x1="352.15" y1="165.63" x2="123.93" y2="89.73" stroke="#000000" stroke-width="2.6" marker-end="url(#a000000)"/>
+<line x1="110.54" y1="98.97" x2="113.10" y2="141.79" stroke="#0072B2" stroke-width="2" marker-end="url(#a0072B2)" stroke-dasharray="6 4"/>
+<line x1="103.50" y1="166.03" x2="91.25" y2="176.84" stroke="#000000" stroke-width="2.6" marker-end="url(#a000000)"/>
+<line x1="86.37" y1="199.23" x2="97.76" y2="221.51" stroke="#000000" stroke-width="2.6" marker-end="url(#a000000)"/>
+<line x1="117.77" y1="239.56" x2="268.85" y2="293.38" stroke="#000000" stroke-width="2.6" marker-end="url(#a000000)"/>
+<line x1="290.55" y1="286.63" x2="357.33" y2="182.67" stroke="#555555" stroke-width="1.6" marker-end="url(#a555555)" stroke-dasharray="3 4"/>
+<line x1="296.68" y1="301.28" x2="438.04" y2="330.86" stroke="#555555" stroke-width="1.6" marker-end="url(#a555555)" stroke-dasharray="3 4"/>
+<circle cx="114.0" cy="156.8" r="13" fill="#ffffff" stroke="#000000" stroke-width="3"/>
+<text x="114.00" y="162.26" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#0072B2" text-anchor="middle" font-weight="bold">8</text>
+<text x="132.00" y="146.76" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start" font-weight="bold">Davis</text>
+<circle cx="80.0" cy="186.8" r="13" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="80.00" y="192.26" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#0072B2" text-anchor="middle" font-weight="bold">7</text>
+<text x="62.00" y="192.76" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="end" font-weight="bold">SF</text>
+<circle cx="104.6" cy="234.9" r="13" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="104.59" y="240.37" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#0072B2" text-anchor="middle" font-weight="bold">6</text>
+<text x="86.59" y="240.87" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="end" font-weight="bold">LA</text>
+<circle cx="109.7" cy="85.0" r="13" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="109.70" y="90.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#0072B2" text-anchor="middle" font-weight="bold">3</text>
+<text x="91.70" y="91.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="end" font-weight="bold">Seattle</text>
+<circle cx="283.0" cy="298.4" r="13" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="282.98" y="303.91" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#0072B2" text-anchor="middle" font-weight="bold">5</text>
+<text x="282.98" y="332.41" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">Austin</text>
+<circle cx="365.4" cy="170.1" r="13" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="365.43" y="175.55" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#0072B2" text-anchor="middle" font-weight="bold">4</text>
+<text x="365.43" y="148.05" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="middle" font-weight="bold">Chicago</text>
+<circle cx="474.9" cy="165.1" r="13" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="474.95" y="170.65" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#0072B2" text-anchor="middle" font-weight="bold">1</text>
+<text x="492.95" y="171.15" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start" font-weight="bold">NY</text>
+<circle cx="452.7" cy="333.9" r="13" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="452.72" y="339.43" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#0072B2" text-anchor="middle" font-weight="bold">2</text>
+<text x="470.72" y="339.93" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start" font-weight="bold">Miami</text>
+<line x1="24.00" y1="413.00" x2="84.00" y2="413.00" stroke="#000000" stroke-width="2.6" marker-end="url(#a000000)"/>
+<text x="98.00" y="418.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#555555" text-anchor="start" font-weight="normal">traversed, and the city it leads to is pushed</text>
+<line x1="24.00" y1="443.00" x2="84.00" y2="443.00" stroke="#0072B2" stroke-width="2" marker-end="url(#a0072B2)" stroke-dasharray="6 4"/>
+<text x="98.00" y="448.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#555555" text-anchor="start" font-weight="normal">leads to a city still on the stack: a cycle</text>
+<line x1="24.00" y1="473.00" x2="84.00" y2="473.00" stroke="#555555" stroke-width="1.6" marker-end="url(#a555555)" stroke-dasharray="3 4"/>
+<text x="98.00" y="478.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#555555" text-anchor="start" font-weight="normal">leads to a city already finished</text>
+<circle cx="54" cy="503" r="13" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="54.00" y="508.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#0072B2" text-anchor="middle" font-weight="bold">1</text>
+<text x="98.00" y="508.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#555555" text-anchor="start" font-weight="normal">the city’s place in the postorder</text>
+<text x="24.00" y="548.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">follow_edge takes the edge added last, so Davis goes to Chicago first</text>
+<line x1="520.00" y1="14.00" x2="520.00" y2="586.00" stroke="#cccccc" stroke-width="1"/>
+<text x="545.00" y="30.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" fill="#000000" text-anchor="start" font-weight="bold">The stack and the order</text>
+<text x="575.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">step</text>
+<text x="875.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">stack</text>
+<text x="1040.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#555555" text-anchor="start" font-weight="normal">order</text>
+<line x1="545.00" y1="70.00" x2="1385.00" y2="70.00" stroke="#cccccc" stroke-width="1"/>
+<text x="575.00" y="92.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">start</text>
+<text x="875.00" y="92.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis</text>
+<text x="1040.00" y="92.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">–</text>
+<text x="549.00" y="117.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#0072B2" text-anchor="start" font-weight="bold">1</text>
+<text x="575.00" y="117.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">traverse Davis→Chicago: push Chicago</text>
+<text x="875.00" y="117.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis Chicago</text>
+<text x="1040.00" y="117.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">–</text>
+<text x="575.00" y="143.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">traverse Chicago→Miami: push Miami</text>
+<text x="875.00" y="143.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis Chicago Miami</text>
+<text x="1040.00" y="143.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">–</text>
+<text x="575.00" y="168.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">traverse Miami→NY: push NY</text>
+<text x="875.00" y="168.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis Chicago Miami NY</text>
+<text x="1040.00" y="168.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">–</text>
+<line x1="545.00" y1="177.00" x2="1385.00" y2="177.00" stroke="#e2e2e2" stroke-width="1"/>
+<text x="549.00" y="194.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#0072B2" text-anchor="start" font-weight="bold">2</text>
+<text x="575.00" y="194.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">traverse NY→Chicago: Chicago is on the stack</text>
+<text x="875.00" y="194.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis Chicago Miami NY</text>
+<text x="1040.00" y="194.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">–</text>
+<text x="575.00" y="219.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">NY has no unused edge: pop NY</text>
+<text x="875.00" y="219.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis Chicago Miami</text>
+<text x="1040.00" y="219.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY</text>
+<text x="575.00" y="245.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">pop Miami</text>
+<text x="875.00" y="245.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis Chicago</text>
+<text x="1040.00" y="245.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami</text>
+<line x1="545.00" y1="253.50" x2="1385.00" y2="253.50" stroke="#e2e2e2" stroke-width="1"/>
+<text x="549.00" y="270.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#0072B2" text-anchor="start" font-weight="bold">3</text>
+<text x="575.00" y="270.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">traverse Chicago→Seattle: push Seattle</text>
+<text x="875.00" y="270.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis Chicago Seattle</text>
+<text x="1040.00" y="270.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami</text>
+<line x1="545.00" y1="279.00" x2="1385.00" y2="279.00" stroke="#e2e2e2" stroke-width="1"/>
+<text x="549.00" y="296.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#0072B2" text-anchor="start" font-weight="bold">4</text>
+<text x="575.00" y="296.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">traverse Seattle→Davis: Davis is on the stack</text>
+<text x="875.00" y="296.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis Chicago Seattle</text>
+<text x="1040.00" y="296.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami</text>
+<text x="575.00" y="321.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">pop Seattle</text>
+<text x="875.00" y="321.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis Chicago</text>
+<text x="1040.00" y="321.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami, Seattle</text>
+<text x="575.00" y="347.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">pop Chicago</text>
+<text x="875.00" y="347.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis</text>
+<text x="1040.00" y="347.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami, Seattle, Chicago</text>
+<line x1="545.00" y1="355.50" x2="1385.00" y2="355.50" stroke="#e2e2e2" stroke-width="1"/>
+<text x="549.00" y="372.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#0072B2" text-anchor="start" font-weight="bold">5</text>
+<text x="575.00" y="372.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">traverse Davis→SF: push SF</text>
+<text x="875.00" y="372.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis SF</text>
+<text x="1040.00" y="372.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami, Seattle, Chicago</text>
+<text x="575.00" y="398.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">traverse SF→LA: push LA</text>
+<text x="875.00" y="398.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis SF LA</text>
+<text x="1040.00" y="398.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami, Seattle, Chicago</text>
+<text x="575.00" y="423.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">traverse LA→Austin: push Austin</text>
+<text x="875.00" y="423.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis SF LA Austin</text>
+<text x="1040.00" y="423.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami, Seattle, Chicago</text>
+<line x1="545.00" y1="432.00" x2="1385.00" y2="432.00" stroke="#e2e2e2" stroke-width="1"/>
+<text x="549.00" y="449.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#0072B2" text-anchor="start" font-weight="bold">6</text>
+<text x="575.00" y="449.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">traverse Austin→Chicago: Chicago is finished</text>
+<text x="875.00" y="449.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis SF LA Austin</text>
+<text x="1040.00" y="449.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami, Seattle, Chicago</text>
+<text x="575.00" y="474.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">traverse Austin→Miami: Miami is finished</text>
+<text x="875.00" y="474.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis SF LA Austin</text>
+<text x="1040.00" y="474.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami, Seattle, Chicago</text>
+<text x="575.00" y="500.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">pop Austin</text>
+<text x="875.00" y="500.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis SF LA</text>
+<text x="1040.00" y="500.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami, Seattle, Chicago, Austin</text>
+<text x="575.00" y="525.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">pop LA</text>
+<text x="875.00" y="525.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis SF</text>
+<text x="1040.00" y="525.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami, Seattle, Chicago, Austin, LA</text>
+<text x="575.00" y="551.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">pop SF</text>
+<text x="875.00" y="551.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">Davis</text>
+<text x="1040.00" y="551.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">NY, Miami, Seattle, Chicago, Austin, LA, SF</text>
+<text x="575.00" y="576.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#000000" text-anchor="start" font-weight="normal">pop Davis</text>
+<text x="875.00" y="576.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">–</text>
+<text x="1040.00" y="576.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#0072B2" text-anchor="start" font-weight="bold">NY, Miami, Seattle, Chicago, Austin, LA, SF, Davis</text>
+</svg>
