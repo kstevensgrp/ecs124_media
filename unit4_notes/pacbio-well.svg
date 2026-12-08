@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 236" width="320" height="236">
+<defs><marker id="a000000" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/></marker><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555555"/></marker><marker id="a999999" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker><marker id="a0072B2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0072B2"/></marker></defs>
+<rect width="320" height="236" fill="#ffffff"/>
+<rect x="40" y="184" width="240" height="18" fill="#f3f3f3"/>
+<rect x="40" y="129" width="85" height="55" fill="#999999"/>
+<rect x="195" y="129" width="85" height="55" fill="#999999"/>
+<path d="M 62 73 C 100 109, 140 119, 160 164 C 180 119, 220 109, 258 73" fill="none" stroke="#56B4E9" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 240 31 C 200 51, 120 51, 80 31" fill="none" stroke="#E69F00" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 258 73 C 290 59, 275 14, 240 31" fill="none" stroke="#333333" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 80 31 C 45 14, 30 59, 62 73" fill="none" stroke="#333333" stroke-width="3.6" stroke-linecap="round"/>
+<path d="M 169 159 C 187 127, 222 117, 250 87" fill="none" stroke="#000000" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+<circle cx="64" cy="109" r="6.5" fill="#F2D024" stroke="#000000" stroke-width="0.6"/>
+<circle cx="90" cy="120" r="6.5" fill="#2E5BE6" stroke="#000000" stroke-width="0.6"/>
+<circle cx="291" cy="109" r="6.5" fill="#E8452C" stroke="#000000" stroke-width="0.6"/>
+<circle cx="272" cy="91" r="6.5" fill="#2DB84D" stroke="#000000" stroke-width="0.6"/>
+<ellipse cx="160" cy="166" rx="24" ry="14" fill="#CC79A7" stroke="#000000" stroke-width="1"/>
+<line x1="153.18" y1="183.14" x2="149.00" y2="182.00" stroke="#2DB84D" stroke-width="1.4"/>
+<line x1="166.82" y1="183.14" x2="171.00" y2="182.00" stroke="#2DB84D" stroke-width="1.4"/>
+<line x1="154.42" y1="189.34" x2="151.00" y2="192.00" stroke="#2DB84D" stroke-width="1.4"/>
+<line x1="165.58" y1="189.34" x2="169.00" y2="192.00" stroke="#2DB84D" stroke-width="1.4"/>
+<circle cx="160" cy="185" r="5" fill="#2DB84D" stroke="#000000" stroke-width="0.6"/>
+<line x1="160.00" y1="193.00" x2="160.00" y2="221.00" stroke="#555555" stroke-width="1.2" marker-end="url(#a555555)"/>
+</svg>
