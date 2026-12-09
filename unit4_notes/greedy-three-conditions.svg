@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 210" width="760" height="210">
+<defs><marker id="a000000" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/></marker><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555555"/></marker><marker id="a999999" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker><marker id="a0072B2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0072B2"/></marker><marker id="aE69F00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#E69F00"/></marker><marker id="aD55E00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D55E00"/></marker><marker id="ab8b8b8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b8b8b8"/></marker></defs>
+<rect width="760" height="210" fill="#ffffff"/>
+<line x1="190.00" y1="20.00" x2="190.00" y2="190.00" stroke="#cccccc" stroke-width="1"/>
+<line x1="380.00" y1="20.00" x2="380.00" y2="190.00" stroke="#cccccc" stroke-width="1"/>
+<line x1="570.00" y1="20.00" x2="570.00" y2="190.00" stroke="#cccccc" stroke-width="1"/>
+<path d="M 31.0 80.0 Q 42.0 80.0 46.0 80.0" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#a000000)"/>
+<path d="M 142.0 80.0 Q 148.0 80.0 157.0 80.0" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#a000000)"/>
+<path d="M 80.0 80.0 Q 95.0 80.0 108.0 80.0" fill="none" stroke="#0072B2" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#a0072B2)"/>
+<circle cx="20.0" cy="80.0" r="9" fill="#eeeeee" stroke="#000000" stroke-width="1.4"/>
+<circle cx="64.0" cy="80.0" r="14" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="64.00" y="84.68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">a</text>
+<circle cx="126.0" cy="80.0" r="14" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="126.00" y="84.68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">b</text>
+<circle cx="170.0" cy="80.0" r="9" fill="#eeeeee" stroke="#000000" stroke-width="1.4"/>
+<path d="M 89.0 50.0 l 4 5 l 8 -10" fill="none" stroke="#0072B2" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="95.00" y="150.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="bold">accepted</text>
+<path d="M 257.1 76.7 Q 285.0 67.0 315.7 56.3" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#a000000)"/>
+<path d="M 257.1 87.3 Q 285.0 97.0 311.0 106.1" fill="none" stroke="#D55E00" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#aD55E00)"/>
+<circle cx="242.0" cy="82.0" r="14" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="242.00" y="86.68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">a</text>
+<circle cx="328.0" cy="52.0" r="9" fill="#eeeeee" stroke="#000000" stroke-width="1.4"/>
+<circle cx="328.0" cy="112.0" r="14" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="328.00" y="116.68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">b</text>
+<path d="M 273.0 103.0 l 10 10 M 283.0 103.0 l -10 10" fill="none" stroke="#D55E00" stroke-width="2.4" stroke-linecap="round"/>
+<text x="285.00" y="150.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="bold">rejected</text>
+<text x="285.00" y="168.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="middle" font-weight="normal">a has a successor</text>
+<path d="M 442.4 55.6 Q 475.0 67.0 501.0 76.1" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#a000000)"/>
+<path d="M 447.1 106.7 Q 475.0 97.0 501.0 87.9" fill="none" stroke="#D55E00" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#aD55E00)"/>
+<circle cx="432.0" cy="52.0" r="9" fill="#eeeeee" stroke="#000000" stroke-width="1.4"/>
+<circle cx="432.0" cy="112.0" r="14" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="432.00" y="116.68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">a</text>
+<circle cx="518.0" cy="82.0" r="14" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="518.00" y="86.68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">b</text>
+<path d="M 477.0 103.0 l 10 10 M 487.0 103.0 l -10 10" fill="none" stroke="#D55E00" stroke-width="2.4" stroke-linecap="round"/>
+<text x="475.00" y="150.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="bold">rejected</text>
+<text x="475.00" y="168.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="middle" font-weight="normal">b has a predecessor</text>
+<path d="M 624.0 62.0 Q 636.5 62.0 652.0 62.0" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#a000000)"/>
+<path d="M 676.0 62.0 Q 693.5 62.0 704.0 62.0" fill="none" stroke="#000000" stroke-width="1.6" marker-end="url(#a000000)"/>
+<path d="M 709.8 72.3 Q 665.0 110.0 621.8 73.6" fill="none" stroke="#D55E00" stroke-width="2.2" stroke-dasharray="5 3" marker-end="url(#aD55E00)"/>
+<circle cx="608.0" cy="62.0" r="14" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="608.00" y="66.68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">b</text>
+<circle cx="665.0" cy="62.0" r="9" fill="#eeeeee" stroke="#000000" stroke-width="1.4"/>
+<circle cx="722.0" cy="62.0" r="14" fill="#ffffff" stroke="#000000" stroke-width="1.4"/>
+<text x="722.00" y="66.68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">a</text>
+<path d="M 660.0 107.0 l 10 10 M 670.0 107.0 l -10 10" fill="none" stroke="#D55E00" stroke-width="2.4" stroke-linecap="round"/>
+<text x="665.00" y="150.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="middle" font-weight="bold">rejected</text>
+<text x="665.00" y="168.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="middle" font-weight="normal">b is the first read</text>
+<text x="665.00" y="184.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="middle" font-weight="normal">of a’s chain</text>
+</svg>

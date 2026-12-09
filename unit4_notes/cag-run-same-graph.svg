@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300">
+<defs><marker id="a000000" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/></marker><marker id="a555555" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#555555"/></marker><marker id="a999999" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker><marker id="a0072B2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#0072B2"/></marker><marker id="aE69F00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#E69F00"/></marker><marker id="aD55E00" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D55E00"/></marker><marker id="ab8b8b8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b8b8b8"/></marker></defs>
+<rect width="760" height="300" fill="#ffffff"/>
+<rect x="146.00" y="58.00" width="50.00" height="18.00" rx="0" fill="#d9d9d9" stroke="none" stroke-width="0"/>
+<rect x="482.00" y="58.00" width="50.00" height="18.00" rx="0" fill="#d9d9d9" stroke="none" stroke-width="0"/>
+<text x="171.00" y="71.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#555555" text-anchor="middle" font-weight="normal">before</text>
+<text x="507.00" y="71.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#555555" text-anchor="middle" font-weight="normal">after</text>
+<rect x="196.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="207.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="218.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="229.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="240.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="251.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="262.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="273.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="284.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="295.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="306.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="317.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="328.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="339.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="350.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="361.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="372.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="383.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="394.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="405.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="416.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="427.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="438.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="449.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="460.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="471.00" y="58.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="196.00" y="58.00" width="286.00" height="18.00" rx="0" fill="none" stroke="#E69F00" stroke-width="1"/>
+<text x="134.00" y="66.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">26 copies of CAG</text>
+<text x="134.00" y="81.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#555555" text-anchor="end" font-weight="normal">normal</text>
+<rect x="146.00" y="112.00" width="50.00" height="18.00" rx="0" fill="#d9d9d9" stroke="none" stroke-width="0"/>
+<rect x="636.00" y="112.00" width="50.00" height="18.00" rx="0" fill="#d9d9d9" stroke="none" stroke-width="0"/>
+<text x="171.00" y="125.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#555555" text-anchor="middle" font-weight="normal">before</text>
+<text x="661.00" y="125.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#555555" text-anchor="middle" font-weight="normal">after</text>
+<rect x="196.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="207.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="218.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="229.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="240.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="251.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="262.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="273.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="284.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="295.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="306.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="317.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="328.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="339.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="350.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="361.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="372.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="383.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="394.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="405.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="416.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="427.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="438.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="449.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="460.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="471.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="482.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="493.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="504.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="515.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="526.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="537.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="548.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="559.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="570.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="581.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="592.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="603.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="614.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="625.00" y="112.00" width="11.00" height="18.00" rx="0" fill="#fbe3b0" stroke="#ffffff" stroke-width="1"/>
+<rect x="196.00" y="112.00" width="440.00" height="18.00" rx="0" fill="none" stroke="#E69F00" stroke-width="1"/>
+<text x="134.00" y="120.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">40 copies of CAG</text>
+<text x="134.00" y="135.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#555555" text-anchor="end" font-weight="normal">Huntington’s disease</text>
+<path d="M 197.0 46 V 40 H 309.7 V 46" fill="none" stroke="#0072B2" stroke-width="1.8"/>
+<text x="252.83" y="32.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#000000" text-anchor="middle" font-weight="normal">one 31-mer</text>
+<line x1="222.5" y1="206.0" x2="290.6" y2="218.7" stroke="#000000" stroke-width="1.5" marker-end="url(#a000000)"/>
+<line x1="291.5" y1="233.1" x2="223.4" y2="245.8" stroke="#000000" stroke-width="1.5" marker-end="url(#a000000)"/>
+<line x1="368.4" y1="216.1" x2="430.6" y2="200.1" stroke="#000000" stroke-width="1.5" marker-end="url(#a000000)"/>
+<line x1="470.0" y1="205.5" x2="470.0" y2="245.5" stroke="#000000" stroke-width="1.5" marker-end="url(#a000000)"/>
+<line x1="431.6" y1="252.1" x2="369.4" y2="236.1" stroke="#000000" stroke-width="1.5" marker-end="url(#a000000)"/>
+<rect x="160.00" y="189.00" width="60.00" height="22.00" rx="4" fill="#d9d9d9" stroke="none" stroke-width="0"/>
+<text x="190.00" y="204.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#555555" text-anchor="middle" font-weight="normal">before</text>
+<rect x="160.00" y="241.00" width="60.00" height="22.00" rx="4" fill="#d9d9d9" stroke="none" stroke-width="0"/>
+<text x="190.00" y="256.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" fill="#555555" text-anchor="middle" font-weight="normal">after</text>
+<rect x="294.00" y="213.00" width="72.00" height="26.00" rx="5" fill="#fbe3b0" stroke="#000000" stroke-width="1.2"/>
+<text x="330.0" y="230.0" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="middle" font-weight="bold">(CAG)<tspan dy="3.5" font-size="9.0">10</tspan></text>
+<rect x="434.00" y="177.00" width="72.00" height="26.00" rx="5" fill="#fbe3b0" stroke="#000000" stroke-width="1.2"/>
+<text x="470.0" y="194.0" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="middle" font-weight="bold">(AGC)<tspan dy="3.5" font-size="9.0">10</tspan></text>
+<rect x="434.00" y="249.00" width="72.00" height="26.00" rx="5" fill="#fbe3b0" stroke="#000000" stroke-width="1.2"/>
+<text x="470.0" y="266.0" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="middle" font-weight="bold">(GCA)<tspan dy="3.5" font-size="9.0">10</tspan></text>
+<text x="536.00" y="216.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">26 copies: around the loop 16 times</text>
+<text x="536.00" y="236.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="start" font-weight="normal">40 copies: around the loop 30 times</text>
+</svg>
