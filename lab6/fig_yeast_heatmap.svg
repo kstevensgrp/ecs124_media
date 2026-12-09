@@ -2546,7 +2546,7 @@
 <rect x="512.0" y="138.0" width="18.0" height="14.0" fill="#00ff00" stroke="none" stroke-width="1" rx="0" />
 <text x="538.0" y="150.0" font-size="11" fill="#1F2933" text-anchor="start" font-weight="normal" >repressed, 8-fold</text>
 <text x="512.0" y="180.0" font-size="11" fill="#52606D" text-anchor="start" font-weight="normal" >Colored bar: the six</text>
-<text x="512.0" y="194.0" font-size="11" fill="#52606D" text-anchor="start" font-weight="normal" >clusters of the cut</text>
-<text x="512.0" y="208.0" font-size="11" fill="#52606D" text-anchor="start" font-weight="normal" >(Y2), in the colors</text>
-<text x="512.0" y="222.0" font-size="11" fill="#52606D" text-anchor="start" font-weight="normal" >of plot_clusters.py</text>
+<text x="512.0" y="194.0" font-size="11" fill="#52606D" text-anchor="start" font-weight="normal" >clusters of the cut,</text>
+<text x="512.0" y="208.0" font-size="11" fill="#52606D" text-anchor="start" font-weight="normal" >in the same colors</text>
+<text x="512.0" y="222.0" font-size="11" fill="#52606D" text-anchor="start" font-weight="normal" >as plot_clusters.py</text>
 </svg>
