@@ -236,6 +236,8 @@ SVG (the vector original, the same file the Canvas page uses) and a PNG
 | `fig_strand` | 3 | a read matching the reference directly, and a read matching only after reverse complementation |
 | `fig_comparisons_example` | 4 | example line chart of character comparisons against pattern length for naive, Boyer–Moore and KMP, computed on different data |
 | `fig_mapping_example` | 5 | example histogram of how many positions each read maps to, computed on different data |
+| `fig_comparisons` | 4 | the answer to Part F, from the course's solution: character comparisons against pattern length for the six patterns, one panel for each text (random, repetitive, CPS1), naive, Knuth-Morris-Pratt and Boyer-Moore, with the 50,000 line for one comparison per character of text |
+| `fig_mapping` | 5 | the answer to Part G, from the course's solution: how many positions each of the 210 reads maps to, for the CPS1 text (200 unique, 10 unmapped) and the mixed text (176 unique, 24 at all 25 repeat copies, 10 unmapped) |
 | `fig_mismatch_ladder` | 6 | four sequences aligned against the guide at 0, 1, 3 and 5 mismatches |
 
 ## lab2/
