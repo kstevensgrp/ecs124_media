@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="822" height="480" viewBox="0 26 822 480">
+<rect x="40.00" y="62.00" width="370.00" height="356.00" fill="#e9e9e9" stroke="#999999" stroke-width="1.10" rx="22.0"/>
+<text x="58.00" y="86.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">mitochondrion</text>
+<text x="428.00" y="86.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">cytosol</text>
+<text x="340.00" y="385.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">ornithine</text>
+<text x="340.00" y="123.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">citrulline</text>
+<text x="664.00" y="123.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">argininosuccinate</text>
+<text x="664.00" y="385.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">arginine</text>
+<line x1="340.00" y1="362.00" x2="340.00" y2="138.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 340.00 138.00 L 342.80 145.20 L 337.20 145.20 Z" fill="#000000"/>
+<text x="358.00" y="176.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.00" fill="#000000" text-anchor="start" font-weight="bold" xml:space="preserve">OTC</text>
+<line x1="392.00" y1="118.00" x2="588.00" y2="118.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 588.00 118.00 L 580.80 120.80 L 580.80 115.20 Z" fill="#000000"/>
+<text x="502.00" y="102.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.00" fill="#000000" text-anchor="middle" font-weight="bold" xml:space="preserve">ASS1</text>
+<text x="502.00" y="140.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">+ aspartate</text>
+<line x1="664.00" y1="138.00" x2="664.00" y2="362.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 664.00 362.00 L 661.20 354.80 L 666.80 354.80 Z" fill="#000000"/>
+<text x="682.00" y="240.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.00" fill="#000000" text-anchor="start" font-weight="bold" xml:space="preserve">ASL</text>
+<text x="682.00" y="256.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">− fumarate</text>
+<line x1="618.00" y1="380.00" x2="390.00" y2="380.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 390.00 380.00 L 397.20 377.20 L 397.20 382.80 Z" fill="#000000"/>
+<text x="502.00" y="364.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.00" fill="#000000" text-anchor="middle" font-weight="bold" xml:space="preserve">ARG1</text>
+<text x="180.00" y="112.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">ammonia + CO₂</text>
+<line x1="180.00" y1="128.00" x2="180.00" y2="170.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 180.00 170.00 L 177.20 162.80 L 182.80 162.80 Z" fill="#000000"/>
+<rect x="146.00" y="176.00" width="68.00" height="26.00" fill="none" stroke="#000000" stroke-width="1.50" rx="5.0"/>
+<text x="180.00" y="195.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="bold" xml:space="preserve">CPS1</text>
+<line x1="180.00" y1="208.00" x2="180.00" y2="250.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 180.00 250.00 L 177.20 242.80 L 182.80 242.80 Z" fill="#000000"/>
+<text x="180.00" y="268.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">carbamoyl</text>
+<text x="180.00" y="284.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">phosphate</text>
+<line x1="236.00" y1="276.00" x2="339.00" y2="250.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 339.00 250.00 L 332.70 254.48 L 331.33 249.05 Z" fill="#000000"/>
+<text x="136.00" y="190.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="end" font-weight="normal" xml:space="preserve">broken in</text>
+<text x="136.00" y="205.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="end" font-weight="normal" xml:space="preserve">CPS1 deficiency</text>
+<text x="232.00" y="182.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">NAGS</text>
+<text x="232.00" y="197.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">switches it on</text>
+<line x1="228.00" y1="190.00" x2="220.00" y2="190.00" stroke="#555555" stroke-width="1.00"/>
+<path d="M 220.00 190.00 L 227.20 187.20 L 227.20 192.80 Z" fill="#555555"/>
+<line x1="502.00" y1="396.00" x2="502.00" y2="436.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 502.00 436.00 L 499.20 428.80 L 504.80 428.80 Z" fill="#000000"/>
+<text x="502.00" y="456.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">urea</text>
+<text x="502.00" y="478.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">to the blood, then the kidneys</text>
+</svg>
