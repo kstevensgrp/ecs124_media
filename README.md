@@ -92,6 +92,7 @@ source, for slides and print) and a PNG (for Google Docs, which cannot embed SVG
 | `cps1-single-hit` | Unit 1 slide outline (slide 7.11), greyscale: the CPS1 text as a bar with the single occurrence of the wild-type spacer at position 24,875 marked and opened into the two strands of the target site |
 | `kj-vs-wildtype-spacer` | Unit 1 slide outline (slide 8.1), greyscale: KJ's spacer above the wild-type spacer with the one base that differs at position 8 boxed, 0 occurrences against 1 in cps1_dna.txt |
 | `offtarget-funnel` | Unit 1 slide outline (slide 8.3), greyscale: from every position in the genome (3.1 billion) through the in silico candidates (over 7,000) to the 21 sites sequenced and the one real off-target site |
+| `paper_bm1977_title` | Unit 1 slide outline (slide 6.1): the title, authors and abstract of Boyer and Moore, "A fast string searching algorithm", *Comm. ACM* 20(10):762 (October 1977). Not a course drawing; PNG only, cut at 300 dpi from the PDF on the author's page at cs.utexas.edu, with the citation in light gray in a white strip under the crop. The ACM notice on the paper grants general permission to republish, not for profit, provided the notice, the publication and its date of issue are given and the grant is stated; the strip carries all four |
 
 ## unit2_notes/
 
