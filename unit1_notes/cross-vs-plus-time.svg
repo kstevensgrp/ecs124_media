@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300">
+<text x="20.00" y="30.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.00" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">(a)</text>
+<text x="160.00" y="30.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">m = 1,000 and n = 3 billion</text>
+<text x="148.00" y="63.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="end" font-weight="normal" xml:space="preserve">n × m</text>
+<rect x="160.00" y="48.00" width="560.00" height="20.00" fill="#000000" stroke="none" stroke-width="1.00" rx="0.0"/>
+<text x="728.00" y="63.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">50 minutes</text>
+<text x="148.00" y="93.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="end" font-weight="normal" xml:space="preserve">n + m</text>
+<rect x="160.00" y="78.00" width="1.50" height="20.00" fill="#555555" stroke="none" stroke-width="1.00" rx="0.0"/>
+<text x="169.50" y="93.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">3 seconds</text>
+<line x1="160.00" y1="116.00" x2="720.00" y2="116.00" stroke="#999999" stroke-width="0.80"/>
+<line x1="160.00" y1="116.00" x2="160.00" y2="121.00" stroke="#999999" stroke-width="0.80"/>
+<text x="160.00" y="134.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">0</text>
+<line x1="272.00" y1="116.00" x2="272.00" y2="121.00" stroke="#999999" stroke-width="0.80"/>
+<text x="272.00" y="134.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">10</text>
+<line x1="384.00" y1="116.00" x2="384.00" y2="121.00" stroke="#999999" stroke-width="0.80"/>
+<text x="384.00" y="134.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">20</text>
+<line x1="496.00" y1="116.00" x2="496.00" y2="121.00" stroke="#999999" stroke-width="0.80"/>
+<text x="496.00" y="134.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">30</text>
+<line x1="608.00" y1="116.00" x2="608.00" y2="121.00" stroke="#999999" stroke-width="0.80"/>
+<text x="608.00" y="134.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">40</text>
+<line x1="720.00" y1="116.00" x2="720.00" y2="121.00" stroke="#999999" stroke-width="0.80"/>
+<text x="720.00" y="134.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">50</text>
+<text x="734.00" y="134.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">minutes</text>
+<text x="20.00" y="170.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.00" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">(b)</text>
+<text x="160.00" y="170.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">the guide against the genome: m = 20 and n = 3.1 billion</text>
+<text x="148.00" y="203.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="end" font-weight="normal" xml:space="preserve">n × m</text>
+<rect x="160.00" y="188.00" width="496.00" height="20.00" fill="#000000" stroke="none" stroke-width="1.00" rx="0.0"/>
+<text x="664.00" y="203.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">62 seconds</text>
+<text x="148.00" y="233.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="end" font-weight="normal" xml:space="preserve">n + m</text>
+<rect x="160.00" y="218.00" width="24.80" height="20.00" fill="#555555" stroke="none" stroke-width="1.00" rx="0.0"/>
+<text x="192.80" y="233.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">3.1 seconds</text>
+<line x1="160.00" y1="256.00" x2="720.00" y2="256.00" stroke="#999999" stroke-width="0.80"/>
+<line x1="160.00" y1="256.00" x2="160.00" y2="261.00" stroke="#999999" stroke-width="0.80"/>
+<text x="160.00" y="274.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">0</text>
+<line x1="240.00" y1="256.00" x2="240.00" y2="261.00" stroke="#999999" stroke-width="0.80"/>
+<text x="240.00" y="274.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">10</text>
+<line x1="320.00" y1="256.00" x2="320.00" y2="261.00" stroke="#999999" stroke-width="0.80"/>
+<text x="320.00" y="274.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">20</text>
+<line x1="400.00" y1="256.00" x2="400.00" y2="261.00" stroke="#999999" stroke-width="0.80"/>
+<text x="400.00" y="274.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">30</text>
+<line x1="480.00" y1="256.00" x2="480.00" y2="261.00" stroke="#999999" stroke-width="0.80"/>
+<text x="480.00" y="274.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">40</text>
+<line x1="560.00" y1="256.00" x2="560.00" y2="261.00" stroke="#999999" stroke-width="0.80"/>
+<text x="560.00" y="274.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">50</text>
+<line x1="640.00" y1="256.00" x2="640.00" y2="261.00" stroke="#999999" stroke-width="0.80"/>
+<text x="640.00" y="274.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">60</text>
+<line x1="720.00" y1="256.00" x2="720.00" y2="261.00" stroke="#999999" stroke-width="0.80"/>
+<text x="720.00" y="274.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">70</text>
+<text x="734.00" y="274.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">seconds</text>
+</svg>
