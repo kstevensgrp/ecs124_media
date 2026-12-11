@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 16 880 432">
+<text x="60.00" y="58.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.00" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">The classical methods of this unit</text>
+<rect x="60.00" y="92.00" width="52.00" height="40.00" fill="none" stroke="#000000" stroke-width="1.20" rx="3.0"/>
+<text x="86.00" y="117.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">P</text>
+<line x1="118.00" y1="112.00" x2="162.00" y2="112.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 162.00 112.00 L 154.80 114.80 L 154.80 109.20 Z" fill="#000000"/>
+<rect x="168.00" y="92.00" width="128.00" height="40.00" fill="none" stroke="#000000" stroke-width="1.20" rx="3.0"/>
+<text x="232.00" y="117.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">preprocess</text>
+<line x1="302.00" y1="112.00" x2="346.00" y2="112.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 346.00 112.00 L 338.80 114.80 L 338.80 109.20 Z" fill="#000000"/>
+<rect x="352.00" y="92.00" width="118.00" height="40.00" fill="#e9e9e9" stroke="#000000" stroke-width="1.20" rx="3.0"/>
+<text x="411.00" y="117.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">the tables</text>
+<rect x="352.00" y="154.00" width="118.00" height="34.00" fill="none" stroke="#000000" stroke-width="1.20" rx="3.0"/>
+<text x="411.00" y="176.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">T</text>
+<line x1="411.00" y1="152.00" x2="411.00" y2="136.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 411.00 136.00 L 413.80 143.20 L 408.20 143.20 Z" fill="#000000"/>
+<line x1="476.00" y1="112.00" x2="520.00" y2="112.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 520.00 112.00 L 512.80 114.80 L 512.80 109.20 Z" fill="#000000"/>
+<rect x="526.00" y="92.00" width="104.00" height="40.00" fill="none" stroke="#000000" stroke-width="1.20" rx="3.0"/>
+<text x="578.00" y="117.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">search</text>
+<line x1="636.00" y1="112.00" x2="680.00" y2="112.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 680.00 112.00 L 672.80 114.80 L 672.80 109.20 Z" fill="#000000"/>
+<text x="690.00" y="110.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">all occurrences of P in T</text>
+<text x="690.00" y="126.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.00" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve"></text>
+<text x="60.00" y="262.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.00" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">Suffix trees, Unit 3</text>
+<rect x="60.00" y="296.00" width="52.00" height="40.00" fill="none" stroke="#000000" stroke-width="1.20" rx="3.0"/>
+<text x="86.00" y="321.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">T</text>
+<line x1="118.00" y1="316.00" x2="162.00" y2="316.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 162.00 316.00 L 154.80 318.80 L 154.80 313.20 Z" fill="#000000"/>
+<rect x="168.00" y="296.00" width="128.00" height="40.00" fill="none" stroke="#000000" stroke-width="1.20" rx="3.0"/>
+<text x="232.00" y="321.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">preprocess</text>
+<line x1="302.00" y1="316.00" x2="346.00" y2="316.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 346.00 316.00 L 338.80 318.80 L 338.80 313.20 Z" fill="#000000"/>
+<rect x="352.00" y="296.00" width="118.00" height="40.00" fill="#e9e9e9" stroke="#000000" stroke-width="1.20" rx="3.0"/>
+<text x="411.00" y="321.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">the index</text>
+<rect x="352.00" y="358.00" width="118.00" height="34.00" fill="none" stroke="#000000" stroke-width="1.20" rx="3.0"/>
+<text x="411.00" y="380.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="15.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">P</text>
+<line x1="411.00" y1="356.00" x2="411.00" y2="340.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 411.00 340.00 L 413.80 347.20 L 408.20 347.20 Z" fill="#000000"/>
+<line x1="476.00" y1="316.00" x2="520.00" y2="316.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 520.00 316.00 L 512.80 318.80 L 512.80 313.20 Z" fill="#000000"/>
+<rect x="526.00" y="296.00" width="104.00" height="40.00" fill="none" stroke="#000000" stroke-width="1.20" rx="3.0"/>
+<text x="578.00" y="321.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">search</text>
+<line x1="636.00" y1="316.00" x2="680.00" y2="316.00" stroke="#000000" stroke-width="1.20"/>
+<path d="M 680.00 316.00 L 672.80 318.80 L 672.80 313.20 Z" fill="#000000"/>
+<text x="690.00" y="314.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">all occurrences of P in T</text>
+<text x="690.00" y="330.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.00" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve"></text>
+<text x="60.00" y="226.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">The pattern is preprocessed, and the text may not be known yet.</text>
+<text x="60.00" y="430.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">The text is preprocessed once, and the patterns arrive later.</text>
+</svg>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="544" viewBox="0 16 820 544">
+<line x1="150.00" y1="476.00" x2="750.00" y2="476.00" stroke="#000000" stroke-width="1.10"/>
+<line x1="150.00" y1="46.00" x2="150.00" y2="476.00" stroke="#000000" stroke-width="1.10"/>
+<line x1="150.00" y1="476.00" x2="150.00" y2="481.00" stroke="#000000" stroke-width="1.00"/>
+<text x="150.00" y="495.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">0</text>
+<line x1="270.00" y1="476.00" x2="270.00" y2="481.00" stroke="#000000" stroke-width="1.00"/>
+<text x="270.00" y="495.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">20</text>
+<line x1="390.00" y1="476.00" x2="390.00" y2="481.00" stroke="#000000" stroke-width="1.00"/>
+<text x="390.00" y="495.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">40</text>
+<line x1="510.00" y1="476.00" x2="510.00" y2="481.00" stroke="#000000" stroke-width="1.00"/>
+<text x="510.00" y="495.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">60</text>
+<line x1="630.00" y1="476.00" x2="630.00" y2="481.00" stroke="#000000" stroke-width="1.00"/>
+<text x="630.00" y="495.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">80</text>
+<line x1="750.00" y1="476.00" x2="750.00" y2="481.00" stroke="#000000" stroke-width="1.00"/>
+<text x="750.00" y="495.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">100</text>
+<line x1="145.00" y1="476.00" x2="150.00" y2="476.00" stroke="#000000" stroke-width="1.00"/>
+<text x="141.00" y="479.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="end" font-weight="normal" xml:space="preserve">0</text>
+<line x1="145.00" y1="404.33" x2="150.00" y2="404.33" stroke="#000000" stroke-width="1.00"/>
+<text x="141.00" y="407.83" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="end" font-weight="normal" xml:space="preserve">300</text>
+<line x1="145.00" y1="332.67" x2="150.00" y2="332.67" stroke="#000000" stroke-width="1.00"/>
+<text x="141.00" y="336.17" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="end" font-weight="normal" xml:space="preserve">600</text>
+<line x1="145.00" y1="261.00" x2="150.00" y2="261.00" stroke="#000000" stroke-width="1.00"/>
+<text x="141.00" y="264.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="end" font-weight="normal" xml:space="preserve">900</text>
+<line x1="145.00" y1="189.33" x2="150.00" y2="189.33" stroke="#000000" stroke-width="1.00"/>
+<text x="141.00" y="192.83" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="end" font-weight="normal" xml:space="preserve">1200</text>
+<line x1="145.00" y1="117.67" x2="150.00" y2="117.67" stroke="#000000" stroke-width="1.00"/>
+<text x="141.00" y="121.17" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="end" font-weight="normal" xml:space="preserve">1500</text>
+<line x1="145.00" y1="46.00" x2="150.00" y2="46.00" stroke="#000000" stroke-width="1.00"/>
+<text x="141.00" y="49.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.50" fill="#555555" text-anchor="end" font-weight="normal" xml:space="preserve">1800</text>
+<text x="450.00" y="514.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">n, the length of the text</text>
+<g transform="translate(98.00,261.00) rotate(-90)">
+<text x="0.00" y="0.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">comparisons in the worst case</text>
+</g>
+<polyline points="270.00,471.22 276.00,466.44 282.00,461.67 288.00,456.89 294.00,452.11 300.00,447.33 306.00,442.56 312.00,437.78 318.00,433.00 324.00,428.22 330.00,423.44 336.00,418.67 342.00,413.89 348.00,409.11 354.00,404.33 360.00,399.56 366.00,394.78 372.00,390.00 378.00,385.22 384.00,380.44 390.00,375.67 396.00,370.89 402.00,366.11 408.00,361.33 414.00,356.56 420.00,351.78 426.00,347.00 432.00,342.22 438.00,337.44 444.00,332.67 450.00,327.89 456.00,323.11 462.00,318.33 468.00,313.56 474.00,308.78 480.00,304.00 486.00,299.22 492.00,294.44 498.00,289.67 504.00,284.89 510.00,280.11 516.00,275.33 522.00,270.56 528.00,265.78 534.00,261.00 540.00,256.22 546.00,251.44 552.00,246.67 558.00,241.89 564.00,237.11 570.00,232.33 576.00,227.56 582.00,222.78 588.00,218.00 594.00,213.22 600.00,208.44 606.00,203.67 612.00,198.89 618.00,194.11 624.00,189.33 630.00,184.56 636.00,179.78 642.00,175.00 648.00,170.22 654.00,165.44 660.00,160.67 666.00,155.89 672.00,151.11 678.00,146.33 684.00,141.56 690.00,136.78 696.00,132.00 702.00,127.22 708.00,122.44 714.00,117.67 720.00,112.89 726.00,108.11 732.00,103.33 738.00,98.56 744.00,93.78 750.00,89.00" fill="none" stroke="#000000" stroke-width="1.8"/>
+<text x="522.00" y="234.56" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">m(n − m + 1)</text>
+<text x="522.00" y="252.56" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">slope m</text>
+<polyline points="270.00,466.44 276.00,466.21 282.00,465.97 288.00,465.73 294.00,465.49 300.00,465.25 306.00,465.01 312.00,464.77 318.00,464.53 324.00,464.29 330.00,464.06 336.00,463.82 342.00,463.58 348.00,463.34 354.00,463.10 360.00,462.86 366.00,462.62 372.00,462.38 378.00,462.14 384.00,461.91 390.00,461.67 396.00,461.43 402.00,461.19 408.00,460.95 414.00,460.71 420.00,460.47 426.00,460.23 432.00,459.99 438.00,459.76 444.00,459.52 450.00,459.28 456.00,459.04 462.00,458.80 468.00,458.56 474.00,458.32 480.00,458.08 486.00,457.84 492.00,457.61 498.00,457.37 504.00,457.13 510.00,456.89 516.00,456.65 522.00,456.41 528.00,456.17 534.00,455.93 540.00,455.69 546.00,455.46 552.00,455.22 558.00,454.98 564.00,454.74 570.00,454.50 576.00,454.26 582.00,454.02 588.00,453.78 594.00,453.54 600.00,453.31 606.00,453.07 612.00,452.83 618.00,452.59 624.00,452.35 630.00,452.11 636.00,451.87 642.00,451.63 648.00,451.39 654.00,451.16 660.00,450.92 666.00,450.68 672.00,450.44 678.00,450.20 684.00,449.96 690.00,449.72 696.00,449.48 702.00,449.24 708.00,449.01 714.00,448.77 720.00,448.53 726.00,448.29 732.00,448.05 738.00,447.81 744.00,447.57 750.00,447.33" fill="none" stroke="#000000" stroke-width="1.8"/>
+<text x="654.00" y="415.16" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">n + m</text>
+<text x="654.00" y="433.16" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">slope 1</text>
+<text x="162.00" y="74.67" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.00" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">m = 20</text>
+</svg>

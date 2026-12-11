@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="432" viewBox="0 16 880 432">
+<text x="60.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">case 1</text>
+<rect x="150.00" y="92.00" width="600.00" height="34.00" fill="none" stroke="#999999" stroke-width="1.00" rx="2.0"/>
+<text x="136.00" y="115.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="16.00" fill="#000000" text-anchor="end" font-weight="normal" xml:space="preserve">P</text>
+<rect x="151.00" y="93.00" width="204.00" height="32.00" fill="#e9e9e9" stroke="none" stroke-width="1.00" rx="0.0"/>
+<rect x="402.00" y="93.00" width="204.00" height="32.00" fill="#e9e9e9" stroke="none" stroke-width="1.00" rx="0.0"/>
+<rect x="402.00" y="92.00" width="204.00" height="34.00" fill="none" stroke="#000000" stroke-width="1.30" rx="2.0"/>
+<rect x="150.00" y="92.00" width="204.00" height="34.00" fill="none" stroke="#000000" stroke-width="1.30" rx="2.0" stroke-dasharray="4 3"/>
+<text x="252.00" y="115.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">prefix</text>
+<text x="504.00" y="115.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">the right-most Z-box</text>
+<text x="402.00" y="82.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">l</text>
+<line x1="402.00" y1="88.00" x2="402.00" y2="92.00" stroke="#000000" stroke-width="1.20"/>
+<text x="606.00" y="82.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">r</text>
+<line x1="606.00" y1="88.00" x2="606.00" y2="92.00" stroke="#000000" stroke-width="1.20"/>
+<line x1="678.00" y1="164.00" x2="678.00" y2="132.00" stroke="#000000" stroke-width="1.30"/>
+<path d="M 678.00 132.00 L 680.80 139.20 L 675.20 139.20 Z" fill="#000000"/>
+<text x="678.00" y="184.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">i</text>
+<text x="60.00" y="218.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">i is beyond r: nothing is known yet, so compare from scratch</text>
+<text x="60.00" y="254.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">case 2</text>
+<rect x="150.00" y="284.00" width="600.00" height="34.00" fill="none" stroke="#999999" stroke-width="1.00" rx="2.0"/>
+<text x="136.00" y="307.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="16.00" fill="#000000" text-anchor="end" font-weight="normal" xml:space="preserve">P</text>
+<rect x="151.00" y="285.00" width="204.00" height="32.00" fill="#e9e9e9" stroke="none" stroke-width="1.00" rx="0.0"/>
+<rect x="402.00" y="285.00" width="204.00" height="32.00" fill="#e9e9e9" stroke="none" stroke-width="1.00" rx="0.0"/>
+<rect x="402.00" y="284.00" width="204.00" height="34.00" fill="none" stroke="#000000" stroke-width="1.30" rx="2.0"/>
+<rect x="150.00" y="284.00" width="204.00" height="34.00" fill="none" stroke="#000000" stroke-width="1.30" rx="2.0" stroke-dasharray="4 3"/>
+<text x="252.00" y="307.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">prefix</text>
+<text x="504.00" y="307.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">the right-most Z-box</text>
+<text x="402.00" y="274.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">l</text>
+<line x1="402.00" y1="280.00" x2="402.00" y2="284.00" stroke="#000000" stroke-width="1.20"/>
+<text x="606.00" y="274.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">r</text>
+<line x1="606.00" y1="280.00" x2="606.00" y2="284.00" stroke="#000000" stroke-width="1.20"/>
+<line x1="510.00" y1="356.00" x2="510.00" y2="324.00" stroke="#000000" stroke-width="1.30"/>
+<path d="M 510.00 324.00 L 512.80 331.20 L 507.20 331.20 Z" fill="#000000"/>
+<text x="510.00" y="376.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">i</text>
+<text x="60.00" y="410.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">i is inside the box: Z[i − l] is already known</text>
+</svg>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="384" viewBox="0 16 880 384">
+<text x="222.00" y="112.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.50" fill="#000000" text-anchor="end" font-weight="normal" xml:space="preserve">random</text>
+<rect x="240.00" y="92.00" width="104.39" height="34.00" fill="#b8b8b8" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="292.19" y="114.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">A</text>
+<text x="292.19" y="140.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">25%</text>
+<rect x="344.39" y="92.00" width="104.12" height="34.00" fill="#e9e9e9" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="396.45" y="114.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">C</text>
+<text x="396.45" y="140.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">25%</text>
+<rect x="448.50" y="92.00" width="105.47" height="34.00" fill="#b8b8b8" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="501.24" y="114.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">G</text>
+<text x="501.24" y="140.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">25%</text>
+<rect x="553.98" y="92.00" width="106.02" height="34.00" fill="#e9e9e9" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="606.99" y="114.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">T</text>
+<text x="606.99" y="140.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">25%</text>
+<text x="222.00" y="186.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.50" fill="#000000" text-anchor="end" font-weight="normal" xml:space="preserve">repetitive</text>
+<rect x="240.00" y="166.00" width="226.93" height="34.00" fill="#b8b8b8" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="353.47" y="188.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">A</text>
+<text x="353.47" y="214.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">54%</text>
+<rect x="466.93" y="166.00" width="79.98" height="34.00" fill="#e9e9e9" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="506.92" y="188.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">C</text>
+<text x="506.92" y="214.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">19%</text>
+<rect x="546.91" y="166.00" width="37.68" height="34.00" fill="#b8b8b8" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="565.75" y="188.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">G</text>
+<text x="565.75" y="214.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">9%</text>
+<rect x="584.59" y="166.00" width="75.41" height="34.00" fill="#e9e9e9" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="622.30" y="188.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">T</text>
+<text x="622.30" y="214.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">18%</text>
+<text x="222.00" y="260.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.50" fill="#000000" text-anchor="end" font-weight="normal" xml:space="preserve">CPS1</text>
+<rect x="240.00" y="240.00" width="134.74" height="34.00" fill="#b8b8b8" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="307.37" y="262.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">A</text>
+<text x="307.37" y="288.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">32%</text>
+<rect x="374.74" y="240.00" width="70.38" height="34.00" fill="#e9e9e9" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="409.93" y="262.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">C</text>
+<text x="409.93" y="288.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">17%</text>
+<rect x="445.12" y="240.00" width="76.10" height="34.00" fill="#b8b8b8" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="483.17" y="262.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">G</text>
+<text x="483.17" y="288.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">18%</text>
+<rect x="521.22" y="240.00" width="138.78" height="34.00" fill="#e9e9e9" stroke="#999999" stroke-width="0.80" rx="0.0"/>
+<text x="590.61" y="262.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13.00" fill="#000000" text-anchor="middle" font-weight="normal" xml:space="preserve">T</text>
+<text x="590.61" y="288.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.00" fill="#555555" text-anchor="middle" font-weight="normal" xml:space="preserve">33%</text>
+<text x="680.00" y="182.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">the 12-mer starts with A, and</text>
+<text x="680.00" y="200.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">AGC occurs over 3,000 times</text>
+<text x="680.00" y="218.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">in this text</text>
+<text x="680.00" y="246.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#000000" text-anchor="start" font-weight="normal" xml:space="preserve">the 20-mers start with T</text>
+<text x="240.00" y="340.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">Where the first character of the pattern is common, many alignments match several characters</text>
+<text x="240.00" y="358.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.50" fill="#555555" text-anchor="start" font-weight="normal" xml:space="preserve">before they fail; where it is rare, most fail on the first comparison.</text>
+</svg>
