@@ -466,16 +466,26 @@ of the lab (the chapter's opening illustration) is not here.
 
 Figures for the Unit 5 Handout. Each figure is provided as an SVG (the vector
 source) and a PNG (1760 px wide, greyscale, for Google Docs). The examples are
-the ones in the docstrings of Lab 5's `perfect_phylogeny.py` and `tree.py`.
+the ones in the docstrings of Lab 5's `perfect_phylogeny.py` and `tree.py`. The
+figures of sections 1, 3 and 4 use the handout's example tree of six taxa (leaves
+A to F, internal nodes 1 to 4; every edge has weight 1 except the edge to B, 2,
+and the edge to F, 4).
 
 | figure | what it shows |
 |---|---|
 | `table-and-tree` | a character table of three characters for the taxa cat, dog, elephant, mouse, rabbit and rat (a row is a character, a column a taxon), a perfect phylogeny for it with each character on one edge, and a table of two characters for the taxa A to D that has no perfect phylogeny |
 | `sort-characters` | sorting the characters: a table of five characters with the number of 1s in each, the two that are dropped (one with a single 1, one a copy of another), and the three that are kept, most 1s first, with their new names 1, 2 and 3 |
 | `sort-and-build` | sort and build on the sorted table: for each taxon, the characters it has and what its path adds to the tree; and the tree, with node 0 the root, node i for character i, and a leaf for each taxon |
-| `nested-or-disjoint` | Unit 5 Handout Figure 2 (2.2): two characters i and j on the same six taxa as rows of a table and as sets of taxa, in three panels: nested (`001101`, `001100`; pairs 00, 10, 11), disjoint (`111000`, `000110`; pairs 00, 01, 10) and neither (`111000`, `100001`; all four pairs, incompatible) |
+| `nested-or-disjoint` | Unit 5 Handout Figure 4 (2.2): two characters i and j on the same six taxa as rows of a table and as sets of taxa, in three panels: nested (`001101`, `001100`; pairs 00, 10, 11), disjoint (`111000`, `000110`; pairs 00, 01, 10) and neither (`111000`, `100001`; all four pairs, incompatible) |
 | `tree-dictionary` | Unit 5 Handout Figure A.1 (Appendix A.1): what a Lab 5 `Tree` holds. The tree of the `get_distances_from` docstring (leaves A, B, C, D, internal nodes 1 and 2, edge weights 11, 2, 4, 6, 7) beside its `neighbors` dictionary, in which every edge appears twice |
 | `matrix-dictionary` | Unit 5 Handout Figure A.2 (Appendix A.3): what a Lab 5 `DistanceMatrix` holds. The path lengths between the leaves A, B and C of the tree of `tree-dictionary` as a matrix, beside the list `names` and the dictionary of dictionaries `distance` |
+| `tree-terms` | Unit 5 Handout Figure 1 (1.2): the example tree of six taxa with the weight of each edge, drawn to scale; a grey band on the path from A to F, of length 7; a dashed line across the edge between nodes 1 and 4, which splits A and B from C, D, E and F |
+| `rooted-unrooted` | Unit 5 Handout Figure 2 (1.2): the example tree three times, without weights: unrooted; rooted at node 1, which is `(A,B,((C,D),(E,F)));`; and rooted at a new node placed on the edge to F |
+| `triangle-inequality` | Unit 5 Handout Figure 7 (3.2): the triangle inequality by example. The distances 3, 7 and 8 between the taxa A, B and F as the sides of a triangle; the tree that fits them, with weights 1, 2 and 6; and the numbers 2, 3 and 9, which are not distances because 9 > 2 + 3 (a tree would need a weight of −2) |
+| `ultrametric-tree` | Unit 5 Handout Figure 8 (3.3): the tree UPGMA builds from the distances between the six taxa, against a scale of ages (nodes 1 to 5 at ages 1, 1.5, 2, 2.25 and 3.4), beside the example tree; UPGMA joins E with C and D, and in the example tree E is next to F |
+| `closest-not-neighbors` | Unit 5 Handout Figure 9 (3.4): the tree of `tree-dictionary`, its distance matrix D with total distances, and its neighbor-joining matrix D*. The closest pair, B and C (12), are not neighboring leaves; D* is smallest (−68) for A, B and for C, D. The example of Compeau & Pevzner, Figs. 7.9, 7.10 and 7.18 |
+| `joining-step` | Unit 5 Handout Figure 10 (3.5): the first step of neighbor joining on the six taxa: D with total distances, D* with its three entries of −36, and the result of joining A and B to node 1 (weights 1 and 2) with the matrix in which node 1 takes their place |
+| `parsimony-score` | Unit 5 Handout Figure 11 (4): the column at index 6 of the six strings (A, B, C, D have A; E, F have T) on the example tree, one change, and on the tree UPGMA builds, two changes; the smallest parsimony scores of the two trees over all columns are 13 and 14 |
 
 ## unit6_notes/
 

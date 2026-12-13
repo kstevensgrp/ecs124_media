@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
+<title>The parsimony score of one column on two trees</title>
+<desc>The column at index 6 of the six strings, in which A, B, C and D have the symbol A and E and F have the symbol T, on two trees. Left: the example tree. Nodes 1, 2 and 4 are labeled A and node 3 is labeled T, and the only change is on the edge between nodes 4 and 3. Right: the tree that UPGMA builds. Every internal node is labeled A, and there are two changes, on the edge to E and on the edge to F. Over all fifteen columns the smallest parsimony scores of the two trees are 13 and 14.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
+<rect width="760" height="330" fill="#ffffff"/>
+<text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">On the example tree</text>
+<line x1="73.72" y1="149.72" x2="102.00" y2="178.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="45.43" y1="234.57" x2="102.00" y2="178.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="170.28" y1="109.72" x2="170.28" y2="149.72" stroke="#000000" stroke-width="1.6"/>
+<line x1="210.28" y1="149.72" x2="170.28" y2="149.72" stroke="#000000" stroke-width="1.6"/>
+<line x1="170.28" y1="246.28" x2="170.28" y2="206.28" stroke="#000000" stroke-width="1.6"/>
+<line x1="330.28" y1="206.28" x2="170.28" y2="206.28" stroke="#000000" stroke-width="1.6"/>
+<line x1="102.00" y1="178.00" x2="142.00" y2="178.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="170.28" y1="149.72" x2="142.00" y2="178.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="170.28" y1="206.28" x2="142.00" y2="178.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="149.78" y1="198.51" x2="162.51" y2="185.78" stroke="#000000" stroke-width="4"/>
+<circle cx="142.00" cy="178.00" r="12" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="142.00" y="182.81" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="102.00" cy="178.00" r="12" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="102.00" y="182.81" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="73.72" cy="149.72" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="62.72" y="145.72" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">A</text>
+<text x="47.72" y="145.72" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">A</text>
+<circle cx="45.43" cy="234.57" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="34.43" y="248.57" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">A</text>
+<text x="19.43" y="248.57" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">B</text>
+<circle cx="170.28" cy="149.72" r="12" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="170.28" y="154.53" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="170.28" cy="109.72" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="170.28" y="97.72" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="170.28" y="82.72" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">C</text>
+<circle cx="210.28" cy="149.72" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="224.28" y="154.72" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">A</text>
+<text x="239.28" y="154.72" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">D</text>
+<circle cx="170.28" cy="206.28" r="12" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="170.28" y="211.09" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">T</text>
+<circle cx="170.28" cy="246.28" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="170.28" y="268.28" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">T</text>
+<text x="170.28" y="283.28" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">E</text>
+<circle cx="330.28" cy="206.28" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="344.28" y="211.28" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">T</text>
+<text x="359.28" y="211.28" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">F</text>
+<text x="20.00" y="299.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">One change. Over all fifteen columns</text>
+<text x="20.00" y="316.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">the smallest score of this tree is 13.</text>
+<line x1="392.00" y1="14.00" x2="392.00" y2="318.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="410.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">On the tree that UPGMA builds</text>
+<line x1="520.00" y1="70.00" x2="452.00" y2="240.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="494.36" y1="158.34" x2="477.64" y2="151.66" stroke="#000000" stroke-width="4"/>
+<line x1="520.00" y1="70.00" x2="588.00" y2="104.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="588.00" y1="104.00" x2="530.00" y2="188.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="588.00" y1="104.00" x2="646.00" y2="142.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="646.00" y1="142.00" x2="608.00" y2="240.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="635.39" y1="194.25" x2="618.61" y2="187.75" stroke="#000000" stroke-width="4"/>
+<line x1="646.00" y1="142.00" x2="684.00" y2="188.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="684.00" y1="188.00" x2="660.00" y2="240.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="684.00" y1="188.00" x2="708.00" y2="240.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="530.00" y1="188.00" x2="506.00" y2="240.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="530.00" y1="188.00" x2="554.00" y2="240.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="506.00" cy="240.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="506.00" y="262.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="506.00" y="278.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">A</text>
+<circle cx="554.00" cy="240.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="554.00" y="262.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="554.00" y="278.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">B</text>
+<circle cx="660.00" cy="240.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="660.00" y="262.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="660.00" y="278.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">C</text>
+<circle cx="708.00" cy="240.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="708.00" y="262.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="708.00" y="278.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">D</text>
+<circle cx="608.00" cy="240.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="608.00" y="262.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">T</text>
+<text x="608.00" y="278.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">E</text>
+<circle cx="452.00" cy="240.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="452.00" y="262.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">T</text>
+<text x="452.00" y="278.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">F</text>
+<circle cx="684.00" cy="188.00" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="684.00" y="193.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="530.00" cy="188.00" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="530.00" y="193.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="646.00" cy="142.00" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="646.00" y="147.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="588.00" cy="104.00" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="588.00" y="109.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<circle cx="520.00" cy="70.00" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="520.00" y="75.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="520.00" y="50.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">root</text>
+<text x="410.00" y="299.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">Two changes: no edge splits E and F from the others.</text>
+<text x="410.00" y="316.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">The smallest score of this tree is 14.</text>
+<line x1="604.00" y1="50.00" x2="604.00" y2="68.00" stroke="#000000" stroke-width="4"/>
+<text x="614.00" y="56.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">an edge on which</text>
+<text x="614.00" y="72.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">the symbol changes</text>
+<text x="20.00" y="46.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">Index 6 of the six strings: A, B, C and D</text>
+<text x="20.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">have A, and E and F have T.</text>
+</svg>

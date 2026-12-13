@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<title>The example tree</title>
+<desc>An unrooted tree with the six leaves A, B, C, D, E and F and the internal nodes 1, 2, 3 and 4. Node 1 is joined to A by an edge of weight 1 and to B by an edge of weight 2. Node 2 is joined to C and to D by edges of weight 1. Node 3 is joined to E by an edge of weight 1 and to F by an edge of weight 4. Node 4 is joined to each of nodes 1, 2 and 3 by an edge of weight 1. Each edge is drawn with a length in proportion to its weight. A grey band marks the path from A to F, through nodes 1, 4 and 3, of length 7. A dashed line crosses the edge between nodes 1 and 4, which splits A and B from C, D, E and F.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
+<rect width="760" height="340" fill="#ffffff"/>
+<text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The example tree</text>
+<line x1="196.85" y1="116.85" x2="252.00" y2="172.00" stroke="#dddddd" stroke-width="13" stroke-linecap="round"/>
+<line x1="252.00" y1="172.00" x2="330.00" y2="172.00" stroke="#dddddd" stroke-width="13" stroke-linecap="round"/>
+<line x1="330.00" y1="172.00" x2="385.15" y2="227.15" stroke="#dddddd" stroke-width="13" stroke-linecap="round"/>
+<line x1="385.15" y1="227.15" x2="697.15" y2="227.15" stroke="#dddddd" stroke-width="13" stroke-linecap="round"/>
+<line x1="196.85" y1="116.85" x2="252.00" y2="172.00" stroke="#000000" stroke-width="1.6"/>
+<text x="232.91" y="140.94" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<line x1="141.69" y1="282.31" x2="252.00" y2="172.00" stroke="#000000" stroke-width="1.6"/>
+<text x="188.36" y="223.67" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<line x1="385.15" y1="38.85" x2="385.15" y2="116.85" stroke="#000000" stroke-width="1.6"/>
+<text x="373.15" y="82.85" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<line x1="463.15" y1="116.85" x2="385.15" y2="116.85" stroke="#000000" stroke-width="1.6"/>
+<text x="424.15" y="109.85" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<line x1="385.15" y1="305.15" x2="385.15" y2="227.15" stroke="#000000" stroke-width="1.6"/>
+<text x="373.15" y="271.15" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<line x1="697.15" y1="227.15" x2="385.15" y2="227.15" stroke="#000000" stroke-width="1.6"/>
+<text x="541.15" y="220.15" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">4</text>
+<line x1="252.00" y1="172.00" x2="330.00" y2="172.00" stroke="#000000" stroke-width="1.6"/>
+<text x="291.00" y="165.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<line x1="385.15" y1="116.85" x2="330.00" y2="172.00" stroke="#000000" stroke-width="1.6"/>
+<text x="349.09" y="140.94" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<line x1="385.15" y1="227.15" x2="330.00" y2="172.00" stroke="#000000" stroke-width="1.6"/>
+<text x="366.06" y="196.09" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="330.00" cy="172.00" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="330.00" y="176.81" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="252.00" cy="172.00" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="252.00" y="176.81" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="196.85" cy="116.85" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="185.85" y="112.85" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">A</text>
+<circle cx="141.69" cy="282.31" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="130.69" y="296.31" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">B</text>
+<circle cx="385.15" cy="116.85" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="385.15" y="121.66" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="385.15" cy="38.85" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="385.15" y="26.85" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<circle cx="463.15" cy="116.85" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="477.15" y="121.85" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">D</text>
+<circle cx="385.15" cy="227.15" r="13" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="385.15" y="231.96" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="385.15" cy="305.15" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="385.15" y="327.15" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">E</text>
+<circle cx="697.15" cy="227.15" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="711.15" y="232.15" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">F</text>
+<line x1="291.00" y1="110.00" x2="291.00" y2="152.00" stroke="#555555" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="291.00" y1="180.00" x2="291.00" y2="234.00" stroke="#555555" stroke-width="1.4" stroke-dasharray="5 4"/>
+<circle cx="509.00" cy="40.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="530.00" y="45.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">a leaf, labeled by a taxon</text>
+<circle cx="509.00" cy="68.00" r="10" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="530.00" y="73.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">an internal node</text>
+<line x1="502.00" y1="98.00" x2="517.00" y2="98.00" stroke="#dddddd" stroke-width="13" stroke-linecap="round"/>
+<line x1="498.00" y1="98.00" x2="521.00" y2="98.00" stroke="#000000" stroke-width="1.6"/>
+<text x="530.00" y="95.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">the path from A to F,</text>
+<text x="530.00" y="111.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">of length 1 + 1 + 1 + 4 = 7</text>
+<line x1="509.00" y1="128.00" x2="509.00" y2="152.00" stroke="#555555" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="530.00" y="137.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">the split made by the edge 1–4:</text>
+<text x="530.00" y="153.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">A, B from C, D, E, F</text>
+<text x="20.00" y="46.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">The number beside an edge is its</text>
+<text x="20.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">weight. Edges are drawn to scale.</text>
+</svg>

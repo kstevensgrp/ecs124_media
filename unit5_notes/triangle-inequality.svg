@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250">
+<title>The triangle inequality</title>
+<desc>Left: the taxa A, B and F of the example drawn as the corners of a triangle whose sides are their distances: 3 between A and B, 7 between A and F, and 8 between B and F. Each distance is no larger than the sum of the other two; for example 8 is no larger than 3 + 7. Middle: the tree that fits the three distances, with one internal node joined to A by an edge of weight 1, to B by an edge of weight 2 and to F by an edge of weight 6. Right: the numbers 2, 3 and 9 for three names X, Y and Z. A line of length 9 joins X and Z, and lines of lengths 2 and 3 from X and from Z cannot reach each other, because 9 is larger than 2 + 3. These numbers are not distances, and a tree for them would need an edge of weight -2.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
+<rect width="760" height="250" fill="#ffffff"/>
+<text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">Three distances</text>
+<line x1="44.00" y1="176.00" x2="32.43" y2="95.83" stroke="#000000" stroke-width="1.6"/>
+<line x1="44.00" y1="176.00" x2="233.00" y2="176.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="32.43" y1="95.83" x2="233.00" y2="176.00" stroke="#000000" stroke-width="1.6"/>
+<text x="26.21" y="139.92" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">3</text>
+<text x="138.50" y="195.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">7</text>
+<text x="138.71" y="126.92" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">8</text>
+<circle cx="44.00" cy="176.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="32.00" y="185.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">A</text>
+<circle cx="32.43" cy="95.83" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="32.43" y="83.83" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">B</text>
+<circle cx="233.00" cy="176.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="246.00" y="181.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">F</text>
+<text x="20.00" y="218.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">From B to F: 8. By way of A:</text>
+<text x="20.00" y="235.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">3 + 7 = 10, which is no shorter.</text>
+<line x1="262.00" y1="14.00" x2="262.00" y2="238.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="278.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The tree that fits them</text>
+<line x1="316.00" y1="150.00" x2="296.91" y2="169.09" stroke="#000000" stroke-width="1.6"/>
+<text x="318.45" y="171.55" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<line x1="316.00" y1="150.00" x2="277.82" y2="111.82" stroke="#000000" stroke-width="1.6"/>
+<text x="308.91" y="126.91" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<line x1="316.00" y1="150.00" x2="478.00" y2="150.00" stroke="#000000" stroke-width="1.6"/>
+<text x="397.00" y="141.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="316.00" cy="150.00" r="9" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<circle cx="296.91" cy="169.09" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="285.91" y="181.09" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">A</text>
+<circle cx="277.82" cy="111.82" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="266.82" y="107.82" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">B</text>
+<circle cx="478.00" cy="150.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="491.00" y="155.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">F</text>
+<text x="278.00" y="218.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">w(A) = (3 + 7 − 8) / 2 = 1</text>
+<text x="278.00" y="235.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">No weight is negative.</text>
+<line x1="506.00" y1="14.00" x2="506.00" y2="238.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="522.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">Numbers that break it</text>
+<line x1="536.00" y1="160.00" x2="734.00" y2="160.00" stroke="#000000" stroke-width="1.6"/>
+<text x="635.00" y="179.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">9</text>
+<line x1="536.00" y1="160.00" x2="577.36" y2="145.04" stroke="#000000" stroke-width="1.6"/>
+<line x1="734.00" y1="160.00" x2="671.96" y2="137.56" stroke="#000000" stroke-width="1.6"/>
+<line x1="583.36" y1="143.04" x2="665.96" y2="139.56" stroke="#999999" stroke-width="1.2" stroke-dasharray="3 4"/>
+<text x="554.68" y="143.52" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<text x="704.98" y="138.78" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">3</text>
+<text x="624.66" y="131.30" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#555555" text-anchor="middle" font-weight="bold">Y ?</text>
+<circle cx="536.00" cy="160.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="524.00" y="165.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">X</text>
+<circle cx="734.00" cy="160.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="746.00" y="165.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">Z</text>
+<text x="522.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">D(X, Y) = 2, D(Y, Z) = 3,</text>
+<text x="522.00" y="79.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">D(X, Z) = 9</text>
+<text x="522.00" y="218.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">9 > 2 + 3: these are not distances.</text>
+<text x="522.00" y="235.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">w(Y) would be (2 + 3 − 9) / 2 = −2.</text>
+</svg>
