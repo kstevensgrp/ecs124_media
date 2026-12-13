@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="474" viewBox="0 0 760 474">
+<title>The distance matrix of the ten genes through the first three merges</title>
+<desc>Four distance matrices, each shown as its upper triangle to one decimal place, with the smallest distance in a box. 1: the ten genes; the smallest distance, 0.7, is between genes 3 and 5. 2: after genes 3 and 5 are merged into cluster 11, which is added as the last name; the smallest distance, 0.9, is between genes 2 and 4. 3: after genes 2 and 4 are merged into cluster 12; the smallest distance, 1.0, is between gene 8 and cluster 11. 4: after gene 8 and cluster 11 are merged into cluster 13; the smallest distance, 1.1, is between gene 10 and cluster 12. In matrices 2 to 4 the column of the new cluster is shaded.</desc>
+<rect width="760" height="474" fill="#ffffff"/>
+<text x="16" y="22" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start" font-weight="bold">1</text>
+<text x="32" y="22" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The ten genes</text>
+<text x="32" y="39" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">the closest pair is 3 and 5, at distance 0.707</text>
+<text x="70" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">1</text>
+<text x="101" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">2</text>
+<text x="132" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">3</text>
+<text x="163" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">4</text>
+<text x="194" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">5</text>
+<text x="225" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">6</text>
+<text x="256" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">7</text>
+<text x="287" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">8</text>
+<text x="318" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">9</text>
+<text x="349" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">10</text>
+<line x1="20" y1="67" x2="354" y2="67" stroke="#bbbbbb" stroke-width="1" stroke-linecap="butt"/>
+<text x="38" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">1</text>
+<text x="101" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.1</text>
+<text x="132" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.2</text>
+<text x="163" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.7</text>
+<text x="194" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.3</text>
+<text x="225" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">2.3</text>
+<text x="256" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">5.1</text>
+<text x="287" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">10.2</text>
+<text x="318" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">6.1</text>
+<text x="349" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.0</text>
+<text x="38" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">2</text>
+<text x="132" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.0</text>
+<text x="163" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">0.9</text>
+<text x="194" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.0</text>
+<text x="225" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.5</text>
+<text x="256" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">10.1</text>
+<text x="287" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.8</text>
+<text x="318" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">2.0</text>
+<text x="349" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.0</text>
+<text x="38" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">3</text>
+<text x="163" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.2</text>
+<rect x="170" y="103.5" width="28" height="16" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="194" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="bold">0.7</text>
+<text x="225" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.1</text>
+<text x="256" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.1</text>
+<text x="287" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.1</text>
+<text x="318" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">10.5</text>
+<text x="349" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.5</text>
+<text x="38" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">4</text>
+<text x="194" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.2</text>
+<text x="225" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.2</text>
+<text x="256" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.5</text>
+<text x="287" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.0</text>
+<text x="318" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.6</text>
+<text x="349" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.1</text>
+<text x="38" y="151" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">5</text>
+<text x="225" y="151" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.2</text>
+<text x="256" y="151" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.5</text>
+<text x="287" y="151" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.0</text>
+<text x="318" y="151" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">10.6</text>
+<text x="349" y="151" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.6</text>
+<text x="38" y="168.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">6</text>
+<text x="256" y="168.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">5.6</text>
+<text x="287" y="168.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.1</text>
+<text x="318" y="168.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.7</text>
+<text x="349" y="168.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.5</text>
+<text x="38" y="186" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">7</text>
+<text x="287" y="186" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.1</text>
+<text x="318" y="186" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.3</text>
+<text x="349" y="186" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.3</text>
+<text x="38" y="203.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">8</text>
+<text x="318" y="203.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.4</text>
+<text x="349" y="203.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.4</text>
+<text x="38" y="221" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">9</text>
+<text x="349" y="221" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.1</text>
+<text x="38" y="238.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">10</text>
+<text x="396" y="22" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start" font-weight="bold">2</text>
+<text x="412" y="22" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">After 3 and 5 are merged into 11</text>
+<text x="412" y="39" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">the closest pair is 2 and 4, at distance 0.866</text>
+<rect x="673" y="50" width="30" height="163.5" fill="#e4e4e4"/>
+<text x="450" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">1</text>
+<text x="481" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">2</text>
+<text x="512" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">4</text>
+<text x="543" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">6</text>
+<text x="574" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">7</text>
+<text x="605" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">8</text>
+<text x="636" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">9</text>
+<text x="667" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">10</text>
+<text x="698" y="62" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">11</text>
+<line x1="400" y1="67" x2="703" y2="67" stroke="#bbbbbb" stroke-width="1" stroke-linecap="butt"/>
+<text x="418" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">1</text>
+<text x="481" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.1</text>
+<text x="512" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.7</text>
+<text x="543" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">2.3</text>
+<text x="574" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">5.1</text>
+<text x="605" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">10.2</text>
+<text x="636" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">6.1</text>
+<text x="667" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.0</text>
+<text x="698" y="81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.3</text>
+<text x="418" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">2</text>
+<rect x="488" y="86" width="28" height="16" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="512" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="bold">0.9</text>
+<text x="543" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.5</text>
+<text x="574" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">10.1</text>
+<text x="605" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.8</text>
+<text x="636" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">2.0</text>
+<text x="667" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.0</text>
+<text x="698" y="98.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.0</text>
+<text x="418" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">4</text>
+<text x="543" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.2</text>
+<text x="574" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.5</text>
+<text x="605" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.0</text>
+<text x="636" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.6</text>
+<text x="667" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.1</text>
+<text x="698" y="116" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.2</text>
+<text x="418" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">6</text>
+<text x="574" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">5.6</text>
+<text x="605" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.1</text>
+<text x="636" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.7</text>
+<text x="667" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.5</text>
+<text x="698" y="133.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.2</text>
+<text x="418" y="151" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">7</text>
+<text x="605" y="151" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.1</text>
+<text x="636" y="151" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.3</text>
+<text x="667" y="151" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.3</text>
+<text x="698" y="151" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.3</text>
+<text x="418" y="168.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">8</text>
+<text x="636" y="168.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.4</text>
+<text x="667" y="168.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.4</text>
+<text x="698" y="168.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.0</text>
+<text x="418" y="186" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">9</text>
+<text x="667" y="186" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.1</text>
+<text x="698" y="186" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">10.5</text>
+<text x="418" y="203.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">10</text>
+<text x="698" y="203.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.5</text>
+<text x="418" y="221" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">11</text>
+<text x="16" y="256" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start" font-weight="bold">3</text>
+<text x="32" y="256" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">After 2 and 4 are merged into 12</text>
+<text x="32" y="273" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">the closest pair is 8 and 11, at distance 1.014</text>
+<rect x="262" y="284" width="30" height="146" fill="#e4e4e4"/>
+<text x="70" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">1</text>
+<text x="101" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">6</text>
+<text x="132" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">7</text>
+<text x="163" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">8</text>
+<text x="194" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">9</text>
+<text x="225" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">10</text>
+<text x="256" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">11</text>
+<text x="287" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">12</text>
+<line x1="20" y1="301" x2="292" y2="301" stroke="#bbbbbb" stroke-width="1" stroke-linecap="butt"/>
+<text x="38" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">1</text>
+<text x="101" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">2.3</text>
+<text x="132" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">5.1</text>
+<text x="163" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">10.2</text>
+<text x="194" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">6.1</text>
+<text x="225" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.0</text>
+<text x="256" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.3</text>
+<text x="287" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.9</text>
+<text x="38" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">6</text>
+<text x="132" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">5.6</text>
+<text x="163" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.1</text>
+<text x="194" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.7</text>
+<text x="225" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.5</text>
+<text x="256" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.2</text>
+<text x="287" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.4</text>
+<text x="38" y="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">7</text>
+<text x="163" y="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.1</text>
+<text x="194" y="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.3</text>
+<text x="225" y="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.3</text>
+<text x="256" y="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.3</text>
+<text x="287" y="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.8</text>
+<text x="38" y="367.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">8</text>
+<text x="194" y="367.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.4</text>
+<text x="225" y="367.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.4</text>
+<rect x="232" y="355" width="28" height="16" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="256" y="367.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="bold">1.0</text>
+<text x="287" y="367.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">12.4</text>
+<text x="38" y="385" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">9</text>
+<text x="225" y="385" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.1</text>
+<text x="256" y="385" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">10.5</text>
+<text x="287" y="385" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.8</text>
+<text x="38" y="402.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">10</text>
+<text x="256" y="402.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.5</text>
+<text x="287" y="402.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.1</text>
+<text x="38" y="420" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">11</text>
+<text x="287" y="420" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.6</text>
+<text x="38" y="437.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">12</text>
+<text x="396" y="256" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start" font-weight="bold">4</text>
+<text x="412" y="256" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">After 8 and 11 are merged into 13</text>
+<text x="412" y="273" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">the closest pair is 10 and 12, at distance 1.074</text>
+<rect x="611" y="284" width="30" height="128.5" fill="#e4e4e4"/>
+<text x="450" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">1</text>
+<text x="481" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">6</text>
+<text x="512" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">7</text>
+<text x="543" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">9</text>
+<text x="574" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">10</text>
+<text x="605" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">12</text>
+<text x="636" y="296" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">13</text>
+<line x1="400" y1="301" x2="641" y2="301" stroke="#bbbbbb" stroke-width="1" stroke-linecap="butt"/>
+<text x="418" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">1</text>
+<text x="481" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">2.3</text>
+<text x="512" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">5.1</text>
+<text x="543" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">6.1</text>
+<text x="574" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.0</text>
+<text x="605" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.9</text>
+<text x="636" y="315" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.6</text>
+<text x="418" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">6</text>
+<text x="512" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">5.6</text>
+<text x="543" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">7.7</text>
+<text x="574" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.5</text>
+<text x="605" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.4</text>
+<text x="636" y="332.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.5</text>
+<text x="418" y="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">7</text>
+<text x="543" y="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.3</text>
+<text x="574" y="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.3</text>
+<text x="605" y="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">9.8</text>
+<text x="636" y="350" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">8.6</text>
+<text x="418" y="367.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">9</text>
+<text x="574" y="367.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.1</text>
+<text x="605" y="367.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">1.8</text>
+<text x="636" y="367.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">10.8</text>
+<text x="418" y="385" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">10</text>
+<rect x="581" y="372.5" width="28" height="16" fill="#ffffff" stroke="#000000" stroke-width="1.3"/>
+<text x="605" y="385" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="bold">1.1</text>
+<text x="636" y="385" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.8</text>
+<text x="418" y="402.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">12</text>
+<text x="636" y="402.5" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#000000" text-anchor="end" font-weight="normal">11.9</text>
+<text x="418" y="420" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="end" font-weight="bold">13</text>
+</svg>

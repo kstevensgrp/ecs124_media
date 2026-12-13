@@ -23,6 +23,7 @@ Media is organized by subject, one folder per subject:
 | `unit3_notes/` | figures for the Unit 3 Handout and the Unit 3 Notes (indexing and database search) |
 | `unit4_notes/` | figures for the Unit 4 Notes and the Unit 4 Handout (genome assembly) |
 | `unit5_notes/` | figures for the Unit 5 Handout (evolutionary trees) |
+| `unit6_notes/` | figures for the Unit 6 Handout (clustering gene expression) |
 
 ## unit1_notes/
 
@@ -475,3 +476,24 @@ the ones in the docstrings of Lab 5's `perfect_phylogeny.py` and `tree.py`.
 | `nested-or-disjoint` | Unit 5 Handout Figure 2 (2.2): two characters i and j on the same six taxa as rows of a table and as sets of taxa, in three panels: nested (`001101`, `001100`; pairs 00, 10, 11), disjoint (`111000`, `000110`; pairs 00, 01, 10) and neither (`111000`, `100001`; all four pairs, incompatible) |
 | `tree-dictionary` | Unit 5 Handout Figure A.1 (Appendix A.1): what a Lab 5 `Tree` holds. The tree of the `get_distances_from` docstring (leaves A, B, C, D, internal nodes 1 and 2, edge weights 11, 2, 4, 6, 7) beside its `neighbors` dictionary, in which every edge appears twice |
 | `matrix-dictionary` | Unit 5 Handout Figure A.2 (Appendix A.3): what a Lab 5 `DistanceMatrix` holds. The path lengths between the leaves A, B and C of the tree of `tree-dictionary` as a matrix, beside the list `names` and the dictionary of dictionaries `distance` |
+
+## unit6_notes/
+
+Figures for the Unit 6 Handout. Each figure is provided as an SVG (the vector
+source) and a PNG (1760 px wide, greyscale, for Google Docs). Every figure is
+computed by running Lab 6's reference code (`kmeans.py`, `hierarchical.py`), on
+the ten genes of the lab's docstrings (`TOY`) or on the point sets that the
+Lab 6 schematics also use. Clusters are told apart by the shape of their
+points, not by color.
+
+| figure | what it shows |
+|---|---|
+| `profile-point` | Unit 6 Handout Figure 1 (1.1): three of the 230 yeast genes (113 JEN1, 188 YNL194C, 60 YGR160W) as rows of the expression matrix and as lines over the seven times, with their distances as points in seven dimensions (0.72 and 9.50) |
+| `good-clustering` | Figure 2 (1.3): the ten genes as points in three dimensions in their three clusters, with the largest distance inside a cluster (5.61, genes 6 and 7) and the smallest between clusters (6.09, genes 1 and 9); and four points on a line at 0, 2, 3 and 5, with the three ways to divide them into two clusters of neighbors, none of which satisfies the Good Clustering Principle |
+| `outliers` | Figure 3 (2.1): 23 points, three clumps and two outliers, with three centers chosen twice: by the Lloyd algorithm (one center in each clump) and by always taking the farthest point as the next center (two of the three centers are the outliers) |
+| `lloyd-steps` | Figure 4 (2.4): the Lloyd algorithm with k = 3 on 21 points in the plane, in six panels: the start, and the two steps alternating until an assignment changes no cluster |
+| `bad-start` | Figure 5 (2.4): five clumps of ten points and k = 5; a start with no center in clump 1 and two in clump 3, and where the Lloyd algorithm stops from it |
+| `merge-steps` | Figure 6 (3.2): the distance matrix of the ten genes at the start and after each of the first three merges (clusters 11, 12 and 13), with the smallest distance boxed and the column of the new cluster shaded |
+| `cut-tree` | Figure 7 (3.3): the tree of the ten genes with its internal nodes named 11 to 19 at the heights of their merges, the cuts for k = 2, 3 and 4, and the lists of cluster numbers that `CUT-TREE` returns |
+| `shape-vs-size` | Figure 8 (4.3): the profiles of genes 1, 2 and 7 of the ten genes, and a table of their Euclidean distances, correlations and Pearson distances |
+| `kmeans-limits` | Figure 9 (4.4): three sets of points (long thin clusters, a cluster that curves around another, a sparse cluster beside dense ones), each with the clusters the eye sees and the clusters at which the Lloyd algorithm stops |

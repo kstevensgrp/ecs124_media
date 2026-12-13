@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="262" viewBox="0 0 760 262">
+<title>Three expression profiles as rows, as lines and as points</title>
+<desc>Three of the 230 yeast genes of Lab 6. Left: their rows of the expression matrix, seven base-2 log ratios at hours -6 to +6 from the diauxic shift. Right: the same three rows drawn as lines over the seven times. Genes 113 (JEN1) and 188 (YNL194C) stay near 0 and then rise above 3 after the shift, almost together; gene 60 (YGR160W) falls to about -3. Below: as points in seven dimensions the first two are at distance 0.72 and the first and third at distance 9.50.</desc>
+<rect width="760" height="262" fill="#ffffff"/>
+<text x="20" y="24" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">Three rows of the expression matrix</text>
+<text x="296" y="48" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">hours from the diauxic shift</text>
+<text x="198" y="68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">−6</text>
+<text x="238" y="68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">−4</text>
+<text x="278" y="68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">−2</text>
+<text x="318" y="68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">0</text>
+<text x="358" y="68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">+2</text>
+<text x="398" y="68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">+4</text>
+<text x="438" y="68" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">+6</text>
+<line x1="20" y1="76" x2="444" y2="76" stroke="#bbbbbb" stroke-width="1" stroke-linecap="butt"/>
+<line x1="20" y1="94" x2="44" y2="94" stroke="#000000" stroke-width="2.2" stroke-linecap="butt"/>
+<text x="52" y="98" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">gene 113</text>
+<text x="112" y="98" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">JEN1</text>
+<text x="198" y="98" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">−0.5</text>
+<text x="238" y="98" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">−0.1</text>
+<text x="278" y="98" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">0.0</text>
+<text x="318" y="98" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">−0.3</text>
+<text x="358" y="98" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">0.1</text>
+<text x="398" y="98" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">3.5</text>
+<text x="438" y="98" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">3.8</text>
+<line x1="20" y1="124" x2="44" y2="124" stroke="#000000" stroke-width="1.8" stroke-linecap="butt" stroke-dasharray="6 4"/>
+<text x="52" y="128" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">gene 188</text>
+<text x="112" y="128" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">YNL194C</text>
+<text x="198" y="128" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">−0.3</text>
+<text x="238" y="128" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">0.0</text>
+<text x="278" y="128" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">0.1</text>
+<text x="318" y="128" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">−0.2</text>
+<text x="358" y="128" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">0.3</text>
+<text x="398" y="128" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">3.8</text>
+<text x="438" y="128" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">3.3</text>
+<line x1="20" y1="154" x2="44" y2="154" stroke="#999999" stroke-width="2.6" stroke-linecap="butt"/>
+<text x="52" y="158" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">gene 60</text>
+<text x="112" y="158" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">YGR160W</text>
+<text x="198" y="158" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">0.3</text>
+<text x="238" y="158" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">0.1</text>
+<text x="278" y="158" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">−0.3</text>
+<text x="318" y="158" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">−1.5</text>
+<text x="358" y="158" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">−1.5</text>
+<text x="398" y="158" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">−2.5</text>
+<text x="438" y="158" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12.5" fill="#000000" text-anchor="end" font-weight="normal">−3.2</text>
+<line x1="20" y1="172" x2="444" y2="172" stroke="#bbbbbb" stroke-width="1" stroke-linecap="butt"/>
+<text x="20" y="202" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">As points in seven dimensions</text>
+<text x="20" y="224" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">d(gene 113, gene 188) = 0.72: similar profiles, close points</text>
+<text x="20" y="244" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#000000" text-anchor="start" font-weight="normal">d(gene 113, gene 60) = 9.50: opposite profiles, distant points</text>
+<text x="486" y="24" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The same rows as lines</text>
+<path d="M 500 40 V 216 H 738" fill="none" stroke="#000000" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="496" y1="211.81" x2="500" y2="211.81" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="492" y="215.81" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="end" font-weight="normal">−4</text>
+<line x1="496" y1="169.9" x2="500" y2="169.9" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="492" y="173.9" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="end" font-weight="normal">−2</text>
+<line x1="496" y1="128" x2="500" y2="128" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="492" y="132" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="end" font-weight="normal">0</text>
+<line x1="496" y1="86.1" x2="500" y2="86.1" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="492" y="90.1" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="end" font-weight="normal">2</text>
+<line x1="496" y1="44.19" x2="500" y2="44.19" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="492" y="48.19" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="end" font-weight="normal">4</text>
+<line x1="500" y1="128" x2="738" y2="128" stroke="#bbbbbb" stroke-width="1" stroke-linecap="butt" stroke-dasharray="3 3"/>
+<line x1="512" y1="216" x2="512" y2="220" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="512" y="234" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="middle" font-weight="normal">−6</text>
+<line x1="547.67" y1="216" x2="547.67" y2="220" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="547.67" y="234" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="middle" font-weight="normal">−4</text>
+<line x1="583.33" y1="216" x2="583.33" y2="220" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="583.33" y="234" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="middle" font-weight="normal">−2</text>
+<line x1="619" y1="216" x2="619" y2="220" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="619" y="234" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="middle" font-weight="normal">0</text>
+<line x1="654.67" y1="216" x2="654.67" y2="220" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="654.67" y="234" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="middle" font-weight="normal">+2</text>
+<line x1="690.33" y1="216" x2="690.33" y2="220" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="690.33" y="234" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="middle" font-weight="normal">+4</text>
+<line x1="726" y1="216" x2="726" y2="220" stroke="#000000" stroke-width="1.2" stroke-linecap="butt"/>
+<text x="726" y="234" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#555555" text-anchor="middle" font-weight="normal">+6</text>
+<text x="619" y="252" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">hours from the diauxic shift</text>
+<path d="M 512 121.25 L 547.67 125.81 L 583.33 133.26 L 619 159.12 L 654.67 159.02 L 690.33 180.56 L 726 195.34" fill="none" stroke="#999999" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 512 134.01 L 547.67 127.39 L 583.33 125.15 L 619 131.43 L 654.67 121.63 L 690.33 47.62 L 726 58.4" fill="none" stroke="#000000" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/>
+<path d="M 512 138.17 L 547.67 129.47 L 583.33 127.08 L 619 134.99 L 654.67 125.48 L 690.33 55.21 L 726 47.62" fill="none" stroke="#000000" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
