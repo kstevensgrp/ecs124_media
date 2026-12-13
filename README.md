@@ -107,7 +107,8 @@ source, for slides and print) and a PNG (for Google Docs, which cannot embed SVG
 
 ## unit2_notes/
 
-Figures for the Unit 2 Handout. Each figure is provided as an SVG (the vector
+Figures for the Unit 2 Handout, and the figures drawn for the Unit 2 slide outline (the last four rows).
+Each figure is provided as an SVG (the vector
 source) and a PNG (1760 px wide, greyscale, for Google Docs).
 
 | figure | what it shows |
@@ -128,6 +129,10 @@ source) and a PNG (1760 px wide, greyscale, for Google Docs).
 | `art-tour-recurrence` | Appendix B Figure B4: the art-tour recurrence best[i][j] = max[best[i − 1][j] + south[i][j], best[i][j − 1] + east[i][j]]: (a) the two ways into corner (i, j), from the north along the edge south[i][j] and from the west along the edge east[i][j]; (b) the values at the corner of 3rd and D, node (2, 3), of Figure B3: best[1][3] = 2 and south[2][3] = 1 (D Street), best[2][2] = 9 and east[2][3] = 3 (3rd Street), so best[2][3] = max[3, 12] = 12, with the winning edge drawn heavy |
 | `blosum62-taylor` | Appendix B Figure B5: the BLOSUM62 scores with rows and columns in the order of a complete-linkage clustering of the matrix (distance 3 − s(x, y)), the tree on top, positive scores shaded, and the clusters boxed and labelled with the best-matching class of Taylor (1986) as tabulated by Livingstone & Barton (1993): tiny (A G S), proline, positive (K R; Taylor also has H), negative (D E), aromatic (F W Y; −H), aliphatic (I L V + M), charged (D E H K R + N Q), hydrophobic (C F I L M T V W Y; Taylor also has A G H K). Computed from the published matrix (Biopython); no figure from either paper is reproduced |
 | `taylor-classes` | Unit 2 Notes section 4: Taylor's (1986) classes of amino acids as a Venn diagram, redrawn in our own layout from the table of Livingstone & Barton (1993): hydrophobic (shaded), polar, small (dashed), with aliphatic, aromatic, charged (positive and negative dotted inside it), tiny and proline; every letter lies inside exactly the sets it belongs to (checked by the generator) |
+| `sequencing-pipeline-f508del` | Unit 2 slide outline (slide 1.2): a sequencing pipeline in three numbered steps. (1) Sequence: a photograph of an Illumina MiSeq with three reads under it; (2) Map the reads to the reference: 40 bases of CFTR exon 11 from Lab 2's `f508del_pair.fasta` with five of the patient's reads under them, the three missing bases shaded and drawn as dashes at the leftmost placement (TCT), and chr7:117,559,590 marked; (3) Call the variant: F508del, chr7:117,559,590, reference ATCT, patient A, 3 bases deleted. The photograph is Illumina's product image, not a course drawing; the instructor has permission to use it, and it is in color. Steps 2 and 3 are course drawings |
+| `performing-the-edits` | Unit 2 slide outline (slide 4.2): the edit transcript RIMDMDMMI applied to S1 = vintner, a start row and one row for each operation. Each row shows S1 and S2 = writers with a caret under character next1 and character next2 (characters already passed in gray), and S1 as edited so far, bold where it already agrees with S2: vintner, wintner, wrintner, wrintner, writner, writner, writer, writer, writer, writers (computed by the generator from the slide's rules) |
+| `nbd1-human-mouse-identity` | Unit 2 slide outline (slide 5.9): the global alignment of human and mouse CFTR NBD1 (residues 388 to 677 of `cftr_nbd1_6species.fasta`, BLOSUM62, gap 8; the Part B demonstration of Lab 2's reference solution) as one row of 290 columns, dark where the two residues are the same (224 columns) and light where they differ (66); the alignment has no spaces. F508 is marked; it is F in mouse too. Residue numbers along the bottom |
+| `transitions-transversions-hoxd70` | Unit 2 slide outline (slide 9.6): the four bases as a square, the purines A and G on the left and the pyrimidines C and T on the right, with the HOXD70 score on each of the six edges: the two transitions (A–G, C–T; solid) score −31, and the four transversions (dashed) score −114 (A–C, G–T), −123 (A–T) and −125 (C–G) |
 
 ## unit3_notes/
 
