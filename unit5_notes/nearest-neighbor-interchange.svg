@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="250" viewBox="0 0 760 250">
+<title>A nearest neighbor interchange</title>
+<desc>Three unrooted trees of the six taxa, each drawn around one edge between two internal nodes, with two subtrees at each end of the edge. Left: the example tree, with A and B at one end and the subtrees C, D and E, F at the other; its smallest parsimony score for the six strings is 13. Middle: B exchanged with the subtree C, D; score 14. Right: B exchanged with the subtree E, F; score 14.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
+<rect width="760" height="250" fill="#ffffff"/>
+<text x="14.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The example tree</text>
+<line x1="106.00" y1="128.00" x2="70.00" y2="78.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="70.00" cy="78.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="57.00" y="83.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">A</text>
+<line x1="106.00" y1="128.00" x2="70.00" y2="178.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="70.00" cy="178.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="57.00" y="183.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">B</text>
+<line x1="166.00" y1="128.00" x2="202.00" y2="78.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="202.00" y1="78.00" x2="230.00" y2="63.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="230.00" cy="63.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="241.00" y="68.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">C</text>
+<line x1="202.00" y1="78.00" x2="230.00" y2="93.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="230.00" cy="93.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="241.00" y="98.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">D</text>
+<circle cx="202.00" cy="78.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<line x1="166.00" y1="128.00" x2="202.00" y2="178.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="202.00" y1="178.00" x2="230.00" y2="163.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="230.00" cy="163.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="241.00" y="168.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">E</text>
+<line x1="202.00" y1="178.00" x2="230.00" y2="193.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="230.00" cy="193.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="241.00" y="198.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">F</text>
+<circle cx="202.00" cy="178.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<line x1="106.00" y1="128.00" x2="166.00" y2="128.00" stroke="#000000" stroke-width="4"/>
+<circle cx="106.00" cy="128.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="166.00" cy="128.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="14.00" y="235.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">smallest parsimony score: 13</text>
+<line x1="252.00" y1="14.00" x2="252.00" y2="238.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="264.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">B exchanged with C, D</text>
+<line x1="356.00" y1="128.00" x2="320.00" y2="78.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="320.00" cy="78.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="307.00" y="83.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">A</text>
+<rect x="266.00" y="150.00" width="74.00" height="56.00" fill="#ededed" rx="8"/>
+<line x1="356.00" y1="128.00" x2="320.00" y2="178.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="320.00" y1="178.00" x2="292.00" y2="163.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="292.00" cy="163.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="281.00" y="168.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">C</text>
+<line x1="320.00" y1="178.00" x2="292.00" y2="193.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="292.00" cy="193.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="281.00" y="198.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">D</text>
+<circle cx="320.00" cy="178.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<rect x="432.00" y="50.00" width="52.00" height="56.00" fill="#ededed" rx="8"/>
+<line x1="416.00" y1="128.00" x2="452.00" y2="78.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="452.00" cy="78.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="465.00" y="83.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">B</text>
+<line x1="416.00" y1="128.00" x2="452.00" y2="178.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="452.00" y1="178.00" x2="480.00" y2="163.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="480.00" cy="163.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="491.00" y="168.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">E</text>
+<line x1="452.00" y1="178.00" x2="480.00" y2="193.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="480.00" cy="193.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="491.00" y="198.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">F</text>
+<circle cx="452.00" cy="178.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<line x1="356.00" y1="128.00" x2="416.00" y2="128.00" stroke="#000000" stroke-width="4"/>
+<circle cx="356.00" cy="128.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="416.00" cy="128.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="264.00" y="235.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">smallest parsimony score: 14</text>
+<line x1="502.00" y1="14.00" x2="502.00" y2="238.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="514.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">B exchanged with E, F</text>
+<line x1="606.00" y1="128.00" x2="570.00" y2="78.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="570.00" cy="78.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="557.00" y="83.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">A</text>
+<rect x="516.00" y="150.00" width="74.00" height="56.00" fill="#ededed" rx="8"/>
+<line x1="606.00" y1="128.00" x2="570.00" y2="178.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="570.00" y1="178.00" x2="542.00" y2="163.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="542.00" cy="163.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="531.00" y="168.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">E</text>
+<line x1="570.00" y1="178.00" x2="542.00" y2="193.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="542.00" cy="193.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="531.00" y="198.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">F</text>
+<circle cx="570.00" cy="178.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<line x1="666.00" y1="128.00" x2="702.00" y2="78.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="702.00" y1="78.00" x2="730.00" y2="63.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="730.00" cy="63.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="741.00" y="68.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">C</text>
+<line x1="702.00" y1="78.00" x2="730.00" y2="93.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="730.00" cy="93.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="741.00" y="98.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">D</text>
+<circle cx="702.00" cy="78.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<rect x="682.00" y="150.00" width="52.00" height="56.00" fill="#ededed" rx="8"/>
+<line x1="666.00" y1="128.00" x2="702.00" y2="178.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="702.00" cy="178.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="715.00" y="183.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">B</text>
+<line x1="606.00" y1="128.00" x2="666.00" y2="128.00" stroke="#000000" stroke-width="4"/>
+<circle cx="606.00" cy="128.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="666.00" cy="128.00" r="5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="514.00" y="235.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">smallest parsimony score: 14</text>
+<text x="14.00" y="46.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">The chosen edge is drawn heavy.</text>
+<text x="264.00" y="46.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">The two subtrees exchanged are shaded.</text>
+</svg>

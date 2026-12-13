@@ -487,6 +487,8 @@ and the edge to F, 4).
 | `closest-not-neighbors` | Unit 5 Handout Figure 9 (3.4): the tree of `tree-dictionary`, its distance matrix D with total distances, and its neighbor-joining matrix D*. The closest pair, B and C (12), are not neighboring leaves; D* is smallest (−68) for A, B and for C, D. The example of Compeau & Pevzner, Figs. 7.9, 7.10 and 7.18 |
 | `joining-step` | Unit 5 Handout Figure 10 (3.5): the first step of neighbor joining on the six taxa: D with total distances, D* with its three entries of −36, and the result of joining A and B to node 1 (weights 1 and 2) with the matrix in which node 1 takes their place |
 | `parsimony-score` | Unit 5 Handout Figure 11 (4): the column at index 6 of the six strings (A, B, C, D have A; E, F have T) on the example tree, one change, and on the tree UPGMA builds, two changes; the smallest parsimony scores of the two trees over all columns are 13 and 14 |
+| `minimum-mutation` | Unit 5 Handout Figure 12 (4): the minimum mutation problem on the column at index 6, on the tree UPGMA builds: beside each internal node the numbers C(v, A) and C(v, T) (node 1: 0, 2; node 2: 0, 2; node 3: 1, 1; node 4: 1, 2; node 5, the root: 2, 2), and how node 3 and the root are computed |
+| `nearest-neighbor-interchange` | Unit 5 Handout Figure 13 (4): a nearest neighbor interchange on the edge between nodes 1 and 4 of the example tree: the tree (smallest parsimony score 13 for the six strings) and the two trees that exchanging B with the subtree C, D or with the subtree E, F gives (14 each) |
 
 ## unit6_notes/
 
