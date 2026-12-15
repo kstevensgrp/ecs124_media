@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
-<title>Repairing a table as a vertex cover</title>
-<desc>Three panels. Left: a character table with six rows, the taxa A to F, and five columns, the characters 0 to 4; read from the top, the columns are 001111, 000011, 001100, 000110 and 010010, and the cells that hold a 1 are shaded. Middle: the conflict graph of the table, with a node for each character and five edges, one for each incompatible pair: 0 and 4, 1 and 3, 1 and 4, 2 and 3, 3 and 4. Right: the same graph with nodes 3 and 4 filled, a smallest vertex cover; every edge has a filled end, and the strings of characters 3 and 4 are struck out.</desc>
+<title>Repairing a table as a node cover</title>
+<desc>Three panels. Left: a character table with six rows, the taxa A to F, and five columns, the characters 0 to 4; read from the top, the columns are 001111, 000011, 001100, 000110 and 010010, and the cells that hold a 1 are shaded. Middle: the conflict graph of the table, with a node for each character and five edges, one for each incompatible pair: 0 and 4, 1 and 3, 1 and 4, 2 and 3, 3 and 4. Right: the same graph with nodes 3 and 4 filled, a smallest node cover; every edge has a filled end, and the strings of characters 3 and 4 are struck out.</desc>
 <rect width="760" height="330" fill="#ffffff"/>
 <text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">An incompatible table</text>
 <text x="138.00" y="64.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">character</text>
@@ -87,7 +87,7 @@
 <text x="262.00" y="284.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">a node is a character; an edge</text>
 <text x="262.00" y="301.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">joins two that are incompatible</text>
 <line x1="506.00" y1="14.00" x2="506.00" y2="316.00" stroke="#bbbbbb" stroke-width="1"/>
-<text x="524.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">A smallest vertex cover</text>
+<text x="524.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">A smallest node cover</text>
 <line x1="715.00" y1="100.00" x2="670.00" y2="156.00" stroke="#000000" stroke-width="1.6"/>
 <line x1="637.00" y1="218.00" x2="604.00" y2="156.00" stroke="#000000" stroke-width="1.6"/>
 <line x1="637.00" y1="218.00" x2="670.00" y2="156.00" stroke="#000000" stroke-width="1.6"/>
