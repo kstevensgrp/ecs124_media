@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="392" viewBox="0 0 760 392">
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="584" viewBox="0 0 760 584">
 <title>Two characters as sets of taxa</title>
-<desc>Three panels, each with two characters i and j for the taxa cat, dog, elephant, mouse, rabbit and rat, shown as the two columns of a table with a row for each taxon, and drawn as two sets of taxa. Left, nested: i is 001101 and j is 001100; the set of j (elephant, mouse) lies inside the set of i (elephant, mouse, rat); the pairs of states that occur are 00, 10 and 11. Middle, disjoint: i is 111000 and j is 000110; the sets (cat, dog, elephant) and (mouse, rabbit) share no taxon; the pairs are 00, 01 and 10. Right, neither: i is 111000 and j is 100001; the sets (cat, dog, elephant) and (cat, rat) overlap in cat and neither contains the other; all four pairs 00, 01, 10 and 11 occur, and the characters are incompatible.</desc>
+<desc>Three panels, each with two characters i and j for the taxa cat, dog, elephant, mouse, rabbit and rat, shown as the two columns of a table with a row for each taxon, and drawn as two sets of taxa. Left, nested: i is 001101 and j is 001100; the set of j (elephant, mouse) lies inside the set of i (elephant, mouse, rat); the pairs of states that occur are 00, 10 and 11. Middle, disjoint: i is 111000 and j is 000110; the sets (cat, dog, elephant) and (mouse, rabbit) share no taxon; the pairs are 00, 01 and 10. Right, neither: i is 111000 and j is 100001; the sets (cat, dog, elephant) and (cat, rat) overlap in cat and neither contains the other; all four pairs 00, 01, 10 and 11 occur, and the characters are incompatible. At the foot of each panel is a rooted tree for the two characters, drawn from the root on the left to the leaves on the right. Nested: cat, dog and rabbit hang from the root; the edge labeled i leads to a node with the leaf rat and the edge labeled j, which leads to elephant and mouse, so the two edges are on the same path from the root. Disjoint: rat hangs from the root; the edge labeled i leads to cat, dog and elephant and the edge labeled j to mouse and rabbit, so the two edges are on different paths from the root. Neither: there is no tree.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
-<rect width="760" height="392" fill="#ffffff"/>
+<rect width="760" height="584" fill="#ffffff"/>
 <text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">Nested: compatible</text>
 <text x="136.20" y="58.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">i</text>
 <text x="166.20" y="58.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">j</text>
@@ -45,7 +45,39 @@
 <text x="106.00" y="356.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">cat  dog  rabbit</text>
 <text x="20.00" y="376.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">pairs that occur:</text>
 <text x="118.00" y="376.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">00 10 11</text>
-<line x1="253.00" y1="14.00" x2="253.00" y2="378.00" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="20.00" y1="394.00" x2="233.00" y2="394.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="20.00" y="418.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="bold">Edge j is below edge i</text>
+<line x1="142.00" y1="441.50" x2="170.00" y2="432.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="142.00" y1="441.50" x2="170.00" y2="451.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="94.00" y1="451.00" x2="170.00" y2="470.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="34.00" y1="479.50" x2="170.00" y2="489.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="34.00" y1="479.50" x2="170.00" y2="508.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="34.00" y1="479.50" x2="170.00" y2="527.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="34.00" y1="479.50" x2="94.00" y2="451.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="94.00" y1="451.00" x2="142.00" y2="441.50" stroke="#000000" stroke-width="1.6"/>
+<rect x="55.00" y="455.25" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.4"/>
+<text x="64.00" y="469.75" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">i</text>
+<circle cx="94.00" cy="451.00" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<rect x="109.00" y="436.25" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.4"/>
+<text x="118.00" y="450.75" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">j</text>
+<circle cx="142.00" cy="441.50" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="34.00" cy="479.50" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="34.00" y="466.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">root</text>
+<circle cx="170.00" cy="432.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="181.00" y="436.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">elephant</text>
+<circle cx="170.00" cy="451.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="181.00" y="455.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">mouse</text>
+<circle cx="170.00" cy="470.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="181.00" y="474.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">rat</text>
+<circle cx="170.00" cy="489.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="181.00" y="493.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">cat</text>
+<circle cx="170.00" cy="508.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="181.00" y="512.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">dog</text>
+<circle cx="170.00" cy="527.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="181.00" y="531.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">rabbit</text>
+<text x="20.00" y="552.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">The two edges are on the same</text>
+<text x="20.00" y="568.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">path from the root.</text>
+<line x1="253.00" y1="14.00" x2="253.00" y2="570.00" stroke="#bbbbbb" stroke-width="1"/>
 <text x="273.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">Disjoint: compatible</text>
 <text x="389.20" y="58.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">i</text>
 <text x="419.20" y="58.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">j</text>
@@ -89,7 +121,39 @@
 <text x="359.00" y="356.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">rat</text>
 <text x="273.00" y="376.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">pairs that occur:</text>
 <text x="371.00" y="376.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">00 01 10</text>
-<line x1="506.00" y1="14.00" x2="506.00" y2="378.00" stroke="#bbbbbb" stroke-width="1"/>
+<line x1="273.00" y1="394.00" x2="486.00" y2="394.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="273.00" y="418.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="bold">Neither edge is below the other</text>
+<line x1="365.00" y1="451.00" x2="423.00" y2="432.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="365.00" y1="451.00" x2="423.00" y2="451.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="365.00" y1="451.00" x2="423.00" y2="470.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="287.00" y1="479.50" x2="423.00" y2="489.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="365.00" y1="517.50" x2="423.00" y2="508.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="365.00" y1="517.50" x2="423.00" y2="527.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="287.00" y1="479.50" x2="365.00" y2="451.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="287.00" y1="479.50" x2="365.00" y2="517.50" stroke="#000000" stroke-width="1.6"/>
+<rect x="317.00" y="455.25" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.4"/>
+<text x="326.00" y="469.75" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">i</text>
+<circle cx="365.00" cy="451.00" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<rect x="317.00" y="488.50" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.4"/>
+<text x="326.00" y="503.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">j</text>
+<circle cx="365.00" cy="517.50" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="287.00" cy="479.50" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="287.00" y="466.50" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">root</text>
+<circle cx="423.00" cy="432.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="434.00" y="436.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">cat</text>
+<circle cx="423.00" cy="451.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="434.00" y="455.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">dog</text>
+<circle cx="423.00" cy="470.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="434.00" y="474.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">elephant</text>
+<circle cx="423.00" cy="489.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="434.00" y="493.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">rat</text>
+<circle cx="423.00" cy="508.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="434.00" y="512.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">mouse</text>
+<circle cx="423.00" cy="527.00" r="4.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="434.00" y="531.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">rabbit</text>
+<text x="273.00" y="552.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">The two edges are on different</text>
+<text x="273.00" y="568.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">paths from the root.</text>
+<line x1="506.00" y1="14.00" x2="506.00" y2="570.00" stroke="#bbbbbb" stroke-width="1"/>
 <text x="526.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">Neither: incompatible</text>
 <text x="642.20" y="58.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">i</text>
 <text x="672.20" y="58.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">j</text>
@@ -132,4 +196,11 @@
 <text x="612.00" y="356.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="normal">mouse  rabbit</text>
 <text x="526.00" y="376.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">pairs that occur:</text>
 <text x="624.00" y="376.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="start" font-weight="bold">00 01 10 11</text>
+<line x1="526.00" y1="394.00" x2="739.00" y2="394.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="526.00" y="418.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#000000" text-anchor="start" font-weight="bold">No tree</text>
+<text x="526.00" y="446.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">cat is in both sets, so one</text>
+<text x="526.00" y="463.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">edge would be below the other.</text>
+<text x="526.00" y="480.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">But dog and elephant are below</text>
+<text x="526.00" y="497.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">the edge of i only, and rat is</text>
+<text x="526.00" y="514.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">below the edge of j only.</text>
 </svg>
