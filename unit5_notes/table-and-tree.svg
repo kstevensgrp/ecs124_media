@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
 <title>A character table and its perfect phylogeny</title>
-<desc>Three panels. Left: a character table with six rows, the taxa cat, dog, elephant, mouse, rabbit and rat, and three columns, the characters 1, 2 and 3; read from the top, the columns are 011101, 001101 and 001100, and the cells that hold a 1 are shaded. Middle: a rooted tree for the table. The root has three children: the leaf cat, the leaf rabbit, and a node reached by the edge labeled 1. That node has the leaf dog and a node reached by the edge labeled 2, which has the leaf rat and a node reached by the edge labeled 3, which has the leaves elephant and mouse. Right: a table with the rows A, B, C and D and two columns, the characters 0011 and 0110, which has no perfect phylogeny: C has both characters, D has only the first and B has only the second.</desc>
+<desc>Three panels. Left: a character table with six rows, the taxa cat, dog, elephant, mouse, rabbit and rat, and three columns, the characters 1, 2 and 3; read from the top, the columns are 011101, 001101 and 001100, and the cells that hold a 1 are shaded. Middle: a rooted tree for the table. The root has three children: the leaf cat, the leaf rabbit, and a node reached by the edge labeled 1. That node has the leaf dog and a node reached by the edge labeled 2, which has the leaf rat and a node reached by the edge labeled 3, which has the leaves elephant and mouse. Right: a table with the rows A, B, C and D and two columns, the characters 0011 and 0110, which has no perfect phylogeny: all four pairs of states occur, 00 for A, 01 for B, 11 for C and 10 for D.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
 <rect width="760" height="330" fill="#ffffff"/>
 <text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">A character table</text>
@@ -107,7 +107,6 @@
 <text x="677.00" y="195.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="14" fill="#000000" text-anchor="middle" font-weight="normal">0</text>
 <line x1="632.00" y1="92.00" x2="692.00" y2="92.00" stroke="#bbbbbb" stroke-width="1"/>
 <line x1="632.00" y1="204.00" x2="692.00" y2="204.00" stroke="#bbbbbb" stroke-width="1"/>
-<text x="606.00" y="228.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">C has both,</text>
-<text x="606.00" y="245.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">D only the first,</text>
-<text x="606.00" y="262.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">B only the second</text>
+<text x="606.00" y="228.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">All four pairs occur:</text>
+<text x="606.00" y="245.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">00, 01, 11 and 10</text>
 </svg>

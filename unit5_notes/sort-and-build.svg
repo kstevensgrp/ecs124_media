@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330">
 <title>Sort and build</title>
-<desc>Left: a table with one row for each taxon, giving the sorted characters the taxon has and what its path adds to the tree. cat has none and becomes a leaf below node 0; dog has character 1, which adds node 1; elephant has 1, 2 and 3, which adds nodes 2 and 3; mouse has 1, 2 and 3 and adds no node; rabbit has none; rat has 1 and 2 and adds no node. Right: the tree. Node 0, the root, is joined to the leaves cat and rabbit and to node 1; node 1 to the leaf dog and to node 2; node 2 to the leaf rat and to node 3; node 3 to the leaves elephant and mouse.</desc>
+<desc>Left: a table with one row for each taxon, giving the sorted characters for which the taxon is in state one and what its path adds to the tree. cat is in state one for none and becomes a leaf below node 0; dog for character 1, which adds node 1; elephant for 1, 2 and 3, which adds nodes 2 and 3; mouse for 1, 2 and 3, adding no node; rabbit for none; rat for 1 and 2, adding no node. Right: the tree. Node 0, the root, is joined to the leaves cat and rabbit and to node 1; node 1 to the leaf dog and to node 2; node 2 to the leaf rat and to node 3; node 3 to the leaves elephant and mouse.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
 <rect width="760" height="330" fill="#ffffff"/>
 <text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">One taxon at a time</text>
 <text x="20.00" y="52.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">taxon</text>
-<text x="108.00" y="52.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">its characters</text>
+<text x="108.00" y="52.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">in state one for</text>
 <text x="218.00" y="52.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">what its path adds</text>
 <line x1="20.00" y1="60.00" x2="420.00" y2="60.00" stroke="#bbbbbb" stroke-width="1.2"/>
 <text x="20.00" y="86.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">cat</text>
