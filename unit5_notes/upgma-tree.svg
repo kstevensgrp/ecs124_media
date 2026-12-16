@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="342" viewBox="0 0 760 342">
+<title>The tree that UPGMA builds</title>
+<desc>Left: the rooted tree that UPGMA builds from the distance matrix of the six taxa G, H, J, K, L and M, drawn against a scale of ages from 0 to 10. Every leaf has age 0. Node 1, of age 2, joins G and H. Node 2, of age 3, joins J and K. Node 3, of age 5, joins L and node 2. Node 4, of age 7, joins M and node 3. Node 5, the root, of age 10, joins nodes 1 and 4. Right: a table of the five steps. Step 1: G and H, at distance 4, node 1, age 2, size 2. Step 2: J and K, at distance 6, node 2, age 3, size 2. Step 3: L and node 2, at distance 10, node 3, age 5, size 3. Step 4: M and node 3, at distance 14, node 4, age 7, size 4. Step 5: node 1 and node 4, at distance 20, node 5, age 10, size 6.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
+<rect width="760" height="342" fill="#ffffff"/>
+<text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The tree that UPGMA builds</text>
+<line x1="62.00" y1="290.00" x2="62.00" y2="59.00" stroke="#555555" stroke-width="1"/>
+<line x1="57.00" y1="290.00" x2="62.00" y2="290.00" stroke="#555555" stroke-width="1"/>
+<text x="52.00" y="294.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">0</text>
+<line x1="57.00" y1="246.00" x2="62.00" y2="246.00" stroke="#555555" stroke-width="1"/>
+<text x="52.00" y="250.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">2</text>
+<line x1="62.00" y1="246.00" x2="390.00" y2="246.00" stroke="#dddddd" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="57.00" y1="202.00" x2="62.00" y2="202.00" stroke="#555555" stroke-width="1"/>
+<text x="52.00" y="206.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">4</text>
+<line x1="62.00" y1="202.00" x2="390.00" y2="202.00" stroke="#dddddd" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="57.00" y1="158.00" x2="62.00" y2="158.00" stroke="#555555" stroke-width="1"/>
+<text x="52.00" y="162.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">6</text>
+<line x1="62.00" y1="158.00" x2="390.00" y2="158.00" stroke="#dddddd" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="57.00" y1="114.00" x2="62.00" y2="114.00" stroke="#555555" stroke-width="1"/>
+<text x="52.00" y="118.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">8</text>
+<line x1="62.00" y1="114.00" x2="390.00" y2="114.00" stroke="#dddddd" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="57.00" y1="70.00" x2="62.00" y2="70.00" stroke="#555555" stroke-width="1"/>
+<text x="52.00" y="74.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">10</text>
+<line x1="62.00" y1="70.00" x2="390.00" y2="70.00" stroke="#dddddd" stroke-width="1" stroke-dasharray="2 4"/>
+<text x="36.00" y="51.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">age</text>
+<line x1="108.00" y1="246.00" x2="158.00" y2="246.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="108.00" y1="290.00" x2="108.00" y2="246.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="158.00" y1="290.00" x2="158.00" y2="246.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="208.00" y1="224.00" x2="258.00" y2="224.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="208.00" y1="290.00" x2="208.00" y2="224.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="258.00" y1="290.00" x2="258.00" y2="224.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="308.00" y1="180.00" x2="233.00" y2="180.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="308.00" y1="290.00" x2="308.00" y2="180.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="233.00" y1="224.00" x2="233.00" y2="180.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="358.00" y1="136.00" x2="270.50" y2="136.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="358.00" y1="290.00" x2="358.00" y2="136.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="270.50" y1="180.00" x2="270.50" y2="136.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="133.00" y1="70.00" x2="314.25" y2="70.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="133.00" y1="246.00" x2="133.00" y2="70.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="314.25" y1="136.00" x2="314.25" y2="70.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="133.00" cy="246.00" r="11" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="133.00" y="250.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<text x="149.00" y="239.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">2</text>
+<circle cx="233.00" cy="224.00" r="11" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="233.00" y="228.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<text x="249.00" y="217.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">3</text>
+<circle cx="270.50" cy="180.00" r="11" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="270.50" y="184.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="bold">3</text>
+<text x="286.50" y="173.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">5</text>
+<circle cx="314.25" cy="136.00" r="11" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="314.25" y="140.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="bold">4</text>
+<text x="330.25" y="129.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">7</text>
+<circle cx="223.62" cy="70.00" r="11" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="223.62" y="74.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="12" fill="#000000" text-anchor="middle" font-weight="bold">5</text>
+<text x="239.62" y="63.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">10</text>
+<circle cx="108.00" cy="290.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="108.00" y="313.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<circle cx="158.00" cy="290.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="158.00" y="313.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">H</text>
+<circle cx="208.00" cy="290.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="208.00" y="313.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">J</text>
+<circle cx="258.00" cy="290.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="258.00" y="313.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">K</text>
+<circle cx="308.00" cy="290.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="308.00" y="313.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">L</text>
+<circle cx="358.00" cy="290.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="358.00" y="313.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">M</text>
+<text x="20.00" y="334.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">The number beside a node is its age.</text>
+<line x1="416.00" y1="14.00" x2="416.00" y2="330.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="434.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">The five steps</text>
+<text x="434.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">step</text>
+<text x="476.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">closest pair</text>
+<text x="628.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">distance</text>
+<text x="672.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">node</text>
+<text x="708.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">age</text>
+<text x="744.00" y="62.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="end" font-weight="normal">size</text>
+<line x1="434.00" y1="70.00" x2="744.00" y2="70.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="434.00" y="90.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">1</text>
+<text x="476.00" y="90.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">G and H</text>
+<text x="628.00" y="90.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">4</text>
+<text x="672.00" y="90.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">1</text>
+<text x="708.00" y="90.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">2</text>
+<text x="744.00" y="90.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">2</text>
+<text x="434.00" y="118.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">2</text>
+<text x="476.00" y="118.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">J and K</text>
+<text x="628.00" y="118.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">6</text>
+<text x="672.00" y="118.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">2</text>
+<text x="708.00" y="118.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">3</text>
+<text x="744.00" y="118.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">2</text>
+<text x="434.00" y="146.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">3</text>
+<text x="476.00" y="146.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">L and node 2</text>
+<text x="628.00" y="146.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">10</text>
+<text x="672.00" y="146.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">3</text>
+<text x="708.00" y="146.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">5</text>
+<text x="744.00" y="146.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">3</text>
+<text x="434.00" y="174.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">4</text>
+<text x="476.00" y="174.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">M and node 3</text>
+<text x="628.00" y="174.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">14</text>
+<text x="672.00" y="174.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">4</text>
+<text x="708.00" y="174.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">7</text>
+<text x="744.00" y="174.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">4</text>
+<text x="434.00" y="202.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">5</text>
+<text x="476.00" y="202.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">node 1 and node 4</text>
+<text x="628.00" y="202.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">20</text>
+<text x="672.00" y="202.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">5</text>
+<text x="708.00" y="202.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">10</text>
+<text x="744.00" y="202.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="normal">6</text>
+<line x1="434.00" y1="214.00" x2="744.00" y2="214.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="434.00" y="244.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">Each age is half the distance between the two</text>
+<text x="434.00" y="261.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">clusters that the node joins, and each size is</text>
+<text x="434.00" y="278.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">the sum of their sizes.</text>
+<text x="434.00" y="311.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">The tree’s distances are within 1 of the</text>
+<text x="434.00" y="328.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">matrix’s: D(J, M) is 15, and the tree has 14.</text>
+</svg>
