@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="362" viewBox="0 0 760 362">
+<title>The proof of the neighbor-joining theorem</title>
+<desc>A schematic tree. Leaves a and b are not neighboring leaves: a is joined to an internal node p and b to an internal node q, and a grey band marks the path from a through p and q to b. A part of the tree called T1 hangs from p and a part called T2 hangs from q. T1 contains two neighboring leaves c and d, and the path from a to c is drawn with heavier edges. Edges between internal nodes are numbered by case: 1, on the path between a and b, has the count -2 for a and b and -4 or less for c and d; 2, on the path between a and c, has the count -2k for a and b and -2(n - k) for c and d, where k, fewer than n/2, is the number of leaves on the side of c and d; 3, on neither path, has the same count for both pairs. So D*(c, d) is less than D*(a, b).</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
+<rect width="760" height="362" fill="#ffffff"/>
+<text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">a and b are not neighboring leaves</text>
+<polygon points="124.0,136.0 48.0,306 200.0,306" fill="#000000" fill-opacity="0.05" stroke="#bbbbbb" stroke-width="1.2"/>
+<polygon points="348.0,136.0 250.0,306 446.0,306" fill="#000000" fill-opacity="0.05" stroke="#bbbbbb" stroke-width="1.2"/>
+<line x1="46" y1="86" x2="426" y2="86" stroke="#dddddd" stroke-width="13" stroke-linecap="round"/>
+<line x1="46.00" y1="86.00" x2="124.00" y2="86.00" stroke="#000000" stroke-width="3.4"/>
+<line x1="124.00" y1="86.00" x2="204.00" y2="86.00" stroke="#000000" stroke-width="1.6"/>
+<circle cx="222.00" cy="86.00" r="1.6" fill="#555555" stroke="#555555" stroke-width="1"/>
+<circle cx="236.00" cy="86.00" r="1.6" fill="#555555" stroke="#555555" stroke-width="1"/>
+<circle cx="250.00" cy="86.00" r="1.6" fill="#555555" stroke="#555555" stroke-width="1"/>
+<line x1="268.00" y1="86.00" x2="348.00" y2="86.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="348.00" y1="86.00" x2="426.00" y2="86.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="124.00" y1="86.00" x2="124.00" y2="150.00" stroke="#000000" stroke-width="3.4"/>
+<line x1="124.00" y1="150.00" x2="140.00" y2="222.00" stroke="#000000" stroke-width="3.4"/>
+<line x1="140.00" y1="222.00" x2="118.00" y2="274.00" stroke="#000000" stroke-width="3.4"/>
+<line x1="140.00" y1="222.00" x2="162.00" y2="274.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="124.00" y1="150.00" x2="90.00" y2="258.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="348.00" y1="86.00" x2="348.00" y2="150.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="348.00" y1="150.00" x2="316.00" y2="218.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="348.00" y1="150.00" x2="382.00" y2="218.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="316.00" y1="218.00" x2="294.00" y2="274.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="316.00" y1="218.00" x2="334.00" y2="274.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="382.00" y1="218.00" x2="364.00" y2="274.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="382.00" y1="218.00" x2="404.00" y2="274.00" stroke="#000000" stroke-width="1.6"/>
+<rect x="157.00" y="76.00" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.2"/>
+<text x="166.00" y="91.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<rect x="297.00" y="76.00" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.2"/>
+<text x="306.00" y="91.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<rect x="115.00" y="109.00" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.2"/>
+<text x="124.00" y="124.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<rect x="123.00" y="176.00" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.2"/>
+<text x="132.00" y="191.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<rect x="339.00" y="109.00" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.2"/>
+<text x="348.00" y="124.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">3</text>
+<rect x="356.00" y="174.00" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.2"/>
+<text x="365.00" y="189.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="124.00" cy="150.00" r="5.5" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<circle cx="140.00" cy="222.00" r="5.5" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<circle cx="348.00" cy="150.00" r="5.5" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<circle cx="316.00" cy="218.00" r="5.5" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<circle cx="382.00" cy="218.00" r="5.5" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<circle cx="90.00" cy="258.00" r="5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="294.00" cy="274.00" r="5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="334.00" cy="274.00" r="5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="364.00" cy="274.00" r="5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="404.00" cy="274.00" r="5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="124.00" cy="86.00" r="12" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="124.00" y="90.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">p</text>
+<circle cx="348.00" cy="86.00" r="12" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="348.00" y="90.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">q</text>
+<circle cx="46.00" cy="86.00" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="426.00" cy="86.00" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="118.00" cy="274.00" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="162.00" cy="274.00" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="34.00" y="91.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">a</text>
+<text x="438.00" y="91.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">b</text>
+<text x="118.00" y="296.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">c</text>
+<text x="162.00" y="296.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">d</text>
+<text x="72.00" y="172.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#000000" text-anchor="start" font-weight="bold">T</text>
+<text x="81.00" y="176.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#000000" text-anchor="start" font-weight="bold">1</text>
+<text x="398.00" y="172.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#000000" text-anchor="start" font-weight="bold">T</text>
+<text x="407.00" y="176.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10" fill="#000000" text-anchor="start" font-weight="bold">2</text>
+<text x="124.00" y="324.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">fewer than n/2 leaves</text>
+<text x="348.00" y="324.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">at least as many leaves</text>
+<line x1="466.00" y1="14.00" x2="466.00" y2="328.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="480.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">An edge between two internal nodes</text>
+<rect x="481.00" y="45.00" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.2"/>
+<text x="490.00" y="60.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">1</text>
+<text x="512.00" y="60.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">is on the path between a and b</text>
+<text x="512.00" y="80.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">for a and b its count is −2</text>
+<text x="512.00" y="97.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">for c and d its count is −4 or less</text>
+<rect x="481.00" y="121.00" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.2"/>
+<text x="490.00" y="136.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">2</text>
+<text x="512.00" y="136.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">is on the path between a and c</text>
+<text x="512.00" y="156.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">for a and b its count is −2k</text>
+<text x="512.00" y="173.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">for c and d its count is −2(n − k)</text>
+<text x="512.00" y="190.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">k leaves are on the side of c and d,</text>
+<text x="512.00" y="207.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">and k is less than n/2</text>
+<rect x="481.00" y="231.00" width="18.00" height="20.00" fill="#ffffff" rx="3" stroke="#000000" stroke-width="1.2"/>
+<text x="490.00" y="246.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">3</text>
+<text x="512.00" y="246.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="normal">is on neither path</text>
+<text x="512.00" y="266.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">its count is the same for both pairs</text>
+<line x1="480.00" y1="284.00" x2="744.00" y2="284.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="480.00" y="306.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">So D*(c, d) is less than D*(a, b).</text>
+<line x1="20.00" y1="338.00" x2="740.00" y2="338.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="20.00" y="354.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">Grey band: the path between a and b. Heavier edges: the path between a and c. Boxed numbers: the case of each edge.</text>
+</svg>
