@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="296" viewBox="0 0 760 296">
+<title>The distance from the parent of two neighboring leaves</title>
+<desc>Two drawings of a tree, in color. Left: leaves a and b are neighboring leaves with parent v, and c is another leaf, reached from v through two more internal nodes. Three paths are drawn beside the edges: the path from a to c as a solid blue line, the path from b to c as a dashed orange line, and the path from a to b as a dotted green line. The blue and orange paths both run from v to c, and each covers one of the edges from v to a and to b; the green path is those two edges. Below, the formula D(v, c) = (D(a, c) + D(b, c) - D(a, b)) / 2, each distance in the color of its path. Right: the same tree with a and b removed. v is now a leaf, and the path from v to c is drawn as a purple line labeled D(v, c).</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
+<rect width="760" height="296" fill="#ffffff"/>
+<text x="20.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">a and b are neighboring leaves with parent v</text>
+<line x1="60.00" y1="72.00" x2="130.00" y2="122.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="60.00" y1="172.00" x2="130.00" y2="122.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="130.00" y1="122.00" x2="222.00" y2="122.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="222.00" y1="122.00" x2="314.00" y2="122.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="314.00" y1="122.00" x2="404.00" y2="72.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="222.00" y1="122.00" x2="222.00" y2="192.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="314.00" y1="122.00" x2="404.00" y2="172.00" stroke="#000000" stroke-width="1.6"/>
+<polyline points="62.91,67.93 131.60,117.00 222.00,117.00 312.70,117.00 401.57,67.63" fill="none" stroke="#0072B2" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="62.91,176.07 131.60,127.00 222.00,127.00 315.30,127.00 406.43,76.37" fill="none" stroke="#D55E00" stroke-width="4" stroke-linejoin="round" stroke-dasharray="9 4"/>
+<polyline points="57.09,76.07 121.40,122.00 57.09,167.93" fill="none" stroke="#009E73" stroke-width="4" stroke-linejoin="round" stroke-dasharray="2 4"/>
+<circle cx="222.00" cy="122.00" r="5.5" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<circle cx="314.00" cy="122.00" r="5.5" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<circle cx="222.00" cy="192.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="404.00" cy="172.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="60.00" cy="72.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="60.00" cy="172.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="404.00" cy="72.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="130.00" cy="122.00" r="11" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<text x="130.00" y="126.50" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">v</text>
+<text x="47.00" y="77.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">a</text>
+<text x="47.00" y="177.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">b</text>
+<text x="417.00" y="77.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">c</text>
+<text x="268.00" y="106.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#0072B2" text-anchor="middle" font-weight="bold">D(a, c)</text>
+<text x="268.00" y="148.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#A84400" text-anchor="middle" font-weight="bold">D(b, c)</text>
+<text x="88.00" y="127.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#00735C" text-anchor="middle" font-weight="bold">D(a, b)</text>
+<text x="20.00" y="226.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">D(a, c) and D(b, c) together cover the path from v to c twice,</text>
+<text x="20.00" y="242.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">and the edges to a and to b once each. D(a, b) is those two edges.</text>
+<text x="20.00" y="276.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" xml:space="preserve"><tspan fill="#AA4499">D(v, c)</tspan><tspan fill="#000000">  =  ( </tspan><tspan fill="#0072B2">D(a, c)</tspan><tspan fill="#000000">  +  </tspan><tspan fill="#A84400">D(b, c)</tspan><tspan fill="#000000">  −  </tspan><tspan fill="#00735C">D(a, b)</tspan><tspan fill="#000000"> ) / 2</tspan></text>
+<line x1="466.00" y1="14.00" x2="466.00" y2="282.00" stroke="#bbbbbb" stroke-width="1"/>
+<text x="482.00" y="24.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">With v in place of a and b</text>
+<line x1="520.00" y1="122.00" x2="586.00" y2="122.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="586.00" y1="122.00" x2="652.00" y2="122.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="652.00" y1="122.00" x2="716.00" y2="72.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="586.00" y1="122.00" x2="586.00" y2="192.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="652.00" y1="122.00" x2="716.00" y2="172.00" stroke="#000000" stroke-width="1.6"/>
+<polyline points="520.00,117.00 586.00,117.00 650.28,117.00 712.92,68.06" fill="none" stroke="#AA4499" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="586.00" cy="122.00" r="5.5" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<circle cx="652.00" cy="122.00" r="5.5" fill="#e4e4e4" stroke="#000000" stroke-width="1.5"/>
+<circle cx="586.00" cy="192.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="716.00" cy="172.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="520.00" cy="122.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="716.00" cy="72.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<text x="507.00" y="127.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="end" font-weight="bold">v</text>
+<text x="729.00" y="77.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="start" font-weight="bold">c</text>
+<text x="619.00" y="106.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#AA4499" text-anchor="middle" font-weight="bold">D(v, c)</text>
+<text x="482.00" y="226.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">a and b are removed, and v is now a leaf.</text>
+<text x="482.00" y="242.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="start" font-weight="normal">Its distance to every other leaf c is known.</text>
+</svg>
