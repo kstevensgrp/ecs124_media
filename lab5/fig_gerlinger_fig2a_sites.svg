@@ -53,24 +53,24 @@
 <ellipse cx="596" cy="249.65" rx="3.5" ry="2.2" fill="#B7C4CC"/>
 </g>
 <g id="organs">
-<ellipse cx="566" cy="203" rx="12" ry="21" fill="#FFFFFF" stroke="#243B49" stroke-width="1.5" transform="rotate(12 566 203)"/>
-<ellipse cx="626" cy="198" rx="12" ry="21" fill="#FFFFFF" stroke="#243B49" stroke-width="1.5" transform="rotate(-12 626 198)"/>
-<circle cx="557" cy="217" r="13" fill="#FCECE2" stroke="#BA562C" stroke-width="2"/>
-<circle cx="542" cy="233" r="5.5" fill="#FCECE2" stroke="#BA562C" stroke-width="2"/>
+<path d="M 569.92 178 C 568.61 178.03 567.05 178.41 565.71 178.96 C 564.37 179.5 562.94 180.49 561.89 181.25 C 560.83 182.02 560.2 182.59 559.4 183.55 C 558.6 184.5 557.74 185.84 557.1 186.99 C 556.47 188.14 556.02 189.1 555.57 190.43 C 555.13 191.77 554.74 193.5 554.43 195.03 C 554.11 196.56 553.76 198.09 553.66 199.62 C 553.57 201.15 553.69 202.68 553.85 204.21 C 554.01 205.74 554.2 207.27 554.62 208.8 C 555.03 210.33 555.61 211.86 556.34 213.39 C 557.07 214.92 558.06 216.83 559.02 217.98 C 559.97 219.13 560.64 219.61 562.08 220.28 C 563.51 220.95 566.03 221.87 567.63 222 C 569.22 222.13 570.43 221.59 571.64 221.04 C 572.86 220.5 574.07 219.77 574.9 218.75 C 575.72 217.73 576.36 216.13 576.62 214.92 C 576.87 213.71 576.62 212.56 576.43 211.48 C 576.23 210.39 575.82 209.41 575.47 208.42 C 575.12 207.43 574.61 206.57 574.32 205.55 C 574.03 204.53 573.78 203.41 573.75 202.3 C 573.72 201.18 573.84 200 574.13 198.85 C 574.42 197.7 574.96 196.56 575.47 195.41 C 575.98 194.26 576.74 193.18 577.19 191.97 C 577.64 190.75 578.02 189.48 578.15 188.14 C 578.28 186.8 578.28 185.14 577.96 183.93 C 577.64 182.72 576.97 181.73 576.23 180.87 C 575.5 180.01 574.61 179.24 573.56 178.77 C 572.5 178.29 571.23 177.97 569.92 178 Z" fill="#FFFFFF" stroke="#243B49" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 622.08 178 C 623.39 178.03 624.95 178.41 626.29 178.96 C 627.63 179.5 629.06 180.49 630.11 181.25 C 631.17 182.02 631.8 182.59 632.6 183.55 C 633.4 184.5 634.26 185.84 634.9 186.99 C 635.53 188.14 635.98 189.1 636.43 190.43 C 636.87 191.77 637.26 193.5 637.57 195.03 C 637.89 196.56 638.24 198.09 638.34 199.62 C 638.43 201.15 638.31 202.68 638.15 204.21 C 637.99 205.74 637.8 207.27 637.38 208.8 C 636.97 210.33 636.39 211.86 635.66 213.39 C 634.93 214.92 633.94 216.83 632.98 217.98 C 632.03 219.13 631.36 219.61 629.92 220.28 C 628.49 220.95 625.97 221.87 624.37 222 C 622.78 222.13 621.57 221.59 620.36 221.04 C 619.14 220.5 617.93 219.77 617.1 218.75 C 616.28 217.73 615.64 216.13 615.38 214.92 C 615.13 213.71 615.38 212.56 615.57 211.48 C 615.77 210.39 616.18 209.41 616.53 208.42 C 616.88 207.43 617.39 206.57 617.68 205.55 C 617.97 204.53 618.22 203.41 618.25 202.3 C 618.28 201.18 618.16 200 617.87 198.85 C 617.58 197.7 617.04 196.56 616.53 195.41 C 616.02 194.26 615.26 193.18 614.81 191.97 C 614.36 190.75 613.98 189.48 613.85 188.14 C 613.72 186.8 613.72 185.14 614.04 183.93 C 614.36 182.72 615.03 181.73 615.77 180.87 C 616.5 180.01 617.39 179.24 618.44 178.77 C 619.5 178.29 620.77 177.97 622.08 178 Z" fill="#FFFFFF" stroke="#243B49" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="557" cy="214" r="13" fill="#FCECE2" stroke="#BA562C" stroke-width="2"/>
+<circle cx="542" cy="230" r="5.5" fill="#FCECE2" stroke="#BA562C" stroke-width="2"/>
 <ellipse cx="546" cy="124" rx="9" ry="18" fill="#FCECE2" stroke="#BA562C" stroke-width="2" transform="rotate(-16 546 124)"/>
 </g>
 <g id="site-labels">
-<line x1="392" y1="217" x2="544" y2="217" stroke="#243B49" stroke-width="1.2"/>
+<line x1="392" y1="214" x2="544" y2="214" stroke="#243B49" stroke-width="1.2"/>
 <text x="430" y="94" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#243B49" text-anchor="end">M2a</text>
 <line x1="434" y1="90" x2="543" y2="112" stroke="#243B49" stroke-width="1"/>
 <text x="430" y="146" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#243B49" text-anchor="end">M2b</text>
 <line x1="434" y1="142" x2="547" y2="135" stroke="#243B49" stroke-width="1"/>
-<text x="430" y="268" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#243B49" text-anchor="end">M1</text>
-<line x1="434" y1="263" x2="538" y2="236" stroke="#243B49" stroke-width="1"/>
+<text x="430" y="265" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#243B49" text-anchor="end">M1</text>
+<line x1="434" y1="260" x2="538" y2="233" stroke="#243B49" stroke-width="1"/>
 <text x="562" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">Chest-wall</text>
 <text x="562" y="136" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">metastasis</text>
-<text x="572" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D" text-anchor="middle">Primary tumor</text>
-<text x="534" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">Perinephric</text>
-<text x="534" y="284" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">metastasis</text>
+<text x="572" y="169" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D" text-anchor="middle">Primary tumor</text>
+<text x="534" y="267" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">Perinephric</text>
+<text x="534" y="281" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">metastasis</text>
 </g>
 </svg>
