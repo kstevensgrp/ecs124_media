@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="262" viewBox="0 0 760 262">
+<title>The subtree of a node</title>
+<desc>A rooted binary tree with the eight taxa A to H at its leaves. The right child of the root is v, and its children are u and w. The subtree of v, which is v, u, w and the leaves E, F, G and H with the edges between them, is shaded.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#999999"/></marker></defs>
+<rect width="760" height="262" fill="#ffffff"/>
+<path d="M 524.00 92.00 L 632.00 214.00 L 416.00 214.00 z" fill="#efefef" stroke="#efefef" stroke-width="64" stroke-linejoin="round"/>
+<line x1="380.00" y1="34.00" x2="236.00" y2="92.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="380.00" y1="34.00" x2="524.00" y2="92.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="236.00" y1="92.00" x2="164.00" y2="150.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="236.00" y1="92.00" x2="308.00" y2="150.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="524.00" y1="92.00" x2="452.00" y2="150.00" stroke="#000000" stroke-width="2.6"/>
+<line x1="524.00" y1="92.00" x2="596.00" y2="150.00" stroke="#000000" stroke-width="2.6"/>
+<line x1="164.00" y1="150.00" x2="128.00" y2="208.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="164.00" y1="150.00" x2="200.00" y2="208.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="308.00" y1="150.00" x2="272.00" y2="208.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="308.00" y1="150.00" x2="344.00" y2="208.00" stroke="#000000" stroke-width="1.6"/>
+<line x1="452.00" y1="150.00" x2="416.00" y2="208.00" stroke="#000000" stroke-width="2.6"/>
+<line x1="452.00" y1="150.00" x2="488.00" y2="208.00" stroke="#000000" stroke-width="2.6"/>
+<line x1="596.00" y1="150.00" x2="560.00" y2="208.00" stroke="#000000" stroke-width="2.6"/>
+<line x1="596.00" y1="150.00" x2="632.00" y2="208.00" stroke="#000000" stroke-width="2.6"/>
+<circle cx="128.00" cy="208.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="200.00" cy="208.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="272.00" cy="208.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="344.00" cy="208.00" r="5.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="416.00" cy="208.00" r="6.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="488.00" cy="208.00" r="6.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="560.00" cy="208.00" r="6.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="632.00" cy="208.00" r="6.5" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+<circle cx="164.00" cy="150.00" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="308.00" cy="150.00" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="452.00" cy="150.00" r="6.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="596.00" cy="150.00" r="6.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="236.00" cy="92.00" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="524.00" cy="92.00" r="6.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<circle cx="380.00" cy="34.00" r="5.5" fill="#000000" stroke="#000000" stroke-width="1.5"/>
+<text x="128.00" y="233.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">A</text>
+<text x="200.00" y="233.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">B</text>
+<text x="272.00" y="233.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">C</text>
+<text x="344.00" y="233.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">D</text>
+<text x="416.00" y="233.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">E</text>
+<text x="488.00" y="233.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">F</text>
+<text x="560.00" y="233.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">G</text>
+<text x="632.00" y="233.00" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, 'Courier New', monospace" font-size="13" fill="#000000" text-anchor="middle" font-weight="bold">H</text>
+<text x="534.00" y="86.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start" font-weight="bold">v</text>
+<text x="442.00" y="147.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="end" font-weight="bold">u</text>
+<text x="606.00" y="147.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#000000" text-anchor="start" font-weight="bold">w</text>
+<text x="380.00" y="21.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">root</text>
+<text x="672.00" y="96.00" font-family="-apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" fill="#555555" text-anchor="middle" font-weight="normal">the subtree of v</text>
+</svg>
