@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="figure-title figure-desc">
 <title id="figure-title">Where the samples of patient 1 were taken</title>
-<desc id="figure-desc">Schematic of Gerlinger et al., N Engl J Med 366:883 (2012), Fig. 2A, drawn as outlines in place of the photograph and the anatomical painting. Left, in a box: the outline of the cut surface of the primary kidney tumor, 10 cm across, with nine biopsy sites marked and labelled with the tumor grade found there: R1 (G3), R2 (G3), R3 (G4), R4 (G1), R5 (G4), R6 (G1), R7 (G4), R8 (G4), and R9, which was taken from the outer edge of the lobe that holds R5. Right: the outline of a torso with both kidneys. A line joins the box to the primary tumor on one kidney. M1 is a small metastasis in the fat next to that kidney (perinephric). M2a and M2b are the upper and lower parts of a metastasis in the chest wall. Positions are approximate. The lung metastases of the original figure, which were not sampled, are left out.</desc>
+<desc id="figure-desc">Schematic of Gerlinger et al., N Engl J Med 366:883 (2012), Fig. 2A, drawn as outlines in place of the photograph and the anatomical painting. Left, in a box: the outline of the cut surface of the primary kidney tumor, 10 cm across, with nine biopsy sites marked and labelled with the tumor grade found there: R1 (G3), R2 (G3), R3 (G4), R4 (G1), R5 (G4), R6 (G1), R7 (G4), R8 (G4), and R9, which was taken from the outer edge of the lobe that holds R5. Right: the outline of a torso, arms at its sides, with the navel and both kidneys. A line joins the box to the primary tumor on one kidney. M1 is a small metastasis in the fat next to that kidney (perinephric). M2a and M2b are the upper and lower parts of a metastasis in the chest wall. Positions are approximate. The lung metastases of the original figure, which were not sampled, are left out.</desc>
 <rect x="0" y="0" width="760" height="330" fill="#FFFFFF"/>
 <g id="tumor-slice">
 <rect x="20" y="14" width="372" height="300" fill="#FFFFFF" stroke="#243B49" stroke-width="1.5"/>
@@ -42,31 +42,35 @@
 <text x="198.93" y="296.06" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#243B49" text-anchor="middle">10 cm</text>
 </g>
 <g id="torso">
-<path d="M 546 8 L 546 30 Q 530 66 488 88 Q 464 122 458 176 L 460 322 L 716 322 L 718 176 Q 712 122 688 88 Q 646 66 630 30 L 630 8 L 546 8 Z" fill="#F2F5F6"/>
-<path d="M 546 8 L 546 30 Q 530 66 488 88 Q 464 122 458 176 L 460 322" fill="none" stroke="#B7C4CC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 630 8 L 630 30 Q 646 66 688 88 Q 712 122 718 176 L 716 322" fill="none" stroke="#B7C4CC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 494 150 Q 488 230 490 322" fill="none" stroke="#B7C4CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
-<path d="M 682 150 Q 688 230 686 322" fill="none" stroke="#B7C4CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 441.29 322.01 C 442.64 314.23 446.78 289.84 449.39 275.3 C 452 260.76 453.8 252.35 456.95 234.8 C 460.1 217.25 465.32 188.9 468.29 170 C 471.26 151.1 473.42 132.2 474.77 121.4 C 476.12 110.6 475.4 110.6 476.39 105.2 C 477.38 99.8 478.95 94.4 480.71 89 C 482.46 83.6 485.17 76.85 486.92 72.8 C 488.68 68.75 489.49 67.4 491.24 64.7 C 493 62 494.66 59.3 497.45 56.6 C 500.24 53.9 503.25 51.2 507.98 48.5 C 512.71 45.8 519.37 43.1 525.8 40.4 C 532.23 37.7 540.43 34.91 546.59 32.3 C 552.75 29.69 559.19 27.21 562.79 24.74 C 566.39 22.27 567.27 20.24 568.19 17.45 C 569.11 14.66 568.3 9.58 568.33 8 L 623.67 8 C 623.7 9.58 622.89 14.66 623.81 17.45 C 624.73 20.24 625.61 22.27 629.21 24.74 C 632.81 27.21 639.25 29.69 645.41 32.3 C 651.57 34.91 659.77 37.7 666.2 40.4 C 672.63 43.1 679.29 45.8 684.02 48.5 C 688.75 51.2 691.76 53.9 694.55 56.6 C 697.34 59.3 699 62 700.76 64.7 C 702.51 67.4 703.33 68.75 705.08 72.8 C 706.84 76.85 709.53 83.6 711.29 89 C 713.04 94.4 714.62 99.8 715.61 105.2 C 716.6 110.6 715.88 110.6 717.23 121.4 C 718.58 132.2 720.74 151.1 723.71 170 C 726.68 188.9 731.9 217.25 735.05 234.8 C 738.2 252.35 740 260.76 742.61 275.3 C 745.22 289.84 749.36 314.23 750.71 322.01 Z" fill="#F2F5F6"/>
+<path d="M 568.33 8 C 568.3 9.58 569.11 14.66 568.19 17.45 C 567.27 20.24 566.39 22.27 562.79 24.74 C 559.19 27.21 552.75 29.69 546.59 32.3 C 540.43 34.91 532.23 37.7 525.8 40.4 C 519.37 43.1 512.71 45.8 507.98 48.5 C 503.25 51.2 500.24 53.9 497.45 56.6 C 494.66 59.3 493 62 491.24 64.7 C 489.49 67.4 488.68 68.75 486.92 72.8 C 485.17 76.85 482.46 83.6 480.71 89 C 478.95 94.4 477.38 99.8 476.39 105.2 C 475.4 110.6 476.12 110.6 474.77 121.4 C 473.42 132.2 471.26 151.1 468.29 170 C 465.32 188.9 460.1 217.25 456.95 234.8 C 453.8 252.35 452 260.76 449.39 275.3 C 446.78 289.84 442.64 314.23 441.29 322.01" fill="none" stroke="#B7C4CC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 520.4 117.35 C 520.53 119.83 521.35 127.47 521.21 132.2 C 521.08 136.92 520.76 139.4 519.59 145.7 C 518.42 152 516.17 160.55 514.19 170 C 512.21 179.45 509.82 191.6 507.71 202.4 C 505.59 213.2 504.15 222.65 501.5 234.8 C 498.85 246.95 495.38 260.76 491.78 275.3 C 488.18 289.84 481.88 314.23 479.9 322.01" fill="none" stroke="#B7C4CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 520.4 117.35 C 520.89 119.83 522.38 127.47 523.37 132.2 C 524.36 136.92 525.22 139.4 526.34 145.7 C 527.47 152 529.31 161.9 530.12 170 C 530.93 178.1 531.16 186.2 531.2 194.3 C 531.25 202.4 530.84 210.5 530.39 218.6 C 529.94 226.7 529.81 233.45 528.5 242.9 C 527.19 252.35 524.9 262.12 522.56 275.3 C 520.22 288.49 515.81 314.23 514.46 322.01" fill="none" stroke="#B7C4CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 623.67 8 C 623.7 9.58 622.89 14.66 623.81 17.45 C 624.73 20.24 625.61 22.27 629.21 24.74 C 632.81 27.21 639.25 29.69 645.41 32.3 C 651.57 34.91 659.77 37.7 666.2 40.4 C 672.63 43.1 679.29 45.8 684.02 48.5 C 688.75 51.2 691.76 53.9 694.55 56.6 C 697.34 59.3 699 62 700.76 64.7 C 702.51 67.4 703.33 68.75 705.08 72.8 C 706.84 76.85 709.53 83.6 711.29 89 C 713.04 94.4 714.62 99.8 715.61 105.2 C 716.6 110.6 715.88 110.6 717.23 121.4 C 718.58 132.2 720.74 151.1 723.71 170 C 726.68 188.9 731.9 217.25 735.05 234.8 C 738.2 252.35 740 260.76 742.61 275.3 C 745.22 289.84 749.36 314.23 750.71 322.01" fill="none" stroke="#B7C4CC" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 671.6 117.35 C 671.47 119.83 670.65 127.47 670.79 132.2 C 670.92 136.92 671.24 139.4 672.41 145.7 C 673.58 152 675.83 160.55 677.81 170 C 679.79 179.45 682.17 191.6 684.29 202.4 C 686.4 213.2 687.85 222.65 690.5 234.8 C 693.15 246.95 696.62 260.76 700.22 275.3 C 703.82 289.84 710.12 314.23 712.1 322.01" fill="none" stroke="#B7C4CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 671.6 117.35 C 671.11 119.83 669.62 127.47 668.63 132.2 C 667.64 136.92 666.78 139.4 665.66 145.7 C 664.53 152 662.69 161.9 661.88 170 C 661.07 178.1 660.84 186.2 660.8 194.3 C 660.75 202.4 661.16 210.5 661.61 218.6 C 662.06 226.7 662.19 233.45 663.5 242.9 C 664.81 252.35 667.1 262.12 669.44 275.3 C 671.78 288.49 676.19 314.23 677.54 322.01" fill="none" stroke="#B7C4CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M 586 145.62 Q 596 143.02 606 145.62" fill="none" stroke="#B7C4CC" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="596" cy="249.65" rx="3.5" ry="2.2" fill="#B7C4CC"/>
 </g>
 <g id="organs">
-<ellipse cx="566" cy="250" rx="12" ry="21" fill="#FFFFFF" stroke="#243B49" stroke-width="1.5" transform="rotate(-10 566 250)"/>
-<ellipse cx="628" cy="247" rx="12" ry="21" fill="#FFFFFF" stroke="#243B49" stroke-width="1.5" transform="rotate(10 628 247)"/>
-<circle cx="557" cy="265" r="13" fill="#FCECE2" stroke="#BA562C" stroke-width="2"/>
-<circle cx="542" cy="281" r="5.5" fill="#FCECE2" stroke="#BA562C" stroke-width="2"/>
-<ellipse cx="512" cy="158" rx="9" ry="18" fill="#FCECE2" stroke="#BA562C" stroke-width="2" transform="rotate(-16 512 158)"/>
+<ellipse cx="566" cy="203" rx="12" ry="21" fill="#FFFFFF" stroke="#243B49" stroke-width="1.5" transform="rotate(12 566 203)"/>
+<ellipse cx="626" cy="198" rx="12" ry="21" fill="#FFFFFF" stroke="#243B49" stroke-width="1.5" transform="rotate(-12 626 198)"/>
+<circle cx="557" cy="217" r="13" fill="#FCECE2" stroke="#BA562C" stroke-width="2"/>
+<circle cx="542" cy="233" r="5.5" fill="#FCECE2" stroke="#BA562C" stroke-width="2"/>
+<ellipse cx="546" cy="124" rx="9" ry="18" fill="#FCECE2" stroke="#BA562C" stroke-width="2" transform="rotate(-16 546 124)"/>
 </g>
 <g id="site-labels">
-<line x1="392" y1="265" x2="544" y2="265" stroke="#243B49" stroke-width="1.2"/>
-<text x="430" y="128" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#243B49" text-anchor="end">M2a</text>
-<line x1="434" y1="124" x2="509" y2="146" stroke="#243B49" stroke-width="1"/>
-<text x="430" y="180" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#243B49" text-anchor="end">M2b</text>
-<line x1="434" y1="176" x2="513" y2="169" stroke="#243B49" stroke-width="1"/>
-<text x="430" y="316" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#243B49" text-anchor="end">M1</text>
-<line x1="434" y1="311" x2="538" y2="284" stroke="#243B49" stroke-width="1"/>
-<text x="528" y="156" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">Chest-wall</text>
-<text x="528" y="170" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">metastasis</text>
-<text x="563" y="218" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D" text-anchor="middle">Primary tumor</text>
-<text x="554" y="303" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">Perinephric</text>
-<text x="554" y="317" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">metastasis</text>
+<line x1="392" y1="217" x2="544" y2="217" stroke="#243B49" stroke-width="1.2"/>
+<text x="430" y="94" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#243B49" text-anchor="end">M2a</text>
+<line x1="434" y1="90" x2="543" y2="112" stroke="#243B49" stroke-width="1"/>
+<text x="430" y="146" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#243B49" text-anchor="end">M2b</text>
+<line x1="434" y1="142" x2="547" y2="135" stroke="#243B49" stroke-width="1"/>
+<text x="430" y="268" font-family="Arial, Helvetica, sans-serif" font-size="13" fill="#243B49" text-anchor="end">M1</text>
+<line x1="434" y1="263" x2="538" y2="236" stroke="#243B49" stroke-width="1"/>
+<text x="562" y="122" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">Chest-wall</text>
+<text x="562" y="136" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">metastasis</text>
+<text x="572" y="172" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D" text-anchor="middle">Primary tumor</text>
+<text x="534" y="270" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">Perinephric</text>
+<text x="534" y="284" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#60727D">metastasis</text>
 </g>
 </svg>
