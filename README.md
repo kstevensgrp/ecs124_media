@@ -24,6 +24,7 @@ Media is organized by subject, one folder per subject:
 | `unit4_notes/` | figures for the Unit 4 Notes and the Unit 4 Handout (genome assembly) |
 | `unit5_notes/` | figures for the Unit 5 Handout (evolutionary trees) |
 | `unit6_notes/` | figures for the Unit 6 Handout (clustering gene expression) |
+| `primer_notes/` | figures for the Molecular Biology Primer |
 
 ## unit1_notes/
 
@@ -538,3 +539,14 @@ points, not by color.
 | `cut-tree` | Figure 7 (3.3): the tree of the ten genes with its internal nodes named 11 to 19 at the heights of their merges, the cuts for k = 2, 3 and 4, and the lists of cluster numbers that `CUT-TREE` returns |
 | `shape-vs-size` | Figure 8 (4.3): the profiles of genes 1, 2 and 7 of the ten genes, and a table of their Euclidean distances, correlations and Pearson distances |
 | `kmeans-limits` | Figure 9 (4.4): three sets of points (long thin clusters, a cluster that curves around another, a sparse cluster beside dense ones), each with the clusters the eye sees and the clusters at which the Lloyd algorithm stops |
+
+## primer_notes/
+
+Figures for the Molecular Biology Primer, greyscale, 760 units wide. Each figure is an SVG
+and a PNG (1760 px wide).
+
+| figure | what it shows |
+|---|---|
+| `transcription-translation` | Figure 3.2: ten codons of DNA transcribed into RNA and translated into nine amino acids and a stop |
+| `pcr-three-operations` | Figure 3.3: denaturation, priming and extension on one double-stranded DNA with primer sites X and Y; primers are thick black arrows, new DNA is gray |
+| `pcr-iterations` | Figure 3.4: the 1, 2, 4 and 8 copies of three iterations of PCR, strand lengths computed; the strand made in the last iteration is gray and the primer sites are shaded |
