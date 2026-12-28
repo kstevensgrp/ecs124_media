@@ -550,3 +550,32 @@ and a PNG (1760 px wide).
 | `transcription-translation` | Figure 3.2: ten codons of DNA transcribed into RNA and translated into nine amino acids and a stop |
 | `pcr-three-operations` | Figure 3.3: denaturation, priming and extension on one double-stranded DNA with primer sites X and Y; primers are thick black arrows, new DNA is gray |
 | `pcr-iterations` | Figure 3.4: the 1, 2, 4 and 8 copies of three iterations of PCR, strand lengths computed; the strand made in the last iteration is gray and the primer sites are shaded |
+
+### primer_notes/open/
+
+Openly licensed images made by others, for the Molecular Biology Primer slides. They are not
+ours: keep the credit with the image wherever it is used. "NHGRI" images are from the Talking
+Glossary of Genomic and Genetic Terms (genome.gov), are in the public domain, and are credited
+"Courtesy: National Human Genome Research Institute". "OpenStax" images are from *Biology 2e*
+(Clark, Douglas and Choi; OpenStax, Rice University), taken unmodified from the source
+repository `openstax/osbooks-biology-bundle` at commit `d2779c2edfb435e75047325434fe2fe93d5aa120`
+(2026-02-03), whose license is CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Later
+versions of the book are CC BY-NC-SA 4.0, so do not replace these with newer copies.
+
+| file | primer section | source | changes |
+|---|---|---|---|
+| `nhgri-animal-cell.jpg` | 3.1 | NHGRI, Cell | none |
+| `nhgri-chromosome.jpg` | 3.2 | NHGRI, Chromosome | none |
+| `nhgri-gene.jpg` | 3.2 | NHGRI, Gene | none |
+| `nhgri-double-helix.jpg` | 3.4 | NHGRI, Double Helix | margins cropped |
+| `openstax-dna-structure.jpg` | 3.4 | OpenStax *Biology 2e*, Figure 14.7 | none |
+| `openstax-eukaryote-prokaryote.jpg` | 3.5 | OpenStax *Biology 2e*, Figure 14.10 | none |
+| `nhgri-exons-introns.jpg` | 3.5 | NHGRI, Exon | margins cropped |
+| `openstax-alternative-splicing.jpg` | 3.6 | OpenStax *Biology 2e*, Figure 16.11 | none |
+| `openstax-central-dogma.jpg` | 3.6 | OpenStax *Biology 2e*, Figure 15.3 | none |
+| `nhgri-codons.jpg` | 3.6 | NHGRI, Codon | margins cropped |
+| `nhgri-translation.jpg` | 3.6 | NHGRI, Translation | none |
+| `nhgri-trna.jpg` | 3.6 | NHGRI, Transfer RNA | margins cropped |
+| `nhgri-gel-electrophoresis.jpg` | 3.7.2 | NHGRI, Electrophoresis | margins cropped |
+| `openstax-gel-photo.png` | 3.7.2 | OpenStax *Biology 2e*, Figure 14.9; credit: James Jacob, Tompkins Cortland Community College | none |
+| `nhgri-snp.jpg` | 3.8 | NHGRI, Single Nucleotide Polymorphisms | margins cropped |
