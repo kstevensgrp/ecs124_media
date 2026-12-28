@@ -550,6 +550,7 @@ and a PNG (1760 px wide).
 | `transcription-translation` | Figure 3.2: ten codons of DNA transcribed into RNA and translated into nine amino acids and a stop |
 | `pcr-three-operations` | Figure 3.3: denaturation, priming and extension on one double-stranded DNA with primer sites X and Y; primers are thick black arrows, new DNA is gray |
 | `pcr-iterations` | Figure 3.4: the 1, 2, 4 and 8 copies of three iterations of PCR, strand lengths computed; the strand made in the last iteration is gray and the primer sites are shaded |
+| `cytochrome-c-tree` | Slide 5.3 (2026-12-28): 36 amino acids of the protein cytochrome c in human, chimpanzee, horse, chicken, zebrafish, fruit fly, yeast and wheat, beside the accepted tree of the eight species (not computed from this protein); gray where the amino acid is the same as in human, and the percentage that is the same as in human over the 103 amino acids that align without gaps. Sequences from UniProt (CC BY 4.0): P99999, P99998, P00004, P67881, Q6IQM2, P84029, P00044, P00068 |
 
 ### primer_notes/open/
 
