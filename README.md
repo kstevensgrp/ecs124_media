@@ -582,3 +582,4 @@ versions of the book are CC BY-NC-SA 4.0, so do not replace these with newer cop
 | `nhgri-snp.jpg` | 3.8 | NHGRI, Single Nucleotide Polymorphisms | margins cropped |
 | `commons-illumina-hiseq-2500.jpg` | 3.7.3 | Wikimedia Commons, `File:Illumina HiSeq 2500.jpg`, by Konrad Förstner (Max Planck Genomzentrum Cologne, 2013), CC0 1.0 | none |
 | `commons-novaseq-flow-cell.jpg` | 3.7.3 | Wikimedia Commons, `File:Illumina NovaSeq 6000 flow cell.jpg`, by Cirosantilli2 (2019), **CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/): credit the author, and share any changed version under the same license | none (the 1,280 px copy that Commons serves) |
+| `nhgri-crossing-over.jpg` | 3.9 | NHGRI, Crossing Over | margins cropped |
