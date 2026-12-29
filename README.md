@@ -564,6 +564,10 @@ and the edge to F, 4).
 
 ## unit6_notes/
 
+`cover_science_neandertal_2010` (JPG only; a journal cover, © AAAS, not a course drawing) is used in the Unit Intro
+slide outline, slide 2.7: the cover of *Science*, 7 May 2010, "The Neandertal Genome", the issue with Green et al.;
+resampled to 440 px wide from the Lab 5 Extra figure `paper_green_cover`.
+
 Figures for the Unit 6 Handout. Each figure is provided as an SVG (the vector
 source) and a PNG (1760 px wide, greyscale, for Google Docs). Every figure is
 computed by running Lab 6's reference code (`kmeans.py`, `hierarchical.py`), on
