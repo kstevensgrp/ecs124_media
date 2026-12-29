@@ -28,6 +28,15 @@ Media is organized by subject, one folder per subject:
 
 ## unit1_notes/
 
+Three images are openly licensed work by others, used in the Unit 1 slides. Keep the credit with
+the image; the sources, licenses and credits are as described under `primer_notes/open/`.
+
+| file | source | changes |
+|---|---|---|
+| `openstax-urea-cycle.jpg` | OpenStax *Biology 2e*, Figure 41.12, CC BY 4.0 (source commit `d2779c2`) | none |
+| `nhgri-nonsense-mutation.jpg` | NHGRI, Nonsense Mutation | margins cropped |
+| `nhgri-crispr.jpg` | NHGRI, CRISPR | margins cropped |
+
 Figures for the Unit 1 notes. Each figure is provided twice: an SVG (the vector
 source, for slides and print) and a PNG (for Google Docs, which cannot embed SVG).
 
