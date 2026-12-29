@@ -118,6 +118,10 @@ source, for slides and print) and a PNG (for Google Docs, which cannot embed SVG
 
 ## unit2_notes/
 
+`cover_science_cf_1989` (JPG only, supplied by the instructor, 944 px wide; a journal cover, © AAAS, not a course
+drawing) is used in the Unit Intro slide outline, slide 16: the cover of *Science*, 8 September 1989 (vol. 245,
+pages 1021-1152), "Cystic Fibrosis: Cloning and Genetics", the issue with Riordan et al.
+
 Four images are openly licensed work by others, used in the Unit 2 slides. Keep the credit with
 the image; the sources, licenses and credits are as described under `primer_notes/open/`.
 
