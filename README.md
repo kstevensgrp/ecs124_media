@@ -118,6 +118,16 @@ source, for slides and print) and a PNG (for Google Docs, which cannot embed SVG
 
 ## unit2_notes/
 
+Four images are openly licensed work by others, used in the Unit 2 slides. Keep the credit with
+the image; the sources, licenses and credits are as described under `primer_notes/open/`.
+
+| file | source | changes |
+|---|---|---|
+| `nhgri-cystic-fibrosis.jpg` | NHGRI, Cystic Fibrosis | margins cropped; "Unffected" corrected to "Unaffected" |
+| `nhgri-frameshift-mutation.jpg` | NHGRI, Frameshift Mutation | margins cropped |
+| `nhgri-missense-mutation.jpg` | NHGRI, Missense Mutation | margins cropped; "Missence" corrected to "Missense" |
+| `openstax-sickle-cell-smear.jpg` | OpenStax *Biology 2e*, Figure 3.27, CC BY 4.0 (source commit `d2779c2`); credit: modification of work by Ed Uthman; scale-bar data from Matt Russell | none |
+
 Figures for the Unit 2 Handout, and the figures drawn for the Unit 2 slide outline (the last four rows).
 Each figure is provided as an SVG (the vector
 source) and a PNG (1760 px wide, greyscale, for Google Docs).
