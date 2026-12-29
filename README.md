@@ -119,7 +119,7 @@ source, for slides and print) and a PNG (for Google Docs, which cannot embed SVG
 ## unit2_notes/
 
 `cover_science_cf_1989` (JPG only, supplied by the instructor, 944 px wide; a journal cover, © AAAS, not a course
-drawing) is used in the Unit Intro slide outline, slide 16: the cover of *Science*, 8 September 1989 (vol. 245,
+drawing) is used in the Unit Intro slide outline, slide 2.2: the cover of *Science*, 8 September 1989 (vol. 245,
 pages 1021-1152), "Cystic Fibrosis: Cloning and Genetics", the issue with Riordan et al.
 
 Four images are openly licensed work by others, used in the Unit 2 slides. Keep the credit with
@@ -312,7 +312,7 @@ source) and a PNG (1760 px wide, 128 colors, for Google Docs).
 | `read-path-agatggt` | Unit 4 Handout Figure 7 (3): the read AGATGGT cut into its four 4-mers, each an edge from its first three letters to its last three; the five 3-mers as nodes and the read as the path that visits them; the path spelled back into the read, the last letter of each later node (which SPELL-PATH adds) in blue |
 | `debruijn-agatggttatgtcatgc` | Unit 4 Handout Figure 8 (3.2): the 14 4-mers of AGATGGTTATGTCATGC as edges between 3-mers, with ATG (in 3, out 3) at the center of two loops |
 | `konigsberg-dna` | Unit 4 Handout Figure 9 (3.3): Euler's seven bridges of Königsberg (schematic map) beside the de Bruijn graph of the distinct 3-mers of TAATAACTAATTAC, laid out alike, TA on the island |
-| `konigsberg-bridges` | Unit Intro slide outline, section 4 (2026-12-28): the map panel of `konigsberg-dna`, cut from it by its viewBox, without the heading and the line below |
+| `konigsberg-bridges` | Unit Intro slide outline, section 1.4 (2026-12-28): the map panel of `konigsberg-dna`, cut from it by its viewBox, without the heading and the line below |
 | `stack-walk` | Unit 4 Handout Figure 10 (3.4): the graph of the eulerian_path docstring, with the first walk 6 7 8 9 6 3 4 heavy and the detour 3 0 2 1 3 gray, and the stack and path after each step |
 | `nonbranching-paths` | Unit 4 Handout Figure 11 (3.5): the same 4-mers as Figure 8, as a set, with the four maximal non-branching paths AGATG, ATGGTTATG, ATGTCATG and ATGC |
 | `repeat-tangle` | Unit 4 Handout Figure 12 (4.1): a genome a, R, b, R, c with two copies of a repeat R, and its de Bruijn graph when a node fits inside R: one path for both copies, with two edges in and two edges out |
@@ -628,4 +628,4 @@ versions of the book are CC BY-NC-SA 4.0, so do not replace these with newer cop
 | `commons-illumina-hiseq-2500.jpg` | 3.7.3 | Wikimedia Commons, `File:Illumina HiSeq 2500.jpg`, by Konrad Förstner (Max Planck Genomzentrum Cologne, 2013), CC0 1.0 | none |
 | `commons-novaseq-flow-cell.jpg` | 3.7.3 | Wikimedia Commons, `File:Illumina NovaSeq 6000 flow cell.jpg`, by Cirosantilli2 (2019), **CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/): credit the author, and share any changed version under the same license | none (the 1,280 px copy that Commons serves) |
 | `nhgri-crossing-over.jpg` | 3.9 | NHGRI, Crossing Over | margins cropped |
-| `nhgri-shotgun-sequencing.jpg` | Unit Intro slide outline, section 3 | NHGRI, Shotgun Sequencing | margins cropped |
+| `nhgri-shotgun-sequencing.jpg` | Unit Intro slide outline, section 1.3 | NHGRI, Shotgun Sequencing | margins cropped |
