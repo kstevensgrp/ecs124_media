@@ -600,6 +600,7 @@ and a PNG (1760 px wide).
 | `cytochrome-c-tree` | Slide 5.3 (2026-12-28): 36 amino acids of the protein cytochrome c in human, chimpanzee, horse, chicken, zebrafish, fruit fly, yeast and wheat, beside the accepted tree of the eight species (not computed from this protein); gray where the amino acid is the same as in human, and the percentage that is the same as in human over the 103 amino acids that align without gaps. Sequences from UniProt (CC BY 4.0): P99999, P99998, P00004, P67881, Q6IQM2, P84029, P00044, P00068 |
 | `greedy-tree` | Algorithms Primer Figure 2.3 (2.6.2, 2026-12-28), greyscale: a tree of numbers, and the path from the root to a leaf that a greedy algorithm takes (3 + 8 + 4 = 15) beside the path with the largest sum (3 + 5 + 20 = 28); both computed |
 | `orders-of-growth` | Algorithms Primer Figure 2.6 (2.8, 2026-12-28), greyscale: the steps of log n, n, n log n, n^2, n^3 and 2^n (log to the base 2) on logarithmic axes, with the time at n = 3.1 billion, the length of the human genome, at a billion steps a second |
+| `data-structures` | Unit Intro slide outline, section 1.3 (2026-12-28), greyscale: four classic data structures, drawn as in an algorithms textbook: an array with 0-based indices, a 2D array with its rows and columns, a rooted tree with its leaves shaded, and a directed graph |
 
 ### primer_notes/open/
 
