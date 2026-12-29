@@ -573,6 +573,11 @@ Lab 6 Extra, H (modern human) and A (Neandertal; "archaic" in the lab), with the
 three decimals (p = 0.00096, q = 0.02352 for each 1,000-base window), over a sketch of a genome cut into H and A
 segments (not data, not to scale).
 
+`viterbi-ten-windows` and `covid-risk-segment-carriers` (SVG and PNG, greyscale) are on the same slide. The first is
+the best path HHHHAAAAHH through the ten windows of the Lab 6 Extra toy example, from the lab's reference solution.
+The second gives the share of people who carry the Neandertal risk segment on chromosome 3: about 50% in South Asia,
+about 16% in Europe, almost none in Africa (Zeberg and Pääbo, *Nature* 587:610, 2020).
+
 Figures for the Unit 6 Handout. Each figure is provided as an SVG (the vector
 source) and a PNG (1760 px wide, greyscale, for Google Docs). Every figure is
 computed by running Lab 6's reference code (`kmeans.py`, `hierarchical.py`), on
@@ -607,6 +612,11 @@ and a PNG (1760 px wide).
 | `orders-of-growth` | Algorithms Primer Figure 2.6 (2.8, 2026-12-28), greyscale: the steps of log n, n, n log n, n^2, n^3 and 2^n (log to the base 2) on logarithmic axes, with the time at n = 3.1 billion, the length of the human genome, at a billion steps a second |
 | `data-structures` | Unit Intro slide outline, section 1.2 (2026-12-28), greyscale: six classic data structures, drawn as in an algorithms textbook: an array with 0-based indices, a 2D array, a hash table with chaining (the 3-mers of ATAAATG and the index where each starts; bucket = the 3-mer read as a base-4 number, A C G T = 0 1 2 3, mod 7), a stack, a rooted tree with its leaves shaded, and a directed graph |
 | `data-structures-icons` | For the Unit Intro slide outline, section 1.3 (2026-12-28), greyscale: a vertical strip of five icons with no text, to stand beside the five bullets of the slide, which label them; top to bottom, an array and a table, a hash table, a tree, a graph and a stack. PNG 880 px wide |
+| `bioinformatics-venn` | Unit Intro slide outline, section 1.1 (2026-12-29), greyscale: three overlapping fields, Biology, Computer science, and Mathematics and statistics, with Bioinformatics where all three meet; modeled on Drew Conway’s data science Venn diagram (2010) |
+| `two-shotgun-plans` | Unit Intro slide outline, section 1.5 (2026-12-29), greyscale: the public project’s clone-by-clone plan beside whole-genome shotgun with paired reads; a schematic, not to scale |
+| `ten-week-timeline` | Unit Intro slide outline, section 1.9 (2026-12-29), greyscale: the six units on ten weeks (Winter 2027), each with its main algorithms and data structures |
+| `six-labs` | Unit Intro slide outline, section 1.10 (2026-12-29), greyscale: one small picture for each of the six labs, with its topic and story |
+| `grading-and-unit-rhythm` | Unit Intro slide outline, section 1.11 (2026-12-29), greyscale: the grade as 14 scores that count (Winter 2027 weights), and the last week of a unit with its three due dates |
 
 ### primer_notes/open/
 
