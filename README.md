@@ -568,6 +568,11 @@ and the edge to F, 4).
 slide outline, slide 2.7: the cover of *Science*, 7 May 2010, "The Neandertal Genome", the issue with Green et al.;
 resampled to 440 px wide from the Lab 5 Extra figure `paper_green_cover`.
 
+`neandertal-hmm` (SVG and PNG, greyscale) is used on the same slide: the two-state ergodic hidden Markov model of
+Lab 6 Extra, H (modern human) and A (Neandertal; "archaic" in the lab), with the lab's transition probabilities to
+three decimals (p = 0.00096, q = 0.02352 for each 1,000-base window), over a sketch of a genome cut into H and A
+segments (not data, not to scale).
+
 Figures for the Unit 6 Handout. Each figure is provided as an SVG (the vector
 source) and a PNG (1760 px wide, greyscale, for Google Docs). Every figure is
 computed by running Lab 6's reference code (`kmeans.py`, `hierarchical.py`), on
