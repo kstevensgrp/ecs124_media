@@ -157,6 +157,15 @@ source) and a PNG (1760 px wide, greyscale, for Google Docs).
 
 ## unit3_notes/
 
+Three images are openly licensed work by others, used in the Unit 3 slides. Keep the credit with
+the image; the sources, licenses and credits are as described under `primer_notes/open/`.
+
+| file | source | changes |
+|---|---|---|
+| `nhgri-pcr.jpg` | NHGRI, Polymerase Chain Reaction (PCR) | margins cropped |
+| `nhgri-tandem-repeat.jpg` | NHGRI, Tandem Repeat | margins cropped |
+| `openstax-alternative-splicing-modes.jpg` | OpenStax *Biology 2e*, Figure 16.12, CC BY 4.0 (source commit `d2779c2`) | none |
+
 Figures for the Unit 3 Handout (`keyword-tree-...`, `suffix-tree-...`, `edge-label-...`, `three-occurrences-...`, `generalized-tree-...`) and
 the Unit 3 Notes (`node-...`). Each figure is provided as an SVG (the vector
 source) and a PNG (1760 px wide, greyscale, for Google Docs).
@@ -212,6 +221,16 @@ source) and a PNG (1760 px wide, greyscale, for Google Docs).
 | `paper_science2002_cover` | Unit 3 slide outline (slide 9.13; 6.24.5 until 2026-12-11; from 2026-12-10): the cover of the issue of *Science* that carried Mural et al. (vol. 296, no. 5573, 31 May 2002; the cover story is cell signaling, not the mouse paper), © AAAS; PNG only, 213 × 287, converted from the image the instructor supplied |
 
 ## unit4_notes/
+
+Two images are openly licensed work by others, used in the Unit 4 slides. Keep the credit with
+the image; the sources, licenses and credits are as described under `primer_notes/open/`.
+The Unit 4 slides also use `unit3_notes/nhgri-tandem-repeat.jpg` and
+`primer_notes/open/nhgri-shotgun-sequencing.jpg`.
+
+| file | source | changes |
+|---|---|---|
+| `nhgri-nanopore-sequencing.jpg` | NHGRI, Nanopore DNA Sequencing | margins cropped |
+| `nhgri-telomere-centromere.jpg` | NHGRI, Telomere | margins cropped |
 
 Figures for the Unit 4 Notes. Drawings are provided as an SVG (the vector
 source) and a PNG (1760 px wide, 128 colors, for Google Docs).
