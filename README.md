@@ -601,6 +601,7 @@ and a PNG (1760 px wide).
 | `greedy-tree` | Algorithms Primer Figure 2.3 (2.6.2, 2026-12-28), greyscale: a tree of numbers, and the path from the root to a leaf that a greedy algorithm takes (3 + 8 + 4 = 15) beside the path with the largest sum (3 + 5 + 20 = 28); both computed |
 | `orders-of-growth` | Algorithms Primer Figure 2.6 (2.8, 2026-12-28), greyscale: the steps of log n, n, n log n, n^2, n^3 and 2^n (log to the base 2) on logarithmic axes, with the time at n = 3.1 billion, the length of the human genome, at a billion steps a second |
 | `data-structures` | Unit Intro slide outline, section 1.2 (2026-12-28), greyscale: six classic data structures, drawn as in an algorithms textbook: an array with 0-based indices, a 2D array, a hash table with chaining (the 3-mers of ATAAATG and the index where each starts; bucket = the 3-mer read as a base-4 number, A C G T = 0 1 2 3, mod 7), a stack, a rooted tree with its leaves shaded, and a directed graph |
+| `data-structures-icons` | For the Unit Intro slide outline, section 1.3 (2026-12-28), greyscale: a vertical strip of five icons with no text, to stand beside the five bullets of the slide, which label them; top to bottom, an array and a table, a hash table, a tree, a graph and a stack. PNG 880 px wide |
 
 ### primer_notes/open/
 
