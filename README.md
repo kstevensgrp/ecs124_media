@@ -24,7 +24,7 @@ Media is organized by subject, one folder per subject:
 | `unit4_notes/` | figures for the Unit 4 Notes and the Unit 4 Handout (genome assembly) |
 | `unit5_notes/` | figures for the Unit 5 Handout (evolutionary trees) |
 | `unit6_notes/` | figures for the Unit 6 Handout (clustering gene expression) |
-| `primer_notes/` | figures for the Molecular Biology Primer |
+| `primer_notes/` | figures for the Molecular Biology Primer and the Algorithms Primer |
 
 ## unit1_notes/
 
@@ -270,6 +270,7 @@ source) and a PNG (1760 px wide, 128 colors, for Google Docs).
 | `read-path-agatggt` | Unit 4 Handout Figure 7 (3): the read AGATGGT cut into its four 4-mers, each an edge from its first three letters to its last three; the five 3-mers as nodes and the read as the path that visits them; the path spelled back into the read, the last letter of each later node (which SPELL-PATH adds) in blue |
 | `debruijn-agatggttatgtcatgc` | Unit 4 Handout Figure 8 (3.2): the 14 4-mers of AGATGGTTATGTCATGC as edges between 3-mers, with ATG (in 3, out 3) at the center of two loops |
 | `konigsberg-dna` | Unit 4 Handout Figure 9 (3.3): Euler's seven bridges of Königsberg (schematic map) beside the de Bruijn graph of the distinct 3-mers of TAATAACTAATTAC, laid out alike, TA on the island |
+| `konigsberg-bridges` | Unit Intro slide outline, section 4 (2026-12-28): the map panel of `konigsberg-dna`, cut from it by its viewBox, without the heading and the line below |
 | `stack-walk` | Unit 4 Handout Figure 10 (3.4): the graph of the eulerian_path docstring, with the first walk 6 7 8 9 6 3 4 heavy and the detour 3 0 2 1 3 gray, and the stack and path after each step |
 | `nonbranching-paths` | Unit 4 Handout Figure 11 (3.5): the same 4-mers as Figure 8, as a set, with the four maximal non-branching paths AGATG, ATGGTTATG, ATGTCATG and ATGC |
 | `repeat-tangle` | Unit 4 Handout Figure 12 (4.1): a genome a, R, b, R, c with two copies of a repeat R, and its de Bruijn graph when a node fits inside R: one path for both copies, with two edges in and two edges out |
@@ -551,6 +552,8 @@ and a PNG (1760 px wide).
 | `pcr-three-operations` | Figure 3.3: denaturation, priming and extension on one double-stranded DNA with primer sites X and Y; primers are thick black arrows, new DNA is gray |
 | `pcr-iterations` | Figure 3.4: the 1, 2, 4 and 8 copies of three iterations of PCR, strand lengths computed; the strand made in the last iteration is gray and the primer sites are shaded |
 | `cytochrome-c-tree` | Slide 5.3 (2026-12-28): 36 amino acids of the protein cytochrome c in human, chimpanzee, horse, chicken, zebrafish, fruit fly, yeast and wheat, beside the accepted tree of the eight species (not computed from this protein); gray where the amino acid is the same as in human, and the percentage that is the same as in human over the 103 amino acids that align without gaps. Sequences from UniProt (CC BY 4.0): P99999, P99998, P00004, P67881, Q6IQM2, P84029, P00044, P00068 |
+| `greedy-tree` | Algorithms Primer Figure 2.3 (2.6.2, 2026-12-28), greyscale: a tree of numbers, and the path from the root to a leaf that a greedy algorithm takes (3 + 8 + 4 = 15) beside the path with the largest sum (3 + 5 + 20 = 28); both computed |
+| `orders-of-growth` | Algorithms Primer Figure 2.6 (2.8, 2026-12-28), greyscale: the steps of log n, n, n log n, n^2, n^3 and 2^n (log to the base 2) on logarithmic axes, with the time at n = 3.1 billion, the length of the human genome, at a billion steps a second |
 
 ### primer_notes/open/
 
@@ -583,3 +586,4 @@ versions of the book are CC BY-NC-SA 4.0, so do not replace these with newer cop
 | `commons-illumina-hiseq-2500.jpg` | 3.7.3 | Wikimedia Commons, `File:Illumina HiSeq 2500.jpg`, by Konrad Förstner (Max Planck Genomzentrum Cologne, 2013), CC0 1.0 | none |
 | `commons-novaseq-flow-cell.jpg` | 3.7.3 | Wikimedia Commons, `File:Illumina NovaSeq 6000 flow cell.jpg`, by Cirosantilli2 (2019), **CC BY-SA 4.0** (https://creativecommons.org/licenses/by-sa/4.0/): credit the author, and share any changed version under the same license | none (the 1,280 px copy that Commons serves) |
 | `nhgri-crossing-over.jpg` | 3.9 | NHGRI, Crossing Over | margins cropped |
+| `nhgri-shotgun-sequencing.jpg` | Unit Intro slide outline, section 3 | NHGRI, Shotgun Sequencing | margins cropped |
