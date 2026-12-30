@@ -24,7 +24,7 @@ Media is organized by subject, one folder per subject:
 | `unit4_notes/` | figures for the Unit 4 Notes and the Unit 4 Handout (genome assembly) |
 | `unit5_notes/` | figures for the Unit 5 Handout (evolutionary trees) |
 | `unit6_notes/` | figures for the Unit 6 Handout (clustering gene expression) |
-| `primer_notes/` | figures for the Molecular Biology Primer and the Algorithms Primer |
+| `primer_notes/` | figures for the Molecular Biology Primer, the Algorithms Primer and the Python Primer |
 
 ## unit1_notes/
 
@@ -621,6 +621,9 @@ and a PNG (1760 px wide).
 | `cheat-sheet-basics` | Unit Intro slide outline, section 3.2 (2026-12-29), PNG only: panels of the ECS 124 Core Python Cheat Sheet, indexing and slicing, for loops, operators, while loops. Rendered by `slide_parts.py` beside the sheet’s source in the labs repo |
 | `cheat-sheet-functions` | Unit Intro slide outline, section 3.3 (2026-12-29), PNG only: panels of the ECS 124 Core Python Cheat Sheet, writing functions, returning two values, import, None, docstring examples. Rendered by `slide_parts.py` beside the sheet’s source in the labs repo |
 | `cheat-sheet-data-structures` | Unit Intro slide outline, section 3.4 (2026-12-29), PNG only: panels of the ECS 124 Core Python Cheat Sheet, lists, dictionaries, tables, sets. Rendered by `slide_parts.py` beside the sheet’s source in the labs repo |
+| `python-constructor` | Python Primer Part 2 Figure 2 (Section 15, 2026-12-30), blue, 1824 px wide: what `dna = DNA("GATTACA")` does: a new object with no attributes, `self.seq = seq`, then `dna` assigned. Values traced from the running code |
+| `python-self-aliases` | Python Primer Part 2 Figure 3 (Section 15, 2026-12-30), blue: `b = dna`, then the call `b.trim(2)`, with `self` a third alias of the one object and `other` left alone. Values traced from the running code |
+| `python-tree-walk` | Python Primer Part 2 Figure 5 (Section 17, 2026-12-30), blue: `self` and `v` in the first steps of `root.insert("hers")` on the keyword tree of she and his. Traced from the running code |
 
 ### primer_notes/open/
 
