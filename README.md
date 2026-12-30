@@ -617,6 +617,7 @@ and a PNG (1760 px wide).
 | `ten-week-timeline` | Unit Intro slide outline, section 1.9 (2026-12-29), greyscale: the six units on ten weeks (Winter 2027), each with its main algorithms and data structures |
 | `six-labs` | Unit Intro slide outline, section 1.10 (2026-12-29), greyscale: one small picture for each of the six labs, with its topic and story |
 | `grading-and-unit-rhythm` | Unit Intro slide outline, section 1.11 (2026-12-29), greyscale: the grade as 14 scores that count (Winter 2027 weights), and the last week of a unit with its three due dates |
+| `cheat-sheet-page-1`, `cheat-sheet-page-2` | Unit Intro slide outline, section 3.2 (2026-12-30), PNG only: the two pages of the final ECS 124 Core Python Cheat Sheet, as thumbnails |
 | `cheat-sheet-basics` | Unit Intro slide outline, section 3.2 (2026-12-29), PNG only: panels of the ECS 124 Core Python Cheat Sheet, indexing and slicing, for loops, operators, while loops. Rendered by `slide_parts.py` beside the sheet’s source in the labs repo |
 | `cheat-sheet-functions` | Unit Intro slide outline, section 3.3 (2026-12-29), PNG only: panels of the ECS 124 Core Python Cheat Sheet, writing functions, returning two values, import, None, docstring examples. Rendered by `slide_parts.py` beside the sheet’s source in the labs repo |
 | `cheat-sheet-data-structures` | Unit Intro slide outline, section 3.4 (2026-12-29), PNG only: panels of the ECS 124 Core Python Cheat Sheet, lists, dictionaries, tables, sets. Rendered by `slide_parts.py` beside the sheet’s source in the labs repo |
