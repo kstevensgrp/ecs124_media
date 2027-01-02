@@ -631,10 +631,10 @@ L 521.709413 90.976
     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b6b6b" x="534.860838" y="110.813037" transform="rotate(-0 534.860838 110.813037)">5'</text>
    </g>
    <g id="text_65">
-    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2b6cb0" x="8.803832" y="63.429062" transform="rotate(-0 8.803832 63.429062)">antisense strand</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #2b6cb0" x="8.803832" y="63.429062" transform="rotate(-0 8.803832 63.429062)">reverse strand</text>
    </g>
    <g id="text_66">
-    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b6b6b" x="8.803832" y="127.757062" transform="rotate(-0 8.803832 127.757062)">sense strand</text>
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #6b6b6b" x="8.803832" y="127.757062" transform="rotate(-0 8.803832 127.757062)">forward strand</text>
    </g>
    <g id="text_67">
     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2b6cb0" x="257.397844" y="37.7184" transform="rotate(-0 257.397844 37.7184)">20 nt protospacer</text>
@@ -643,7 +643,7 @@ L 521.709413 90.976
     <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #b7791f" x="441.838563" y="53.067437" transform="rotate(-0 441.838563 53.067437)">PAM</text>
    </g>
    <g id="text_69">
-    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c1c1c" x="289.474491" y="19.168" transform="rotate(-0 289.474491 19.168)">the guide reads along the antisense strand, left to right</text>
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c1c1c" x="289.474491" y="19.168" transform="rotate(-0 289.474491 19.168)">the guide reads along the reverse strand, left to right</text>
    </g>
    <g id="patch_33">
     <path d="M 216.981269 55.274048 
@@ -671,7 +671,7 @@ z
    </g>
    <g id="text_71">
     <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(149.076366 184.337125)">protospacer + PAM = chr2:210,591,871–210,591,893 (hg38, 1-based)</text>
-    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(69.054491 193.295375)">cps1_dna.txt holds the sense strand, so searching it for the guide finds nothing until you reverse-complement</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #6b6b6b" transform="translate(65.343553 193.295375)">cps1_dna.txt holds the forward strand, so searching it for the guide finds nothing until you reverse-complement</text>
    </g>
   </g>
  </g>
