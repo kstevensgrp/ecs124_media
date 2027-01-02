@@ -341,6 +341,10 @@ SVG (the vector original, the same file the Canvas page uses) and a PNG
 | `fig_mapping` | 5 | the answer to Part G, from the course's solution: how many positions each of the 210 reads maps to, for the CPS1 text (200 unique, 10 unmapped) and the mixed text (176 unique, 24 at all 25 repeat copies, 10 unmapped) |
 | `fig_mismatch_ladder` | 6 | four sequences aligned against the guide at 0, 1, 3 and 5 mismatches |
 
+`fig_warmup_perfect_score` (PNG only, 660 px wide) belongs to the Warmup for
+Lab 1: a screenshot of Gradescope's result for a submission that passes all
+three tests, 15.0 / 15.0.
+
 ## lab2/
 
 Page figures for the Lab 2 and Lab 2 Extra writeups (Unit 2, approximate
