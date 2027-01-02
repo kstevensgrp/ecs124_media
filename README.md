@@ -617,6 +617,7 @@ and a PNG (1760 px wide).
 | `algorithm-reuse` | Algorithms Primer slide outline 1.2 (2027-01-02), greyscale: a classic algorithm is analyzed, adapted to new data, and becomes the next classic |
 | `algorithm-box` | Algorithms Primer slide outline 1.3 (2027-01-02), greyscale: the ECS 32A function box with COUNT-GC: GATTACA in, 2 out |
 | `search-array` | Algorithms Primer slide outline 3.1 (2027-01-02), greyscale: the 15 unsorted integers of the search example, with their indices |
+| `search-41` | Algorithms Primer slide outline 3.2 (2027-01-02), greyscale: SEARCH for 41 in the unsorted array, nine looks, one element at a time |
 | `binary-search-41` | Algorithms Primer slide outline 3.4 (2027-01-02), greyscale: binary search for 41 in the sorted array, four looks (indices 7, 11, 9, 8); `binary-search-41-look-1` to `-4` are the single frames, all the same size, for an animation |
 | `anagram-orderings` | Algorithms Primer slide outline 4.2 (2027-01-02), greyscale: n! orderings for three phrases and the time at a billion per second, log scale |
 | `anagram-sorted` | Algorithms Primer slide outline 4.3 (2027-01-02), greyscale: WILLIAM SHAKESPEARE and I'LL MAKE A WISE PHRASE sorted to the same 18 letters, the As followed |
