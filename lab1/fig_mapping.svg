@@ -271,9 +271,6 @@ L 241.925426 20.418516
    <g id="text_16">
     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c1c1c" x="201.023773" y="35.941716" transform="rotate(-0 201.023773 35.941716)">200</text>
    </g>
-   <g id="text_17">
-    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #c53030" x="48.04579" y="43.703316" transform="rotate(-0 48.04579 43.703316)">0 = carries a mismatch</text>
-   </g>
    <g id="text_18">
     <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c1c1c" x="143.007244" y="14.418516" transform="rotate(-0 143.007244 14.418516)">reads vs CPS1 (real hg38)</text>
    </g>
@@ -527,9 +524,6 @@ L 479.329063 20.418516
    </g>
    <g id="text_35">
     <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c1c1c" x="450.940779" y="166.040916" transform="rotate(-0 450.940779 166.040916)">24</text>
-   </g>
-   <g id="text_36">
-    <text style="font-size: 8.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #b7791f" x="340.843608" y="43.703316" transform="rotate(-0 340.843608 43.703316)">25 = inside the repeat</text>
    </g>
    <g id="text_37">
     <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #1c1c1c" x="380.410881" y="14.418516" transform="rotate(-0 380.410881 14.418516)">reads vs mixed (synthetic repeats)</text>
